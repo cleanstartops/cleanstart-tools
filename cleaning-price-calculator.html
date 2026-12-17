@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>House Cleaning Price Calculator — Charge by Square Foot, Keep Your Margin</title>
+<meta name="description" content="How much to charge for house cleaning per square foot? Free calculator: home size, bathrooms, pets and frequency to a quote range, labor hours and margin.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html">CleanStart Tools</a><nav><a href="cleaning-margin-calculator.html">Margin vs Markup</a><a href="airbnb-turnover-calculator.html">Airbnb Turnover</a><a href="junk-removal-price-calculator.html">Junk Removal</a></nav></header>
+<main><h1>How Much Should You Charge to Clean a House?</h1>
+<p>Most US residential cleaners price standard cleans at <b>$0.10–$0.20 per sq ft</b>. Your real floor depends on labor cost and target margin — this calculator checks both.</p>
+<div class="card">
+<label>Home size (sq ft)<input id="sqft" type="number" value="1600" min="200"></label>
+<label>Bathrooms<input id="bath" type="number" value="2" min="1"></label>
+<label>Clean type<select id="type"><option value="1">Standard</option><option value="1.5">Deep clean</option><option value="1.7">Move-in / move-out</option></select></label>
+<label>Pets<select id="pets"><option value="0">No pets</option><option value="15">Pets in home (+$15)</option></select></label>
+<label>Frequency<select id="freq"><option value="1">One-time</option><option value="0.9">Monthly (-10%)</option><option value="0.85" selected>Biweekly (-15%)</option><option value="0.8">Weekly (-20%)</option></select></label>
+<label>Your labor cost per hour ($, incl. taxes/insurance)<input id="labor" type="number" value="22" min="0"></label>
+<div class="result" id="out"></div>
+<p>Your quote range is ready. Want the full workbook that turns quotes into schedules, clients, and monthly profit automatically?</p>
+<a class="cta" href="https://zhenlu.gumroad.com/l/eqykt">Email me the free spreadsheet</a><a class="cta alt" href="https://zhenlu.gumroad.com/l/xgwsoh">CleanStart Ops Kit — $29</a>
+</div>
+<h2>How the formula works</h2>
+<p>Base price = sq ft × $0.13 (mid-market standard rate), plus $25 per extra bathroom beyond the first, adjusted by clean type, pets, and frequency discount. Labor hours are estimated at roughly 450 sq ft per cleaner-hour for standard cleans (slower for deep cleans), plus 0.4h per bathroom. Profit = quote − (hours × your labor cost). If margin falls under 40%, raise the rate or tighten the scope — recurring clients only work when each visit clears your floor.</p>
+<h2>Common mistakes</h2>
+<p>Pricing off a competitor's flyer without your own labor cost; giving weekly discounts before the first clean proves the home's condition; forgetting drive time and supplies in the hourly cost; quoting flat rates for homes you have never seen.</p>
+<h2>FAQ</h2>
+<p><b>What is the going rate per square foot?</b> $0.10–$0.20 for standard cleans in most US markets; deep and move-out cleans run 1.5–1.7×. <b>Should I charge hourly or flat?</b> Flat per-visit pricing converts better and rewards your speed — use hours only as your internal cost check. <b>How much discount for recurring?</b> 10–20% is typical; never discount below your margin floor.</p>
+</main><footer>Estimate only, not a quote guarantee. <a href="index.html">All tools</a> · Built with AI assistance. © 2026 CleanStart Ops.</footer>
+<script>
+function calc(){const sq=+sqft.value||0,b=+bath.value||1,t=+type.value,p=+pets.value,f=+freq.value,l=+labor.value||0;
+let price=(sq*0.13+Math.max(0,b-1)*25)*t*f+p; price=Math.max(price,99);
+let hours=(sq/450)*Math.sqrt(t)+b*0.4; let cost=hours*l; let profit=price-cost; let margin=price?profit/price*100:0;
+out.innerHTML=`Suggested quote: <b>$${price.toFixed(0)}</b> (range $${(price*0.9).toFixed(0)}–$${(price*1.15).toFixed(0)})<br>Labor: ${hours.toFixed(1)} hrs · Labor cost $${cost.toFixed(0)} · Profit $${profit.toFixed(0)} · Margin ${margin.toFixed(0)}% · $${(price/sq).toFixed(3)}/sq ft`+(margin<40?'<br><b>Warning:</b> margin under 40% — raise price or cut scope.':'');}
+document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));calc();
+</script></body></html>

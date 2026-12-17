@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Junk Removal Price Calculator — Volume Quote vs Dump Fee by Weight</title>
+<meta name="description" content="Free junk removal pricing calculator: truck load fraction and estimated weight to a quote that covers dump fees, labor and margin.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html">CleanStart Tools</a><nav><a href="cleaning-price-calculator.html">Cleaning Price</a><a href="cleaning-margin-calculator.html">Margin vs Markup</a><a href="airbnb-turnover-calculator.html">Airbnb Turnover</a></nav></header>
+<main><h1>Junk Removal Price Calculator</h1>
+<p>You quote by <b>truck volume</b> but the dump charges by <b>weight</b>. A load of concrete or shingles can erase the whole job's profit — check it before you quote:</p>
+<div class="card">
+<label>Truck load<select id="load"><option value="0.25">1/4 load</option><option value="0.5" selected>1/2 load</option><option value="0.75">3/4 load</option><option value="1">Full load</option></select></label>
+<label>Full-load base price in your market ($)<input id="base" type="number" value="650" min="0"></label>
+<label>Estimated load weight (lbs)<input id="lbs" type="number" value="1200" min="0"></label>
+<label>Dump fee ($ per ton)<input id="fee" type="number" value="75" min="0"></label>
+<label>Crew hours (load + drive + dump)<input id="hrs" type="number" value="3" min="0" step="0.5"></label>
+<label>Labor cost per hour per person ($)<input id="labor" type="number" value="24" min="0"></label>
+<label>Crew size<input id="crew" type="number" value="2" min="1"></label>
+<div class="result" id="out"></div>
+<p>Quote by volume, profit by weight — the full HaulProfit system tracks both on every job.</p>
+<a class="cta" href="https://zhenlu.gumroad.com/l/eqykt">Free margin spreadsheet</a><a class="cta alt" href="https://zhenlu.gumroad.com/l/xgwsoh">CleanStart Ops Kit — $29</a>
+</div>
+<h2>How it works</h2>
+<p>Volume quote = load fraction × your full-load price (US full loads commonly $550–$800). Dump cost = weight ÷ 2,000 × fee per ton (many landfills run $50–$110/ton, plus minimums). Labor = crew × hours × rate. Profit = quote − dump − labor. If a half load of household junk weighs 800 lbs, dump fees are minor; the same half load in roofing shingles can top 2,500 lbs and triple your disposal cost at the same quote.</p>
+<h2>FAQ</h2>
+<p><b>Minimum charge?</b> Most operators set $95–$150 minimums to cover drive time. <b>Heavy material surcharge?</b> Quote concrete, dirt, and shingles by weight or add a heavy-load fee up front. <b>Donation runs?</b> Cheaper than the dump and good marketing — factor the extra stop into crew hours.</p>
+</main><footer>Estimate only, not a quote guarantee. <a href="index.html">All tools</a> · Built with AI assistance. © 2026 CleanStart Ops.</footer>
+<script>
+function calc(){const f=+load.value,base=+document.getElementById('base').value||0,lbs=+document.getElementById('lbs').value||0,fee=+document.getElementById('fee').value||0,hrs=+document.getElementById('hrs').value||0,l=+labor.value||0,crew=+document.getElementById('crew').value||1;
+const quote=Math.max(120,f*base),dump=lbs/2000*fee,lab=hrs*l*crew,profit=quote-dump-lab,margin=quote?profit/quote*100:0;
+out.innerHTML=`Quote: <b>$${quote.toFixed(0)}</b> · Dump fee $${dump.toFixed(0)} · Labor $${lab.toFixed(0)} · Profit <b>$${profit.toFixed(0)}</b> (${margin.toFixed(0)}% margin)`+(margin<30?'<br><b>Warning:</b> thin margin — add a heavy-load surcharge or raise the quote.':'');}
+document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));calc();
+</script></body></html>

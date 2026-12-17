@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Margin vs Markup Calculator for Cleaning Businesses</title>
+<meta name="description" content="Free margin vs markup calculator: enter job cost and target margin to get the right price — and see why a 50% markup is only a 33% margin.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html">CleanStart Tools</a><nav><a href="cleaning-price-calculator.html">Cleaning Price</a><a href="airbnb-turnover-calculator.html">Airbnb Turnover</a><a href="junk-removal-price-calculator.html">Junk Removal</a></nav></header>
+<main><h1>Margin vs Markup: The Pricing Mistake Cleaners Make</h1>
+<p>A 50% markup is <b>not</b> a 50% margin — it is 33%. If you price by markup but plan by margin, every job quietly under-earns. Run your numbers:</p>
+<div class="card">
+<label>Total job cost ($ — labor, supplies, drive time)<input id="cost" type="number" value="110" min="0"></label>
+<label>Target margin (%)<input id="margin" type="number" value="50" min="1" max="95"></label>
+<div class="result" id="out"></div>
+<p>Want this in a spreadsheet with your whole price list built in?</p>
+<a class="cta" href="https://zhenlu.gumroad.com/l/eqykt">Free margin calculator spreadsheet</a><a class="cta alt" href="https://zhenlu.gumroad.com/l/xgwsoh">CleanStart Ops Kit — $29</a>
+</div>
+<h2>The formulas</h2>
+<p><b>Price from margin:</b> Price = Cost ÷ (1 − Margin%). At $110 cost and 50% target margin: $110 ÷ 0.5 = $220. <b>Markup</b> is profit as a percentage of cost: ($220−$110) ÷ $110 = 100% markup. <b>Margin</b> is profit as a percentage of price: $110 ÷ $220 = 50%. Same dollars, different denominators — that is the whole trap.</p>
+<h2>What margin should a cleaning business target?</h2>
+<p>Solo operators often run 50–60% gross margin before owner pay; teams with W-2 cleaners, insurance, and office overhead typically need 40–50% gross margin to net 15–25%. Below 35% gross margin, one cancellation or callback wipes out the day.</p>
+<h2>FAQ</h2>
+<p><b>I add 50% to cost — what's my margin?</b> 33%. <b>What markup equals 50% margin?</b> 100%. <b>Does cost include my own time?</b> Yes — price your hours at replacement cost, or you are buying yourself a job, not building a business.</p>
+</main><footer>Estimate only. <a href="index.html">All tools</a> · Built with AI assistance. © 2026 CleanStart Ops.</footer>
+<script>
+function calc(){const c=+cost.value||0,m=Math.min(95,Math.max(1,+margin.value||50))/100;
+const price=c/(1-m),profit=price-c,markup=c?profit/c*100:0;
+const wrong=c*1.5,wrongMargin=wrong?(wrong-c)/wrong*100:0;
+out.innerHTML=`Charge: <b>$${price.toFixed(2)}</b> · Profit $${profit.toFixed(2)} · Margin ${(m*100).toFixed(0)}% · Equivalent markup ${markup.toFixed(0)}%<br><span class="small">Compare: a flat 50% markup on $${c.toFixed(0)} = $${wrong.toFixed(2)}, which is only a ${wrongMargin.toFixed(0)}% margin.</span>`;}
+document.querySelectorAll('input').forEach(e=>e.addEventListener('input',calc));calc();
+</script></body></html>
