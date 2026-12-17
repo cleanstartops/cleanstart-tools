@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pool Route Profit Calculator — Monthly Price Floor per Pool Stop</title>
+<meta name="description" content="Free pool service pricing calculator: minutes per stop, route hour cost and chemicals to your true monthly cost and the price floor that keeps your target margin.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html">CleanStart Tools</a><nav><a href="cleaning-price-calculator.html">Cleaning Price</a><a href="cleaning-margin-calculator.html">Margin vs Markup</a><a href="airbnb-turnover-calculator.html">Airbnb Turnover</a><a href="junk-removal-price-calculator.html">Junk Removal</a><a href="detailing-job-profit-calculator.html">Detailing</a></nav></header>
+<main><h1>Pool Route Profit Calculator</h1>
+<p>Weekly pool service looks simple — until drive time and chemicals eat the margin. Check what one stop really costs you, and the <b>monthly price floor</b> below which that account loses money:</p>
+<div class="card">
+<label>Minutes per stop (service + drive to next pool)<input id="mins" type="number" value="40" min="0"></label>
+<label>Route hour cost ($, labor + fuel + vehicle + overhead)<input id="route" type="number" value="42" min="0"></label>
+<label>Chemicals &amp; consumables per stop ($)<input id="chem" type="number" value="8" min="0"></label>
+<label>Service frequency<select id="freq"><option value="4.33" selected>Weekly (4.33 visits/mo)</option><option value="2.17">Every 2 weeks (2.17 visits/mo)</option><option value="8.66">Twice a week (8.66 visits/mo)</option></select></label>
+<label>Target margin (%)<input id="target" type="number" value="20" min="0" max="90"></label>
+<label>Your current monthly price for this pool ($)<input id="current" type="number" value="180" min="0"></label>
+<div class="result" id="out"></div>
+<p>One stop checked. The full RoutePool system prices every account on the route and flags the ones quietly losing money each month.</p>
+<a class="cta" href="https://zhenlu.gumroad.com/l/sbkez">RoutePool — $29</a><a class="cta alt" href="https://zhenlu.gumroad.com/l/eqykt">Free margin spreadsheet</a>
+</div>
+<h2>How it works</h2>
+<p>Cost per stop = (minutes ÷ 60 × route hour cost) + chemicals. Monthly cost = cost per stop × visits per month — weekly service is 4.33 visits a month, not 4, and that missing third of a visit is where a lot of routes underprice. Price floor = monthly cost ÷ (1 − target margin). Example: 40 minutes at a $42 route hour plus $8 of chemicals is $36 per stop, about $156 a month weekly, so a 20% margin needs roughly $195/month. Charging $180 on that pool leaves only about a 13% margin before repairs, callbacks, or a green-to-clean visit.</p>
+<h2>FAQ</h2>
+<p><b>What goes into the route hour cost?</b> Tech pay with taxes and insurance, fuel, vehicle wear, and a slice of overhead — most solo operators land somewhere around $35–$55 per route hour. <b>Why 4.33 visits?</b> 52 weeks ÷ 12 months. Pricing weekly service as "4 visits" gives away roughly 4 free visits a year per account. <b>Should every pool be the same price?</b> No — screen enclosures, heavy leaf load, salt vs chlorine, and drive distance all change minutes and chemicals. Price the stop, not the neighborhood average.</p>
+</main><footer>Estimate only, not a quote guarantee. <a href="index.html">All tools</a> · Built with AI assistance. © 2026 CleanStart Ops.</footer>
+<script>
+function calc(){const mins=+document.getElementById('mins').value||0,route=+document.getElementById('route').value||0,chem=+document.getElementById('chem').value||0,freq=+document.getElementById('freq').value||4.33,target=Math.min(90,+document.getElementById('target').value||0),current=+document.getElementById('current').value||0;
+const perStop=mins/60*route+chem,monthly=perStop*freq,floor=monthly/(1-target/100),margin=current?(current-monthly)/current*100:0,short=floor-current;
+out.innerHTML=`Cost per stop: <b>$${perStop.toFixed(0)}</b> · Monthly cost $${monthly.toFixed(0)} (${freq} visits)<br>Monthly price floor at ${target}% margin: <b>$${floor.toFixed(0)}/mo</b><br>At your current $${current.toFixed(0)}/mo: margin ${margin.toFixed(0)}%`+(short>0?`<br><b>Warning:</b> current price is $${short.toFixed(0)}/mo below your floor — about $${(short*12).toFixed(0)} a year on this one pool.`:'<br>Current price clears your floor.');}
+document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));calc();
+</script></body></html>

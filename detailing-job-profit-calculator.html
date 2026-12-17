@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Car Detailing Job Profit Calculator — Suggested Quote & Cost Floor</title>
+<meta name="description" content="Free auto detailing pricing calculator: vehicle size, service hours, pet hair and condition add-ons, labor and supplies to a suggested quote and break-even floor.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html">CleanStart Tools</a><nav><a href="cleaning-price-calculator.html">Cleaning Price</a><a href="cleaning-margin-calculator.html">Margin vs Markup</a><a href="airbnb-turnover-calculator.html">Airbnb Turnover</a><a href="junk-removal-price-calculator.html">Junk Removal</a><a href="pool-route-profit-calculator.html">Pool Route</a></nav></header>
+<main><h1>Car Detailing Job Profit Calculator</h1>
+<p>A full detail that takes two hours longer than planned can turn a good ticket into minimum wage. Price the <b>hours and condition</b>, not just the package name:</p>
+<div class="card">
+<label>Service (base hours for a sedan)<select id="service"><option value="1.5">Exterior wash &amp; wax (1.5 hrs)</option><option value="2">Interior only (2 hrs)</option><option value="4" selected>Full detail (4 hrs)</option><option value="6">Full detail + 1-step polish (6 hrs)</option></select></label>
+<label>Vehicle size<select id="vehicle"><option value="1" selected>Sedan / coupe</option><option value="1.25">SUV / truck (+25% time)</option><option value="1.5">3-row SUV / XL (+50% time)</option></select></label>
+<label>Condition add-on<select id="cond"><option value="0" selected>Well kept (+0 hrs)</option><option value="1">Pet hair (+1 hr)</option><option value="1.5">Heavy stains / odor (+1.5 hrs)</option><option value="2.5">Neglected / never detailed (+2.5 hrs)</option></select></label>
+<label>Labor cost per hour ($, incl. taxes/insurance)<input id="labor" type="number" value="30" min="0"></label>
+<label>Supplies &amp; consumables per job ($)<input id="supplies" type="number" value="25" min="0"></label>
+<label>Target margin (%)<input id="target" type="number" value="40" min="0" max="90"></label>
+<label>Your current price for this job ($)<input id="current" type="number" value="200" min="0"></label>
+<div class="result" id="out"></div>
+<p>One job checked. The full DetailProfit system prices every package by vehicle and condition, and tracks which jobs actually made money.</p>
+<a class="cta" href="https://zhenlu.gumroad.com/l/jspjo">DetailProfit — $29</a><a class="cta alt" href="https://zhenlu.gumroad.com/l/eqykt">Free margin spreadsheet</a>
+</div>
+<h2>How it works</h2>
+<p>Job hours = service base hours × vehicle size factor + condition add-on hours. Total cost = hours × labor rate + supplies — that is your break-even floor. Suggested quote = total cost ÷ (1 − target margin). Example: a sedan full detail at 4 hours, $30/hr labor and $25 of supplies costs $145, so a 40% margin points to about a $242 quote, in line with the roughly $240 mid-market level for a sedan full detail in many US areas. Quoting $200 for that same job leaves about a 28% margin — and one hour of unpriced pet hair wipes most of that out.</p>
+<h2>FAQ</h2>
+<p><b>Why charge for pet hair separately?</b> It is real time — often 45–90 extra minutes of vacuuming and extraction. Listing it as an add-on is easier than raising every package price. <b>Mobile or shop?</b> Mobile jobs should carry drive and setup time in the hours, or a travel fee. <b>What margin should I target?</b> Many detailers aim for 35–50% on labor-heavy packages before rent and marketing; if your quote only works at a 15% margin, the package or the price needs to change.</p>
+</main><footer>Estimate only, not a quote guarantee. <a href="index.html">All tools</a> · Built with AI assistance. © 2026 CleanStart Ops.</footer>
+<script>
+function calc(){const base=+document.getElementById('service').value||0,veh=+document.getElementById('vehicle').value||1,cond=+document.getElementById('cond').value||0,labor=+document.getElementById('labor').value||0,supplies=+document.getElementById('supplies').value||0,target=Math.min(90,+document.getElementById('target').value||0),current=+document.getElementById('current').value||0;
+const hours=base*veh+cond,laborCost=hours*labor,cost=laborCost+supplies,quote=cost/(1-target/100),margin=current?(current-cost)/current*100:0;
+out.innerHTML=`Job time: <b>${hours.toFixed(1)} hrs</b> · Labor $${laborCost.toFixed(0)} + supplies $${supplies.toFixed(0)}<br>Break-even cost floor: $${cost.toFixed(0)} · Suggested quote at ${target}% margin: <b>$${quote.toFixed(0)}</b><br>At your current $${current.toFixed(0)}: margin ${margin.toFixed(0)}%`+(margin<target?`<br><b>Warning:</b> current price is below your ${target}% target — raise the quote or charge the condition add-on.`:'<br>Current price meets your target margin.');}
+document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));calc();
+</script></body></html>
