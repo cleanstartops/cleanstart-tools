@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GSA MAS Schedule Health Check — Free | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute GSA MAS health check: schedule pricing, reporting and compliance evidence gaps. Instant score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/gsa-mas-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="GSA MAS Schedule Health Check">
+<meta property="og:description" content="Is your GSA Schedule still alive? Check mass mods, TDR, IFF, SAM, price list and sales pace in 2 minutes.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/gsa-mas-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this GSA MAS health check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"What does a GSA Schedule holder owe every month?","acceptedAnswer":{"@type":"Answer","text":"Since MAS Refresh 31 (April 2026), Transactional Data Reporting is mandatory for all SINs: line-item sales data monthly within 30 days of month end, plus the 0.75% Industrial Funding Fee remitted quarterly."}},{"@type":"Question","name":"Does a good score mean my Schedule is compliant?","acceptedAnswer":{"@type":"Answer","text":"No. This is a screening checklist, not legal advice and not a compliance guarantee. Only GSA and your contracting officer can judge your contract's standing."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="packaging-epr-check.html">Packaging EPR Check</a>
+<a href="gpsr-check.html">GPSR Check</a>
+<a href="legacy-system-check.html">Legacy System Check</a>
+</nav>
+</header>
+<main>
+<h1>Is Your <span class="gold">GSA MAS Schedule</span> Still Alive?</h1>
+<p>A GSA Schedule is not a trophy — it is a contract with monthly homework. Since <strong>Refresh 31 (April 2026)</strong>, Transactional Data Reporting is mandatory for every SIN: line-item sales data <strong>every month</strong>, the <strong>0.75% Industrial Funding Fee</strong> every quarter, mass modifications signed inside their window (usually 90 days), SAM.gov renewed yearly, and a minimum-sales bar of <strong>$100,000 in the first five years, $125,000 per option period after</strong>. Miss pieces quietly and the option simply does not get exercised. Answer 8 questions and get an instant health score with your exact gap list. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="period">1. Do you know your current contract period end date and option status?</label>
+<select id="period">
+<option value="0">No idea when this period ends</option>
+<option value="1">Rough year, never checked eLibrary / award docs</option>
+<option value="2">Yes — exact date, option count and renewal window on a calendar</option>
+</select>
+
+<label for="massmod">2. Mass modifications — is every required mass mod signed inside its window?</label>
+<select id="massmod">
+<option value="0">Unknown — nobody watches the Mass Mod system</option>
+<option value="1">We sign them when someone notices; backlog possible</option>
+<option value="2">Yes — monitored, signed within the window, evidence kept</option>
+</select>
+
+<label for="tdr">3. Monthly TDR sales reporting (all SINs since Refresh 31) — filed within 30 days of month end, including zero-sales months?</label>
+<select id="tdr">
+<option value="0">Not filing / thought quarterly was still fine</option>
+<option value="1">Filing, but late or missing zero months sometimes</option>
+<option value="2">Yes — every month on time, reconciled to invoicing</option>
+</select>
+
+<label for="iff">4. Industrial Funding Fee — 0.75% of Schedule sales remitted quarterly, in full?</label>
+<select id="iff">
+<option value="0">Not remitting / unsure what is owed</option>
+<option value="1">Paying, but never reconciled against reported sales</option>
+<option value="2">Yes — remitted quarterly and reconciled to the cent</option>
+</select>
+
+<label for="sam">5. SAM.gov registration — active, renewed yearly, details current?</label>
+<select id="sam">
+<option value="0">Lapsed or unknown</option>
+<option value="1">Active, but address / POC / size status may be stale</option>
+<option value="2">Yes — active, current, renewal date calendared</option>
+</select>
+
+<label for="pricelist">6. Price list and catalog — does GSA Advantage / Vendor Support Center match your awarded pricing and SINs?</label>
+<select id="pricelist">
+<option value="0">Stale — commercial prices moved, Schedule did not</option>
+<option value="1">Mostly current; EPA or deletions pending</option>
+<option value="2">Yes — awarded pricing, SINs and terms all current</option>
+</select>
+
+<label for="sales">7. Minimum-sales pace — on track for $100,000 (base) / $125,000 (option) this period?</label>
+<select id="sales">
+<option value="0">Zero or near-zero sales, no plan</option>
+<option value="1">Some sales, pace unclear or below the line</option>
+<option value="2">Yes — pace tracked against the threshold with headroom</option>
+</select>
+
+<label for="poc">8. Authorized negotiator and contract POCs — current people who still work there?</label>
+<select id="poc">
+<option value="0">Named people have left; nobody can sign mods</option>
+<option value="1">One person, no backup, contact details shaky</option>
+<option value="2">Yes — current negotiator plus backup, details verified</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 GSA 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get Your GSA Schedule Health Check (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">Document audit only — we never log into eOffer/eMod or the Sales Reporting Portal, never sign or submit for you, and this is not legal advice. AI-assisted analysis, findings checked against your contract documents.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>What keeping a GSA Schedule actually requires</h2>
+<ul>
+<li><strong>Monthly TDR:</strong> since Refresh 31 (April 2, 2026) every MAS SIN reports line-item transactional data monthly, within 30 days of month end — zero-sales months included.</li>
+<li><strong>Quarterly IFF:</strong> 0.75% of Schedule sales, remitted within 30 days of quarter end. Unpaid IFF becomes a contract debt to the government.</li>
+<li><strong>Mass mods:</strong> GSA-issued solicitation updates must be signed inside their acceptance window — usually 90 days, sometimes 60. A missed mass mod can cancel the contract.</li>
+<li><strong>Minimum sales:</strong> $100,000 in the first 60 months, $125,000 in each option period. GSA has been cancelling or not renewing contracts that miss the bar.</li>
+<li><strong>SAM.gov + price list:</strong> annual SAM renewal (a lapse suspends payment eligibility) and a Vendor Support Center price list that matches awarded pricing.</li>
+</ul>
+<p class="small">Full-service maintenance consultants publish $15,000–$30,000 per year; monthly plans run $99–$279; one-off renewal and price-increase packages $500–$750. Before signing any of them, know which obligations are actually broken. This check is a screening tool, not legal advice and not a compliance guarantee.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. General information only, not legal advice; verify before you spend.</footer>
+
+<script>
+(function(){
+  var weights={period:12,massmod:18,tdr:18,iff:14,sam:10,pricelist:12,sales:10,poc:6};
+  var maxRaw={period:2,massmod:2,tdr:2,iff:2,sam:2,pricelist:2,sales:2,poc:2};
+  var gaps={
+    period:"Pull your award documents and eLibrary listing: confirm period end, options remaining and the renewal submission window, then calendar it.",
+    massmod:"Log into the Mass Modification system and list every unsigned required mass mod with its deadline — this is the fastest way to lose a Schedule.",
+    tdr:"Reconcile TDR filings month by month since Refresh 31, including zero-sales months; late or missing reports are a compliance finding waiting to happen.",
+    iff:"Reconcile IFF remitted against reported Schedule sales quarter by quarter; any shortfall is a contract debt, not a rounding error.",
+    sam:"Renew or fix SAM.gov registration now and update address, POC and size status — a lapse suspends payment eligibility.",
+    pricelist:"Compare your published price list and catalog against awarded pricing and SINs; queue an EPA, deletion or correction mod for every mismatch.",
+    sales:"Compute sales-to-date against the $100k/$125k period threshold and the monthly pace needed; if the pace is impossible, decide early whether to invest or exit cleanly.",
+    poc:"File an administrative mod to name a current authorized negotiator plus a backup — without one, nobody can sign anything."
+  };
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0, missing=[];
+    for(var k in weights){
+      score+=weights[k]*(val(k)/maxRaw[k]);
+      if(val(k)<maxRaw[k]) missing.push(gaps[k]);
+    }
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=85){
+      band="HEALTHY — maintain and evidence it";
+      advice="<p>Reporting, fees, mass mods and pace are all covered. Keep the evidence file behind every filing and re-run this check each quarter.</p>";
+    }else if(score>=55){
+      band="ALIVE, WITH GAPS — close them below";
+      advice="<p>The contract is functioning, but GSA compliance is judged obligation by obligation. One unsigned mass mod or a string of missing TDR months can still sink an option exercise.</p>";
+    }else if(score>=30){
+      band="AT RISK — renewal is in doubt";
+      advice="<p>At this level the option exercise, not sales, is the threat. GSA reviews compliance and sales pace before extending; fix mass mods, reporting and IFF first, in that order.</p>";
+    }else{
+      band="CRITICAL — check whether it is already gone";
+      advice="<p>Unmonitored mass mods, missing reports and a stale SAM registration are how Schedules die quietly. Verify contract status in eLibrary today, then work the gap list top-down.</p>";
+    }
+    if(missing.length){
+      advice+="<p><strong>Your gap list:</strong></p><ul>"+missing.map(function(g){return "<li>"+g+"</li>";}).join("")+"</ul>";
+    }
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  ["period","massmod","tdr","iff","sam","pricelist","sales","poc"].forEach(function(id){
+    document.getElementById(id).addEventListener("change",update);
+  });
+  update();
+})();
+</script>
+</body>
+</html>

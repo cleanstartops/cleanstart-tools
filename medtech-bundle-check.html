@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MedTech Evidence Bundle Check — IVDR, MDSAP, EUDAMED | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute medtech evidence check across the IVDR transition clock, MDSAP certificate scope, EUDAMED status and PMS freshness. Instant score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/medtech-bundle-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="MedTech Evidence Bundle Check">
+<meta property="og:description" content="One device list, several regulators. IVDR deadlines, MDSAP scope and EUDAMED status hide in the same spreadsheet. Check in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/medtech-bundle-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this medtech evidence check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser."}}, {"@type": "Question", "name": "Why check IVDR, MDSAP and EUDAMED together?", "acceptedAnswer": {"@type": "Answer", "text": "Because the same coded device list feeds all of them. A device inside your IVDR application scope but outside your MDSAP certificate scope, or marketed in Canada with no matching licence flag, only becomes visible when the regimes are reconciled against each other. This check is screening only, not regulatory advice and not a compliance conclusion."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.small{color:#b8ae93;font-size:.92rem}footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="checks.html">IVDR Check</a><a href="checks.html">MDSAP Check</a></nav></header>
+<main>
+<h1>One Device List, <span class="gold">Several Regulators</span></h1>
+<p>Your legacy IVDs run on the <strong>Article 110 clock</strong> — Class B and sterile A notified-body applications by <strong>26 May 2027</strong>, written agreements by <strong>26 September 2027</strong>. Canada requires a valid <strong>MDSAP certificate</strong> behind every Class II/III/IV licence. <strong>EUDAMED</strong> registrations fell due in November 2026. The contradictions only show across regimes: a device inside your IVDR application scope but outside your MDSAP certificate scope, a Canada licence covering models your EU declaration dropped, PMS reports stale while CAPA aging grows. Answer 8 questions for an instant readiness score. Free, no sign-up — answers never leave your browser.</p>
+<div class="card"><form id="check" autocomplete="off">
+<label for="ivdr">1. IVDR transition clock — for every legacy Class B and sterile Class A IVD, do you hold the QMS date evidence and a dated notified-body application plan ahead of 26 May 2027 (agreement by 26 September 2027)?</label>
+<select id="ivdr"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="scope">2. Certificate scope — does your MDSAP certificate scope actually cover every site and device family behind your Canada Class II/III/IV licences, with surveillance dates calendared?</label>
+<select id="scope"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="eudamed">3. EUDAMED consistency — does your EUDAMED registration status match your live device list today, with discontinued devices removed and every marketed device registered?</label>
+<select id="eudamed"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="mdr">4. EU scope index — for MDR devices, do certificate scope flags and 2027/2028 legacy dates match the device list, device by device, with no blanks?</label>
+<select id="mdr"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="pms">5. PMS freshness — are PMS reports and trend reviews current for every legacy device, now that IVDR/MDR post-market rules already apply to them?</label>
+<select id="pms"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="capa">6. CAPA aging — is open CAPA aging tracked against the same device list, with nothing older than 180 days unexplained?</label>
+<select id="capa"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="change">7. Change control — are significant-change records linked per device, so a change flagged in one regime is visible in the others?</label>
+<select id="change"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="retrieval">8. Retrieval readiness — could you produce the full evidence row for any single device (EU track, certificate scope, licence, EUDAMED, PMS) within one working day?</label>
+<select id="retrieval"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">0 / 100</div>
+<div class="bar"><div id="bar"></div></div>
+<div class="band" id="band">Answer the 8 questions to see your readiness band.</div>
+<p class="small" id="advice"></p>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 醫材組合包 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the medtech evidence bundle check — from US$600</a>
+<p class="small">Screening only: evidence-gap inventory of your coded device index across IVDR transition, MDSAP scope and EUDAMED status. No applications, registrations or technical files, and no compliance conclusion.</p>
+</div></div>
+</main>
+<footer>CleanStart Tools — free evidence-readiness checks for regulated teams. AI-assisted content, human-reviewed. Independent tool, not affiliated with the European Commission, Health Canada or the FDA. Deadlines change by regulation and guidance; verify current requirements with your regulatory advisors.</footer>
+<script>
+const ids=["ivdr", "scope", "eudamed", "mdr", "pms", "capa", "change", "retrieval"];
+function upd(){let s=0;ids.forEach(id=>s+=+document.getElementById(id).value);
+document.getElementById('score').textContent=s+' / 100';
+document.getElementById('bar').style.width=s+'%';
+let b,a;
+if(s>=85){b='Audit-ready evidence file';a='Keep the cross-regime reconciliation on an annual cycle; watch the IVDR agreement deadline and MDSAP surveillance windows.';}
+else if(s>=60){b='Mostly documented, named gaps exposed';a='Close the cross-regime scope contradictions first: they are what assessors sample.';}
+else if(s>=35){b='Deadlines tracked, scopes unreconciled';a='Each regime may look managed alone while scopes disagree. One device list, one reconciliation, one fix list.';}
+else{b='Evidence file largely missing';a='Start with the bundle index check: which devices carry which regime exposure, and where the evidence is absent.';}
+document.getElementById('band').textContent=b;
+document.getElementById('advice').textContent=a;}
+ids.forEach(id=>document.getElementById(id).addEventListener('change',upd));upd();
+</script>
+</body>
+</html>

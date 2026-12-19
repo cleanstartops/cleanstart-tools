@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>U.S. Importer Evidence Bundle Check | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute importer evidence check across HTS consistency, Section 232 melt-and-pour, USMCA claim support and UFLPA traceability. Instant score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/importer-bundle-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="U.S. Importer Evidence Bundle Check">
+<meta property="og:description" content="One SKU list, four regimes. HTS, Section 232, USMCA and UFLPA evidence gaps hide in the same spreadsheet. Check in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/importer-bundle-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this importer evidence check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser."}}, {"@type": "Question", "name": "Why check HTS, Section 232, USMCA and UFLPA together?", "acceptedAnswer": {"@type": "Answer", "text": "Because the same SKU and supplier dataset feeds all four. A finished-goods origin country copied into the melt-and-pour field, a USMCA claim with no supplier statement behind it, or a high-priority UFLPA category with stale entity screening only becomes visible when the regimes are reconciled against each other. This check is screening only, not classification advice and not a compliance conclusion."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.small{color:#b8ae93;font-size:.92rem}footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="section232-check.html">Section 232 Check</a><a href="checks.html">USMCA Check</a></nav></header>
+<main>
+<h1>One SKU List, <span class="gold">Four Regimes</span></h1>
+<p>Your broker files the entries, but <strong>reasonable care is legally yours</strong> (19 U.S.C. 1484) — and CBP completed <strong>465 importer audits in FY2025</strong>, collecting about <strong>US$235 million</strong>. The exposure rarely sits in one regime: the same SKU list carries HTS consistency, <strong>Section 232</strong> melt-and-pour evidence, <strong>USMCA</strong> claim support and <strong>UFLPA</strong> traceability, and the contradictions between them — origin copied into the melt field, a preference claim with no supplier statement behind it — are invisible when each is checked alone. Answer 8 questions for an instant readiness score. Free, no sign-up — answers never leave your browser.</p>
+<div class="card"><form id="check" autocomplete="off">
+<label for="hts">1. HTS consistency — is every active SKU entered under one documented HTS code, with the reasoning (GRI, notes, rulings checked) on file, not just the code your broker inherited?</label>
+<select id="hts"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="drift">2. Entry drift — have the last 12 months of entry lines been checked for the same SKU entered under different HTS codes, origins or Chapter 99 lines?</label>
+<select id="drift"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="metal">3. Section 232 metal evidence — for steel and aluminum derivative SKUs, do you hold melt-and-pour / smelt-and-cast countries backed by mill certificates, with no line filed as unknown or copied from origin?</label>
+<select id="metal"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="usmca">4. USMCA claim support — for every line where preference was claimed, was a valid supplier statement or certification in force on the entry date, covering that SKU and period?</label>
+<select id="usmca"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="uflpa">5. UFLPA traceability — for high-priority categories (aluminum, cotton, PVC, silica, steel and others), could you produce tier-by-tier traceability documents before a detention, not after?</label>
+<select id="uflpa"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="screening">6. Entity screening — is supplier screening against the UFLPA Entity List (and related lists) refreshed on a schedule, with the screening date recorded per supplier?</label>
+<select id="screening"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="supplier">7. Supplier terms — do purchase terms require evidence (metal countries, origin statements, tier documents) before shipment, with a named owner and deadline for chasing gaps?</label>
+<select id="supplier"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="retrieval">8. Retrieval readiness — could you produce the full evidence trail for any single entry line (HTS basis, metal country, claim support, traceability) within one working day of a CBP or broker request?</label>
+<select id="retrieval"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">0 / 100</div>
+<div class="bar"><div id="bar"></div></div>
+<div class="band" id="band">Answer the 8 questions to see your readiness band.</div>
+<p class="small" id="advice"></p>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 進口商組合包 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the importer evidence bundle check — from US$600</a>
+<p class="small">Screening only: evidence-gap inventory of your coded SKU and entry index across four regimes. Not classification advice, no entries filed, no duty calculated, no compliance conclusion. Your broker confirms classification and reporting.</p>
+</div></div>
+</main>
+<footer>CleanStart Tools — free evidence-readiness checks for regulated teams. AI-assisted content, human-reviewed. Independent tool, not affiliated with CBP, BIS or USTR. Rules change by proclamation, CSMS message and list update; verify current guidance with your licensed customs broker.</footer>
+<script>
+const ids=['hts','drift','metal','usmca','uflpa','screening','supplier','retrieval'];
+function upd(){let s=0;ids.forEach(id=>s+=+document.getElementById(id).value);
+document.getElementById('score').textContent=s+' / 100';
+document.getElementById('bar').style.width=s+'%';
+let b,a;
+if(s>=85){b='Audit-ready evidence file';a='Keep the cross-regime reconciliation on an annual cycle; watch list expansions and blanket expiries.';}
+else if(s>=60){b='Mostly documented, named gaps exposed';a='Close the cross-regime contradictions first: they are what an auditor samples.';}
+else if(s>=35){b='Filing on assumptions in places';a='Some regimes are documented, others rest on broker habit. One dataset, one reconciliation, one chase list.';}
+else{b='Reasonable-care file largely missing';a='Start with the bundle index check: which SKUs carry which regime exposure, and where the evidence is absent.';}
+document.getElementById('band').textContent=b;
+document.getElementById('advice').textContent=a;}
+ids.forEach(id=>document.getElementById(id).addEventListener('change',upd));upd();
+</script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HTS Classification Risk Check — Free Self-Assessment | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute HTS check: classification consistency, ruling support and evidence risk across SKUs. Instant score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/hts-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="HTS Classification Risk Check">
+<meta property="og:description" content="De minimis is gone and every SKU needs a defensible 10-digit HTS code. How strong is your reasonable-care file? Free 2-minute check, instant score.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/hts-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this HTS risk check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"Who is legally responsible for HTS classification?","acceptedAnswer":{"@type":"Answer","text":"The importer of record. Under 19 U.S.C. 1484 the importer must use reasonable care; relying on a broker or supplier code without documentation does not transfer that duty."}},{"@type":"Question","name":"What can misclassification cost?","acceptedAnswer":{"@type":"Answer","text":"Under 19 U.S.C. 1592, negligent misclassification can be penalized up to twice the lost duties (20% of dutiable value if no duty was lost), gross negligence up to four times, fraud up to the domestic value of the goods, plus the duties owed."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="legacy-system-check.html">Legacy System Check</a>
+<a href="gpsr-check.html">GPSR Check</a>
+<a href="checks.html">SDS Check</a>
+</nav>
+</header>
+<main>
+<h1>How Exposed Is Your Catalog to <span class="gold">HTS Misclassification?</span></h1>
+<p>The $800 de minimis exemption has been suspended since August 29, 2025 — every imported SKU now needs a defensible 10-digit HTS code, and the importer of record (not your broker, not your supplier) carries the legal duty of reasonable care. Answer 8 questions and get an instant exposure score. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="source">1. Where did your current HTS codes come from?</label>
+<select id="source">
+<option value="3">Supplier / factory suggested them</option>
+<option value="3">Copied from a competitor listing or marketplace page</option>
+<option value="2">Broker added them at entry, no written reasoning</option>
+<option value="1">AI tool or software, reasoning saved</option>
+<option value="0">Documented review: GRI analysis + ruling research on file</option>
+</select>
+
+<label for="docs">2. For your top-selling SKU, could you show CBP <em>why</em> that code is right?</label>
+<select id="docs">
+<option value="3">No — just the code in a spreadsheet</option>
+<option value="2">Maybe — emails with the broker somewhere</option>
+<option value="1">Yes — a short memo with candidate codes considered</option>
+<option value="0">Yes — memo plus CROSS rulings or a binding ruling</option>
+</select>
+
+<label for="ch99">3. Do you check Chapter 99 additional duties (Section 301 / 232) per SKU and origin?</label>
+<select id="ch99">
+<option value="3">No — we only look at the base rate</option>
+<option value="2">Broker handles it, we never verify</option>
+<option value="1">Checked once when the product launched</option>
+<option value="0">Re-checked whenever tariff actions change</option>
+</select>
+
+<label for="ambiguous">4. How many SKUs are genuinely ambiguous (composite goods, sets, new materials, electronics with multiple functions)?</label>
+<select id="ambiguous">
+<option value="0">None — simple, single-material products</option>
+<option value="1">A few</option>
+<option value="2">About a quarter of the catalog</option>
+<option value="3">Half or more</option>
+</select>
+
+<label for="volume">5. Annual customs value of your imports?</label>
+<select id="volume">
+<option value="0">Under $50k</option>
+<option value="1">$50k – $250k</option>
+<option value="2">$250k – $1M</option>
+<option value="3">Over $1M</option>
+</select>
+
+<label for="origins">6. Countries of origin you import from?</label>
+<select id="origins">
+<option value="0">One, no additional-duty actions</option>
+<option value="1">One, with Section 301/232 exposure (e.g. China, steel/aluminum goods)</option>
+<option value="2">Several, mixed exposure</option>
+<option value="3">Several, and origin is sometimes unclear / transshipped</option>
+</select>
+
+<label for="changes">7. When a product changes (material, supplier, design), what happens to its HTS code?</label>
+<select id="changes">
+<option value="3">Code stays the same, nobody re-checks</option>
+<option value="2">We ask the supplier if it still fits</option>
+<option value="1">We re-check informally</option>
+<option value="0">Formal re-classification with updated memo</option>
+</select>
+
+<label for="records">8. Entry records and classification reasoning kept for 5 years?</label>
+<select id="records">
+<option value="3">No / not sure where they are</option>
+<option value="2">Broker keeps everything, we hold nothing</option>
+<option value="1">Entries kept, reasoning not documented</option>
+<option value="0">Entries + reasoning memos archived and retrievable</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: replace placeholder with real Fiverr gig URL after publishing -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Catalog Classification Health Check (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">Research and documentation only — not a customs broker, no entry filing, not legal advice. The importer of record remains responsible for classification; high-stakes SKUs deserve a CBP binding ruling.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Why the code alone is not enough</h2>
+<ul>
+<li><strong>Reasonable care is yours:</strong> under 19 U.S.C. 1484 the importer of record must use reasonable care. "My supplier/broker gave me the code" is not a defense without a documented basis.</li>
+<li><strong>Penalties scale with culpability:</strong> negligence up to 2× lost duties, gross negligence up to 4×, fraud up to the domestic value of the goods (19 U.S.C. 1592) — plus the duties themselves, across a 5-year lookback.</li>
+<li><strong>Chapter 99 is where the money is:</strong> a duty-free base rate can still carry 25% Section 301 or 50% Section 232 additional duty depending on the 10-digit line and origin.</li>
+<li><strong>Documentation is the asset:</strong> a memo showing GRI analysis, candidate codes rejected, and CROSS rulings considered is exactly what CBP mitigation guidelines reward.</li>
+</ul>
+<p class="small">This check is a screening estimate, not a classification opinion. A paid health check reviews your actual catalog SKU by SKU: candidate codes compared, Chapter 99 stack verified per origin, ambiguous SKUs flagged for a binding ruling, and a reasonable-care memo you can hand your broker.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you ship.</footer>
+
+<script>
+(function(){
+  var fields=["source","docs","ch99","ambiguous","volume","origins","changes","records"];
+  var weights={source:18,docs:18,ch99:16,ambiguous:12,volume:10,origins:10,changes:8,records:8};
+  var maxRaw={source:3,docs:3,ch99:3,ambiguous:3,volume:3,origins:3,changes:3,records:3};
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=70){
+      band="HIGH EXPOSURE — audit before your next entry";
+      advice="<p>Your codes rest on supplier suggestions or undocumented broker lines, Chapter 99 is unverified, and there is no reasoning file. One CBP inquiry (CF-28) would find nothing to show. Prioritize: freeze new SKUs until classified with memos, verify the Chapter 99 stack on your top 10 SKUs by value, and get a catalog health check.</p><p>If you already suspect past entries were wrong, talk to trade counsel about prior disclosure before CBP finds it — disclosed negligence can cap at interest on the duties owed.</p>";
+    }else if(score>=45){
+      band="ELEVATED EXPOSURE — document within the quarter";
+      advice="<p>The codes may be right, but you cannot prove reasonable care, and tariff layers have moved since you last checked. A catalog health check turns spreadsheet codes into a defensible file and flags the ambiguous SKUs worth a binding ruling.</p>";
+    }else if(score>=25){
+      band="MODERATE EXPOSURE — tighten the file";
+      advice="<p>Reasonable basics. Priorities: memos for your highest-value SKUs, a Chapter 99 re-check whenever a new tariff action lands, and a trigger to re-classify when materials or suppliers change.</p>";
+    }else{
+      band="LOW EXPOSURE — keep the discipline";
+      advice="<p>Documented reasoning, Chapter 99 verified, records retrievable. You probably don't need a health check. Re-run this after any product-line, supplier, or tariff-action change.</p>";
+    }
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

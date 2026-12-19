@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skid Steer Value Check — Free Auction-Comp Estimate | CleanStart Tools</title>
+<meta name="description" content="Free skid steer value estimate from public auction sales: auction range and dealer asking range. Not a certified appraisal.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/equipment-value-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="What Is Your Skid Steer Actually Worth?">
+<meta property="og:description" content="Dealer asking prices run 8–15% above what machines actually sell for. Free estimate built on public auction results — see both ranges before you buy or sell.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/equipment-value-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this a certified appraisal?","acceptedAnswer":{"@type":"Answer","text":"No. This is a free market estimate from public auction results. It is not a USPAP appraisal and cannot be used for loans, courts, tax filings, or insurance claims. For those, hire a certified machinery and equipment appraiser."}},{"@type":"Question","name":"Where do the numbers come from?","acceptedAnswer":{"@type":"Answer","text":"A small hand-maintained sample of publicly posted auction results (Construction Equipment Guide auction results for Bobcat S650, May–Nov 2026) plus published price guides. The sample size and sources are shown on the page."}},{"@type":"Question","name":"Why two ranges?","acceptedAnswer":{"@type":"Answer","text":"Auction hammer prices and dealer asking prices are different markets. Asking prices typically run 8–15% above realized sale prices, so we show both."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.1rem;font-weight:800;color:#c9a227;line-height:1.15}
+.result .band{font-size:1.1rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+table{width:100%;border-collapse:collapse;font-size:.93rem;margin:10px 0}
+th,td{border-bottom:1px solid #3a3320;padding:7px 8px;text-align:left}
+th{color:#c9a227}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+<a href="pressure-washing-quote-calculator.html">Pressure Washing</a>
+<a href="legacy-system-check.html">Legacy System Check</a>
+</nav>
+</header>
+<main>
+<h1>What Is Your Skid Steer <span class="gold">Actually Worth?</span></h1>
+<p>Dealer asking prices typically run <strong>8–15% above</strong> what machines actually sell for, and a certified USPAP appraisal starts around $295 per machine with a 7–10 business day wait. For a buy/sell decision you usually just need the range. Pick your machine below — free, no sign-up, your answers never leave your browser.</p>
+<p class="small"><strong>Scope of this free tool:</strong> skid steer loaders only, anchored on the Bobcat S650 (the most commonly traded model) with a small hand-maintained sample of public auction results. This is a market estimate, <strong>not a certified appraisal and not a USPAP report</strong>.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="model">1. Model</label>
+<select id="model">
+<option value="1.00" selected>Bobcat S650 (mid-frame, 74 hp) — anchor model, real sample data</option>
+<option value="0.82">Bobcat S570 / S590 (small-frame)</option>
+<option value="1.05">Caterpillar 262D / 262D3 (mid-frame)</option>
+<option value="0.95">John Deere 320G / 324G (mid-frame)</option>
+<option value="1.18">Bobcat S750 / S770 or Cat 272D (large-frame)</option>
+</select>
+
+<label for="year">2. Model year</label>
+<select id="year">
+<option value="2024">2023–2025</option>
+<option value="2021">2020–2022</option>
+<option value="2018" selected>2017–2019</option>
+<option value="2015">2014–2016</option>
+<option value="2012">2011–2013</option>
+<option value="2009">2010 or older</option>
+</select>
+
+<label for="hours">3. Hours on the meter</label>
+<select id="hours">
+<option value="750">Under 1,000 hrs</option>
+<option value="1750">1,000–2,500 hrs</option>
+<option value="3250" selected>2,500–4,000 hrs</option>
+<option value="5000">4,000–6,000 hrs</option>
+<option value="7000">Over 6,000 hrs</option>
+</select>
+
+<label for="condition">4. Condition</label>
+<select id="condition">
+<option value="1.12">Excellent — serviced, tight pins, good tires, enclosed cab with heat/AC</option>
+<option value="1.00" selected>Good — works as it should, normal wear</option>
+<option value="0.85">Fair — leaks, worn tires, cosmetic damage, needs work</option>
+<option value="0.62">Poor / non-running — major repair needed</option>
+</select>
+
+<label for="purpose">5. What do you need the number for?</label>
+<select id="purpose">
+<option value="trade" selected>Buying or selling — pricing a deal</option>
+<option value="fleet">Pricing several machines / a whole fleet</option>
+<option value="formal">Loan, insurance, estate, divorce, tax, or court</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="small">Estimated auction value (hammer price range)</div>
+<div class="score" id="range">–</div>
+<div class="band" id="asking"></div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO(主管): Fiverr comp-pack Gig 發布後把下面 placeholder 連結換成真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Comp Pack for Up to 5 Machines (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">Comp pack = cleaned comparable-sales table with sources, adjustment grid, and a pricing recommendation for each machine — built for appraisers, sellers, and estate/fleet sales. Market research only: not a certified appraisal, not USPAP. AI-assisted research, every comp traced to a public sale record.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>The sample behind this estimate (SAMPLE data)</h2>
+<p>Real publicly posted auction results for the anchor model, hand-collected — not scraped, not a purchased database. Hammer prices, before buyer's premium, tax, and transport.</p>
+<table>
+<tr><th>Sale month</th><th>Machine</th><th>Hammer price</th><th>Source type</th></tr>
+<tr><td>Nov 2026</td><td>2018 Bobcat S650</td><td>$23,650</td><td>Public auction results (CEG)</td></tr>
+<tr><td>Oct 2026</td><td>2018 Bobcat S650</td><td>$16,500</td><td>Public auction results (CEG)</td></tr>
+<tr><td>Oct 2026</td><td>2014 Bobcat S650</td><td>$25,854</td><td>Public auction results (CEG)</td></tr>
+<tr><td>Sep 2026</td><td>2019 Bobcat S650</td><td>$26,000</td><td>Public auction results (CEG)</td></tr>
+<tr><td>Sep 2026</td><td>2019 Bobcat S650</td><td>$19,000</td><td>Public auction results (CEG)</td></tr>
+<tr><td>Sep 2026</td><td>2018 Bobcat S650</td><td>$19,000</td><td>Public auction results (CEG)</td></tr>
+<tr><td>Aug 2026</td><td>2023 Bobcat S650</td><td>$32,000</td><td>Public auction results (CEG)</td></tr>
+<tr><td>Jul 2026</td><td>2018 Bobcat S650</td><td>$27,951</td><td>Public auction results (CEG)</td></tr>
+</table>
+<p class="small">Sample: 8 sales, May–Nov 2026 window, via Construction Equipment Guide's public Bobcat S650 auction-results page; cross-checked against published 2026 price guides (S650 with 1,500–3,000 hrs typically $26,000–$38,000 retail/asking; used guide band $20,000–$30,000). Hours and condition were not published for every lot, which is exactly why this tool gives a range, not a single number — and why a paid comp pack verifies each comparable before you rely on it. Auction prices exclude buyer's premium (often ~10%), tax, and transport.</p>
+</div>
+
+<div class="card">
+<h2>When you need more than a range</h2>
+<ul>
+<li><strong>Loan, insurance claim, estate, divorce, tax, court:</strong> you need a certified USPAP appraisal from a credentialed appraiser (single machine from ~$295, fleets quoted per job). This page cannot substitute for that.</li>
+<li><strong>Several machines at once:</strong> per-machine appraisals add up. A comp pack covering up to 5–25 machines with sources and adjustments is the cheaper way to price a fleet, an estate sale, or an appraiser's workfile.</li>
+<li><strong>One machine, just for yourself:</strong> the free range above is probably enough. Don't pay anyone — including us — for a single informal number.</li>
+</ul>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you buy or sell. Not a certified appraisal.</footer>
+
+<script>
+(function(){
+  // Anchor: Bobcat S650 auction hammer value by year band, calibrated to the
+  // SAMPLE public results table above (2017-2019 machines clustered $16.5k-$28k,
+  // median ~$21k at typical hours) and published 2026 guides.
+  var baseByYear={2024:32000,2021:27000,2018:21000,2015:16500,2012:12500,2009:9000};
+  function fmt(n){return "$"+(Math.round(n/250)*250).toLocaleString("en-US");}
+  function update(){
+    var model=parseFloat(document.getElementById("model").value);
+    var year=parseInt(document.getElementById("year").value,10);
+    var hours=parseInt(document.getElementById("hours").value,10);
+    var cond=parseFloat(document.getElementById("condition").value);
+    var purpose=document.getElementById("purpose").value;
+    // Hours adjustment: ~ -4.5% per 1,000 hrs away from 3,250-hr reference, capped.
+    var hourFactor=1-0.045*((hours-3250)/1000);
+    hourFactor=Math.max(0.72,Math.min(1.22,hourFactor));
+    var mid=baseByYear[year]*model*hourFactor*cond;
+    var low=mid*0.85, high=mid*1.15;
+    document.getElementById("range").textContent=fmt(low)+" – "+fmt(high);
+    document.getElementById("asking").textContent="Dealer asking-price range for the same machine: about "+fmt(low*1.08)+" – "+fmt(high*1.15);
+    document.getElementById("barfill").style.width=Math.min(100,Math.round(mid/450))+"%";
+    var advice;
+    if(purpose==="formal"){
+      advice="<p><strong>For a loan, insurer, estate, divorce, tax filing, or court, this estimate is not enough</strong> — you need a certified USPAP appraisal from a credentialed machinery appraiser (single machine from ~$295). What we can do is prepare the comparable-sales pack that supports that appraisal or your negotiation, with every sale sourced.</p>";
+    }else if(purpose==="fleet"){
+      advice="<p>Pricing machines one by one is where the money leaks: certified appraisals run ~$295+ per machine and free tools only cover one model at a time. A comp pack prices up to 5 machines (Standard up to 10, Premium up to 25) in one sourced table with adjustments — built for fleet sales, estates, and appraiser workfiles.</p>";
+    }else{
+      advice="<p>Bid or ask inside the auction range if you want the machine to move; price near the asking range only with service records, good tires, and patience. Remember the hammer price excludes buyer's premium (~10%), tax, and transport — budget those on top.</p>";
+    }
+    document.getElementById("advice").innerHTML=advice;
+  }
+  ["model","year","hours","condition","purpose"].forEach(function(id){
+    document.getElementById(id).addEventListener("change",update);
+  });
+  update();
+})();
+</script>
+</body>
+</html>

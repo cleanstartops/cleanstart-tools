@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mineral Royalty Health Check — Is Your Royalty Check Short? | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute self-check for mineral and royalty owners: deductions, decimal interest, state production records, and price checks. Instant score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/mineral-royalty-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Is Your Royalty Check Short? Free Mineral Royalty Health Check">
+<meta property="og:description" content="Post-production deductions, wrong decimals, and volumes that don't match state records quietly shrink royalty checks. Answer 8 questions, get an instant score.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/mineral-royalty-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this royalty health check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"Is this legal advice?","acceptedAnswer":{"@type":"Answer","text":"No. This is a screening and reconciliation tool. It does not interpret your lease, pursue claims, or guarantee recovery. For legal questions, consult an oil and gas attorney in your state."}},{"@type":"Question","name":"What does the score mean?","acceptedAnswer":{"@type":"Answer","text":"A 0-100 screening estimate based on deduction size, lease language, decimal verification, state-record checks, price checks, suspense history, and time since your last review. A high score means a statement reconciliation is worth doing, not that underpayment is proven."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.95rem}
+th,td{border-bottom:1px solid #3a3320;padding:8px 6px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:#c9a227}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="legacy-system-check.html">Legacy System Check</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+</nav>
+</header>
+<main>
+<h1>Is Your <span class="gold">Royalty Check</span> Short?</h1>
+<p>Operators deduct gathering, compression, processing, and transportation before calculating many royalty checks. Whether your lease allows those deductions — and whether the volumes and prices on your statement match state production records — is rarely checked. Answer 8 questions and get an instant screening score. Free, no sign-up — your answers never leave your browser.</p>
+<p class="small">Texas owners: royalty underpayment claims are generally subject to a four-year limitations period, and each monthly check starts its own clock. This page is general information, not legal advice.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="deductions">1. How large are the post-production deductions on your statement?</label>
+<select id="deductions">
+<option value="3">Over 15% of gross value</option>
+<option value="2" selected>5–15% of gross value</option>
+<option value="1">Under 5%</option>
+<option value="0">No deductions shown</option>
+<option value="2">I don't know / can't tell from the statement</option>
+</select>
+
+<label for="lease">2. What does your lease say about deductions?</label>
+<select id="lease">
+<option value="3">It says free of cost / gross proceeds / no deductions</option>
+<option value="2">It caps deductions or limits them to specific costs</option>
+<option value="1">It values royalty at the wellhead (deductions expected)</option>
+<option value="2">I've never read it / don't have a copy</option>
+</select>
+
+<label for="decimal">3. Have you verified your decimal interest (net revenue interest)?</label>
+<select id="decimal">
+<option value="3">It changed, or differs between operators / division orders</option>
+<option value="2">Never verified it</option>
+<option value="0">Verified against my deed and unit acreage</option>
+</select>
+
+<label for="records">4. Have you compared statement volumes with state production records?</label>
+<select id="records">
+<option value="3">Yes — they don't match</option>
+<option value="2" selected>Never compared</option>
+<option value="0">Yes — they match within a small tolerance</option>
+</select>
+
+<label for="price">5. Have you compared the price paid with a regional benchmark?</label>
+<select id="price">
+<option value="3">Yes — paid price is consistently well below benchmark</option>
+<option value="2">Never compared</option>
+<option value="1">Compared once; roughly in line</option>
+<option value="0">Checked regularly; in line after basis differences</option>
+</select>
+
+<label for="suspense">6. Has money ever been held in suspense, or payments stopped and restarted?</label>
+<select id="suspense">
+<option value="3">Yes — still held, or released without explanation</option>
+<option value="2">Yes — released, but I never verified the amount</option>
+<option value="0">No</option>
+<option value="1">Don't know</option>
+</select>
+
+<label for="review">7. When did anyone last reconcile your statements?</label>
+<select id="review">
+<option value="3">Never</option>
+<option value="2">More than 3 years ago</option>
+<option value="1">1–3 years ago</option>
+<option value="0">Within the last year</option>
+</select>
+
+<label for="amount">8. Roughly how much royalty do you receive per month? (scope check, not scored)</label>
+<select id="amount">
+<option value="high">Over $1,000/month</option>
+<option value="mid">$300–$1,000/month</option>
+<option value="low">Under $300/month</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO(主管): Fiverr 礦權健檢 Gig 發布後把下面 placeholder 連結換成真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Fixed-Price Royalty Health Check (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">Reconciliation and documentation only — not legal advice, no claim filing, no guaranteed recovery. Never send bank details, passwords, or full account numbers.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>What a reconciliation actually checks</h2>
+<ul>
+<li><strong>Deductions vs. lease language:</strong> gathering, compression, processing, and transport charges compared with what your royalty clause permits or caps.</li>
+<li><strong>Volumes vs. state records:</strong> statement volumes compared with production reported to the state (in Texas, the Railroad Commission's Production Data Query, by lease).</li>
+<li><strong>Price vs. benchmark:</strong> the price you were paid compared with regional index prices, allowing for basis and quality differences.</li>
+<li><strong>Decimal interest:</strong> the fraction on your statement checked for consistency across division orders and operators.</li>
+</ul>
+<p class="small">A screening score is not proof of underpayment. Allocation methods, timing lags, and benchmark basis differences can explain some gaps — which is exactly what a document-level reconciliation sorts out.</p>
+</div>
+
+<div class="card">
+<h2>Sample result (synthetic data)</h2>
+<p>One Texas gas well, 12 months of statements reconciled against public production records. This is a worked example with invented numbers, not a real client.</p>
+<table>
+<tr><th>Item</th><th>Amount</th></tr>
+<tr><td>Net royalty actually paid (12 months)</td><td>$3,922</td></tr>
+<tr><td>Deductions above the lease cap (18% taken, 10% allowed)</td><td>+$442</td></tr>
+<tr><td>Statement volumes 8% below state-reported volumes</td><td>+$341</td></tr>
+<tr><td>Paid price 6% below regional benchmark</td><td>+$272</td></tr>
+<tr><td><strong>Indicated shortfall for the year</strong></td><td><strong>$1,055 (27% of paid)</strong></td></tr>
+</table>
+<p class="small">Whether any of that is recoverable depends on the lease, allocation rules, and state law — a question for an oil and gas attorney, armed with the reconciliation.</p>
+</div>
+
+<div class="card">
+<h2>What to gather before a health check</h2>
+<ul>
+<li>12 months of royalty statements (account numbers blacked out)</li>
+<li>The royalty and deduction pages of your lease</li>
+<li>Division order showing your decimal interest</li>
+<li>Well name, API number, or lease number, and the county/state</li>
+</ul>
+<p class="small">No bank information, passwords, or original documents are ever needed.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators and owners. Screening estimates only, not legal, tax, or investment advice.</footer>
+
+<script>
+(function(){
+  var fields=["deductions","lease","decimal","records","price","suspense","review"];
+  var weights={deductions:20,lease:18,decimal:14,records:16,price:12,suspense:8,review:12};
+  var maxRaw={deductions:3,lease:3,decimal:3,records:3,price:3,suspense:3,review:3};
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=65){
+      band="WORTH RECONCILING — several red flags at once";
+      advice="<p>Your answers show multiple places where money can leak: deductions your lease may not allow, unverified decimals, or volumes never checked against state records. Gather 12 months of statements, your lease royalty pages, and your division order, and get them reconciled before older months age out of reach.</p>";
+    }else if(score>=40){
+      band="CHECK SOON — enough flags to justify a look";
+      advice="<p>Nothing here proves underpayment, but you have not verified the items where errors most often hide. A one-well, 12-month reconciliation is the cheapest way to turn suspicion into numbers.</p>";
+    }else if(score>=20){
+      band="MONITOR — basics look covered";
+      advice="<p>You have checked some of the key items. Keep statements, re-verify your decimal after any operator transfer or inheritance, and re-run this check if deductions jump or payments stop and restart.</p>";
+    }else{
+      band="LOW FLAGS — keep doing what you're doing";
+      advice="<p>Your deductions, decimal, volumes, and prices have been verified recently. You probably do not need a paid reconciliation right now. Re-check after a new well, a new operator, or a lease amendment.</p>";
+    }
+    if(document.getElementById("amount").value==="low"){
+      advice+="<p><strong>Honest scope note:</strong> under roughly $300/month, a $300 health check rarely pays unless several wells or years are involved. Message first with rough amounts before ordering.</p>";
+    }
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  document.getElementById("amount").addEventListener("change",update);
+  update();
+})();
+</script>
+</body>
+</html>

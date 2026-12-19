@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Importer Monthly Monitoring Check | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute check: does your importer evidence file stay current between audits? New SKUs, new entries, list changes and blanket expiries, scored instantly.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/importer-monitor-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Importer Monthly Monitoring Check">
+<meta property="og:description" content="An audit fixes last year. Entries keep arriving. Check whether your HTS, Section 232, USMCA and UFLPA evidence stays current month to month.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/importer-monitor-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this importer monitoring check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser."}}, {"@type": "Question", "name": "Why monitor importer evidence monthly instead of auditing once a year?", "acceptedAnswer": {"@type": "Answer", "text": "Because the exposure renews monthly: new SKUs get entered under inherited codes, Section 232 derivative lists expand in inclusion windows, USMCA blanket statements expire each calendar year, and UFLPA Entity List screening goes stale. A one-time reconciliation decays from the next entry. Monthly delta monitoring reconciles only what changed, so gaps are flagged while they are still one entry old, not one audit cycle old. Screening only, not classification advice and not a compliance conclusion."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.small{color:#b8ae93;font-size:.92rem}footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="importer-bundle-check.html">Importer Bundle Check</a><a href="section232-check.html">Section 232 Check</a></nav></header>
+<main>
+<h1>An Audit Fixes Last Year. <span class="gold">Entries Keep Arriving.</span></h1>
+<p>Consultants sell monthly importer monitoring at <strong>US$400–1,000 a month</strong> for a reason: the evidence file decays on a monthly clock. New SKUs inherit codes nobody documented, <strong>Section 232</strong> derivative lists expand in inclusion windows, <strong>USMCA</strong> blanket statements expire every December 31, and <strong>UFLPA</strong> entity screening goes stale while entry volume rises. A one-time reconciliation is out of date at the next entry. Answer 8 questions to score whether your file stays current between audits. Free, no sign-up — answers never leave your browser.</p>
+<div class="card"><form id="check" autocomplete="off">
+<label for="newsku">1. New SKUs — when a new SKU is first entered, is its HTS code, origin and metal-country evidence documented before the entry, not reconstructed after?</label>
+<select id="newsku"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="delta">2. Monthly delta — does anyone reconcile this month's entry lines against the SKU master for code, origin or Chapter 99 drift?</label>
+<select id="delta"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="lists">3. List changes — when Section 232 inclusions or the UFLPA Entity List update, is your active SKU and supplier list re-screened against the change within the month?</label>
+<select id="lists"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="blanket">4. Expiry calendar — do you track USMCA blanket statement expiries and supplier evidence deadlines on a calendar with owners, before Q4?</label>
+<select id="blanket"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="chase">5. Chase discipline — do supplier evidence gaps have a named owner, a deadline, and a monthly aging report until closed?</label>
+<select id="chase"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="screening">6. Screening freshness — is supplier entity screening refreshed at least quarterly, with the date recorded per supplier code?</label>
+<select id="screening"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="trend">7. Trend visibility — could you say whether evidence gaps are growing or shrinking over the last 6 months, by regime?</label>
+<select id="trend"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="retrieval">8. Retrieval — for an entry filed last month, could you produce its full evidence trail within one working day?</label>
+<select id="retrieval"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">0 / 100</div>
+<div class="bar"><div id="bar"></div></div>
+<div class="band" id="band">Answer the 8 questions to see your monitoring band.</div>
+<p class="small" id="advice"></p>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 訂閱監測 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Monthly importer evidence monitoring — from US$150/month</a>
+<p class="small">Delta monitoring of your coded SKU and entry index across HTS, Section 232, USMCA and UFLPA. Not classification advice, no entries filed, no duty calculated, no compliance conclusion. Your broker confirms classification and reporting.</p>
+</div></div>
+</main>
+<footer>CleanStart Tools — free evidence-readiness checks for regulated teams. AI-assisted content, human-reviewed. Independent tool, not affiliated with CBP, BIS or USTR. Rules change by proclamation, CSMS message and list update; verify current guidance with your licensed customs broker.</footer>
+<script>
+const ids=['newsku','delta','lists','blanket','chase','screening','trend','retrieval'];
+function upd(){let s=0;ids.forEach(id=>s+=+document.getElementById(id).value);
+document.getElementById('score').textContent=s+' / 100';
+document.getElementById('bar').style.width=s+'%';
+let b,a;
+if(s>=85){b='File stays current between audits';a='Keep the monthly delta cycle; the remaining risk is list-change months.';}
+else if(s>=60){b='Mostly current, decay in named places';a='Close the monthly drift first: new SKUs and expiry dates are where audits sample.';}
+else if(s>=35){b='Audit-ready once, decaying since';a='A one-time fix is aging. Monthly delta monitoring costs less than the next clean-up.';}
+else{b='Evidence file frozen at last audit';a='Start with the one-time bundle reconciliation, then monitor the delta monthly.';}
+document.getElementById('band').textContent=b;
+document.getElementById('advice').textContent=a;}
+ids.forEach(id=>document.getElementById(id).addEventListener('change',upd));upd();
+</script>
+</body>
+</html>

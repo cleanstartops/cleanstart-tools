@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Packaging EPR Readiness Check for US Sellers — Free | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute packaging EPR check for US sellers: seven-state obligation, registration and reporting readiness. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/packaging-epr-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Packaging EPR Readiness Check for US Sellers">
+<meta property="og:description" content="Seven states, seven thresholds, one May 31 report. Check whether you owe packaging EPR duties — and what data you are missing — in 2 minutes.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/packaging-epr-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this packaging EPR check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"Which states have packaging EPR laws?","acceptedAnswer":{"@type":"Answer","text":"Seven: Oregon, Colorado, California, Washington, Minnesota, Maryland and Maine. Oregon and Colorado already charge producer fees; California program fees and sales restrictions begin January 2027."}},{"@type":"Question","name":"Does a good score mean I am EPR compliant?","acceptedAnswer":{"@type":"Answer","text":"No. This is a screening checklist, not legal advice and not a compliance guarantee. Only the state agency and the producer responsibility organization can judge your actual obligation."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="gpsr-check.html">GPSR Check</a>
+<a href="legacy-system-check.html">Legacy System Check</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+</nav>
+</header>
+<main>
+<h1>Do You Owe <span class="gold">Packaging EPR</span> Duties in Seven States?</h1>
+<p>Oregon, Colorado, California, Washington, Minnesota, Maryland and Maine now make the brand behind packaged goods <strong>register, report packaging weight by material, and pay producer fees</strong>. Oregon and Colorado already bill; <strong>California program fees and sales restrictions start January 2027</strong>, with penalties up to $50,000 per violation per day after a cure window. Each state draws its small-producer exemption differently — so "we are small" is not an answer. Answer 8 questions and get an instant readiness score with your exact gap list. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="scope">1. What do you sell into the US?</label>
+<select id="scope">
+<option value="brand">Physical products under my own brand (incl. white-label / private label)</option>
+<option value="import">I import or distribute other brands' packaged goods</option>
+<option value="resell">I only resell US brands, no own-brand products</option>
+<option value="digital">Digital products or services only, nothing physical ships</option>
+</select>
+
+<label for="states">2. Do you know which of the seven EPR states you actually owe duties in?</label>
+<select id="states">
+<option value="0">No idea — never checked state by state</option>
+<option value="1">Rough idea, never tested against each exemption</option>
+<option value="2">Yes — written determination per state, refreshed yearly</option>
+</select>
+
+<label for="exempt">3. Small-producer exemptions — have you tested revenue AND packaging-weight tests per state?</label>
+<select id="exempt">
+<option value="0">No — I assumed small means exempt everywhere</option>
+<option value="1">Checked one state (e.g. California $1M) only</option>
+<option value="2">Yes — all seven, including California's apply-and-be-approved rule</option>
+</select>
+
+<label for="register">4. Are you registered with Circular Action Alliance (the PRO in six states) for every state you owe?</label>
+<select id="register">
+<option value="0">Not registered anywhere</option>
+<option value="1">Registered in some states, unsure about the rest</option>
+<option value="2">Registered everywhere required; Maine tracked separately</option>
+</select>
+
+<label for="bom">5. Packaging BOM — do you know the weight and material of every packaging component per SKU?</label>
+<select id="bom">
+<option value="0">No weights on file at all</option>
+<option value="1">Shipping box only; product packaging unknown</option>
+<option value="2">Component-level weights by material, supplier-backed</option>
+</select>
+
+<label for="bystate">6. Can you split units sold (and packaging supplied) by destination state?</label>
+<select id="bystate">
+<option value="0">No — only total US sales</option>
+<option value="1">Marketplace reports only, gaps for own site / 3PL / FBA</option>
+<option value="2">Yes — by-state units reconciled across channels</option>
+</select>
+
+<label for="shipbox">7. Who is the producer of your shipping packaging when a 3PL, Amazon or a co-packer packs the order?</label>
+<select id="shipbox">
+<option value="0">Never thought about it</option>
+<option value="1">Assumed the 3PL/Amazon handles it, nothing in writing</option>
+<option value="2">Determined per state and documented in contracts</option>
+</select>
+
+<label for="calendar">8. Reporting calendar — do you know your next deadlines (annual supply reports are due May 31)?</label>
+<select id="calendar">
+<option value="0">No calendar; deadlines would surprise me</option>
+<option value="1">Aware of May 31, no owner or data freeze date</option>
+<option value="2">Calendar with owner, data freeze and fee budget</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 包裝 EPR 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get Your EPR Obligation + BOM Gap Audit (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">Document audit only — we do not file for you, are not your producer representative, and this is not legal advice. AI-assisted analysis, findings checked against your packaging data.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>What packaging EPR actually requires</h2>
+<ul>
+<li><strong>Seven states, seven rulebooks:</strong> Oregon (fees since July 2025) and Colorado (since January 2026) bill now; California program fees and sales restrictions begin January 2027; Washington early fees 2027; Minnesota fees 2029; Maryland and Maine still building.</li>
+<li><strong>Register with the PRO:</strong> Circular Action Alliance runs six of the seven programs. Registration itself is free — the work is the data behind it.</li>
+<li><strong>Report by weight and material:</strong> annual supply reports (due May 31) need component-level packaging weights split by destination state. Most brands discover their BOM does not exist.</li>
+<li><strong>Exemptions differ per state:</strong> roughly under $5M global revenue or 1 ton in Oregon/Colorado/Washington, under $2M or 1 ton in Minnesota/Maryland, and California under $1M in California sales — but only if you apply and are approved.</li>
+<li><strong>Penalties are per day:</strong> California up to $50,000 per violation per day ($25,000 for qualifying small producers) after a 30-day cure window; Oregon up to $25,000 per day.</li>
+</ul>
+<p class="small">Managed filing services publish $3,500–$25,000 per year and readiness audits $1,000–$2,500. Before signing either, know which states you owe, whether an exemption actually holds, and which packaging data you are missing. This check is a screening tool, not legal advice and not a compliance guarantee.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. General information only, not legal advice; verify before you spend.</footer>
+
+<script>
+(function(){
+  var weights={states:20,exempt:18,register:16,bom:18,bystate:12,shipbox:8,calendar:8};
+  var maxRaw={states:2,exempt:2,register:2,bom:2,bystate:2,shipbox:2,calendar:2};
+  var gaps={
+    states:"Get a written obligation determination for all seven states — brand owner, importer and shipper rules differ per state.",
+    exempt:"Test both the revenue and the 1-ton weight exemption in every state; California's under-$1M exemption must be applied for and approved, it is not automatic.",
+    register:"Register with Circular Action Alliance for every state you owe (free), and track Maine separately until its stewardship organization launches.",
+    bom:"Build a component-level packaging BOM: weight and material per component per SKU, backed by supplier specs — this is the long pole for every report.",
+    bystate:"Reconcile units sold by destination state across your store, marketplaces, 3PL and FBA; total-US numbers cannot produce a state report.",
+    shipbox:"Determine who is producer of the shipping packaging in each state when a 3PL or Amazon packs, and get it in writing.",
+    calendar:"Put May 31 supply reports, fee invoices and exemption re-checks on a calendar with an owner and a data-freeze date."
+  };
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var scope=document.getElementById("scope").value;
+    var score=0, missing=[];
+    for(var k in weights){
+      score+=weights[k]*(val(k)/maxRaw[k]);
+      if(val(k)<maxRaw[k]) missing.push(gaps[k]);
+    }
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(scope==="digital"){
+      band="LIKELY OUT OF SCOPE — nothing physical ships";
+      advice="<p>Packaging EPR targets physical packaging supplied into a state. Pure digital products and services generally owe nothing — but if you ever ship merch, samples or printed materials, re-run this check.</p>";
+    }else if(scope==="resell"){
+      band="RESELLER — producer is usually the brand, shipping box may be yours";
+      advice="<p>For other brands' products the brand owner or importer is usually the producer. But the box, mailer and void fill you add can still be yours in several states, and marketplaces increasingly ask sellers for EPR status. The gap list below shows what to confirm in writing.</p>";
+    }else if(score>=85){
+      band="STRONG — maintain and evidence it";
+      advice="<p>You have the determination, the BOM and the calendar. Refresh exemptions yearly as revenue and tonnage grow, and keep supplier weight evidence behind every reported number.</p>";
+    }else if(score>=55){
+      band="PARTLY READY — close the gaps below";
+      advice="<p>Some pieces exist, but EPR is enforced state by state and report by report. A missing BOM or an untested exemption in one state is still a violation there. Work the gap list before the next May 31.</p>";
+    }else if(score>=30){
+      band="AT RISK — fees and deadlines will find you";
+      advice="<p>Oregon and Colorado already bill, and California sales restrictions start January 2027. Brands at this level usually cannot produce a defensible report today. Fix the obligation determination and BOM first.</p>";
+    }else{
+      band="NOT READY — determine your obligation now";
+      advice="<p>Without a state-by-state determination you do not know whether you are exempt or already past due. Registration is free; penalties run per day after a cure window. Start with the determination, then the data.</p>";
+    }
+    if(missing.length && scope!=="digital"){
+      advice+="<p><strong>Your gap list:</strong></p><ul>"+missing.map(function(g){return "<li>"+g+"</li>";}).join("")+"</ul>";
+    }
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  ["scope","states","exempt","register","bom","bystate","shipbox","calendar"].forEach(function(id){
+    document.getElementById(id).addEventListener("change",update);
+  });
+  update();
+})();
+</script>
+</body>
+</html>
