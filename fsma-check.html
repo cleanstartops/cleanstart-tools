@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FSMA Food Safety Plan Document Check — Free Self-Assessment | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute self-check: would your FSMA food safety plan documents survive an FDA inspection or a retail buyer's review? Instant gap-risk score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/fsma-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="FSMA Food Safety Plan Document Check">
+<meta property="og:description" content="Hazard analysis gaps were FDA's most-cited preventive-controls finding. Check your plan documents in 2 minutes — free, instant score.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/fsma-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this FSMA document check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"What does FDA cite most in food safety plans?","acceptedAnswer":{"@type":"Answer","text":"In fiscal year 2025, the most-cited preventive-controls observation was a hazard analysis that did not identify a hazard requiring a preventive control (21 CFR 117.130), cited about 194 times, followed by inadequate sanitation and process control procedures."}},{"@type":"Question","name":"How often must a food safety plan be reanalyzed?","acceptedAnswer":{"@type":"Answer","text":"At least once every three years, and sooner whenever a significant change, new hazard information, or a control failure requires it (21 CFR 117.170). Records generally must be kept for at least two years."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+<a href="pressure-washing-quote-calculator.html">Pressure Washing</a>
+</nav>
+</header>
+<main>
+<h1>Would Your Food Safety Plan <span class="gold">Survive an FDA Inspection?</span></h1>
+<p>Under FSMA preventive controls (21 CFR Part 117), the plan is only half the job — the documents have to prove it: hazard analysis, controls, monitoring, corrective actions, verification, recall plan, and two years of records. A hazard analysis that missed a hazard was FDA's most-cited preventive-controls finding. Answer 8 questions and get an instant document gap-risk score. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="plan">1. Do you have a written food safety plan overseen by a PCQI?</label>
+<select id="plan">
+<option value="3">No written plan — or not sure if we need one</option>
+<option value="2">A plan exists but no PCQI has overseen or signed it</option>
+<option value="1">PCQI-overseen plan, but it is a template we barely adapted</option>
+<option value="0">PCQI-overseen plan written for our actual products and process</option>
+</select>
+
+<label for="hazard">2. Does your hazard analysis cover every product, ingredient, and process step?</label>
+<select id="hazard">
+<option value="3">No hazard analysis, or it covers only some products</option>
+<option value="2">Hazards listed, but severity/probability never evaluated</option>
+<option value="1">Evaluated, but allergens or environmental pathogens may be missing</option>
+<option value="0">Every product and step evaluated, including allergens and environment</option>
+</select>
+
+<label for="controls">3. Does every hazard requiring a control have a documented preventive control?</label>
+<select id="controls">
+<option value="3">Hazards identified with no controls written down</option>
+<option value="2">Controls exist for process hazards only — allergen/sanitation/supply-chain unclear</option>
+<option value="1">All four control types addressed, some parameters lack a scientific basis</option>
+<option value="0">Each hazard maps to a control with justified parameters</option>
+</select>
+
+<label for="records">4. Could you produce monitoring, corrective-action, and verification records for the last two years?</label>
+<select id="records">
+<option value="3">Records are scattered, incomplete, or mostly in people's heads</option>
+<option value="2">Forms exist but have gaps, missing initials, or unsigned reviews</option>
+<option value="1">Mostly complete; deviations sometimes lack documented corrective action</option>
+<option value="0">Complete, reviewed, and retrievable within a day</option>
+</select>
+
+<label for="reanalysis">5. When was the plan last reanalyzed?</label>
+<select id="reanalysis">
+<option value="3">Never, or more than three years ago</option>
+<option value="2">Within three years, but we changed products/process since</option>
+<option value="1">Reanalyzed on schedule; changes since were minor</option>
+<option value="0">Reanalyzed within three years and after every significant change</option>
+</select>
+
+<label for="recall">6. Do you have a written recall plan with current contacts and lot traceability?</label>
+<select id="recall">
+<option value="3">No recall plan</option>
+<option value="2">A plan exists but contacts/lots have never been tested</option>
+<option value="1">Tested once; traceability takes more than a day</option>
+<option value="0">Mock recall done, lots traceable within hours</option>
+</select>
+
+<label for="supplier">7. For ingredients with hazards controlled by suppliers, do you have a supply-chain program?</label>
+<select id="supplier">
+<option value="3">We rely on suppliers but have no verification program or records</option>
+<option value="2">Certificates on file, but no approved-supplier list or verification schedule</option>
+<option value="1">Program exists; some supplier files are stale</option>
+<option value="0">Approved suppliers, verification activities, and records current</option>
+</select>
+
+<label for="pressure">8. Is anyone about to ask for these documents?</label>
+<select id="pressure">
+<option value="3">FDA inspection, buyer audit, or co-packer review expected soon</option>
+<option value="2">A retailer/distributor is asking for our plan now</option>
+<option value="1">We are growing past qualified-facility size or adding wholesale accounts</option>
+<option value="0">No external pressure — routine housekeeping</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 FSMA 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Fixed-Fee Plan Document Audit (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">The paid audit checks your plan documents line by line against 21 CFR Part 117 Subpart C and returns a cited gap list your PCQI can act on. Document audit only — not a PCQI, no plan sign-off, no compliance guarantee.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Where inspections actually find gaps</h2>
+<ul>
+<li><strong>Missed hazards:</strong> a hazard analysis that did not identify a hazard requiring a preventive control was FDA's most-cited preventive-controls observation (about 194 citations in FY2025) — allergens and environmental pathogens are the usual misses.</li>
+<li><strong>Controls without proof:</strong> monitoring forms with gaps, deviations with no documented corrective action, verification written into the plan but never done.</li>
+<li><strong>The three-year clock:</strong> reanalysis is due at least every three years — and after significant changes, not just on schedule.</li>
+<li><strong>Supply-chain paper:</strong> relying on a supplier to control a hazard without an approved-supplier program and verification records.</li>
+<li><strong>Qualified-facility trap:</strong> very small businesses (about $1.37M inflation-adjusted) file an attestation instead of a full plan — but growth, wholesale buyers, and co-packers often demand the full documents anyway.</li>
+</ul>
+<p class="small">This check is a screening estimate, not legal or food-safety advice. A paid audit works from your actual documents and cites the rule behind every flag.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+
+<script>
+(function(){
+  var fields=["plan","hazard","controls","records","reanalysis","recall","supplier","pressure"];
+  var weights={plan:16,hazard:18,controls:16,records:16,reanalysis:10,recall:8,supplier:10,pressure:6};
+  var maxRaw={plan:3,hazard:3,controls:3,records:3,reanalysis:3,recall:3,supplier:3,pressure:3};
+  var gaps={
+    plan:"No PCQI-overseen written plan — the plan must be prepared or overseen by a Preventive Controls Qualified Individual (117.126/117.180).",
+    hazard:"Hazard analysis gaps — FDA's most-cited finding is a hazard that was never identified, so it was never controlled (117.130).",
+    controls:"Hazards without matching preventive controls, or parameters with no scientific basis (117.135).",
+    records:"Records cannot prove the plan ran — monitoring, corrective actions, and verification need two years of retrievable records.",
+    reanalysis:"Reanalysis overdue or skipped after changes — the clock is three years maximum (117.170).",
+    recall:"Recall plan missing or untested — a written recall plan is required where a hazard needs a preventive control (117.139).",
+    supplier:"Supplier-controlled hazards without a supply-chain program and verification records (Subpart G).",
+    pressure:"Documents will be read soon — gaps are cheaper to fix before an inspector or buyer finds them."
+  };
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=65){
+      band="HIGH GAP RISK — documents would struggle in an inspection";
+      advice="<p>Several core elements are missing or unproven at once. Fix the plan structure and records before an inspector, buyer, or co-packer asks — a cited gap list is the fastest way to sequence the work for your PCQI.</p>";
+    }else if(score>=40){
+      band="REAL RISK — worth a fixed-fee document audit";
+      advice="<p>The skeleton exists, but the flagged items are exactly what FDA citations and buyer audits are made of. A line-by-line document check usually finds the inconsistencies internal reviews miss.</p>";
+    }else if(score>=20){
+      band="MODERATE RISK — close the flagged items";
+      advice="<p>Core documents look controlled. The flags below are where otherwise good plans collect observations.</p>";
+    }else{
+      band="LOW RISK — keep the clocks running";
+      advice="<p>Plan, records, and reanalysis all current. Re-run this after a new product, a new supplier, a process change, or a control failure.</p>";
+    }
+    var items=[];
+    for(var g in gaps){if(val(g)>=2){items.push("<li>"+gaps[g]+"</li>");}}
+    if(items.length){advice+="<p><strong>Your risk flags:</strong></p><ul>"+items.join("")+"</ul>";}
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

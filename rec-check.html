@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REC Retirement Reconciliation Check | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute REC check: cross-registry duplicates, claim segregation, beneficiary, vintage and PPA delivery reconciliation. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/rec-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="REC Retirement Reconciliation Check">
+<meta property="og:description" content="Each registry stops double retirement inside its own walls. Nobody checks across registries and across claims. Check your exposure in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/rec-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this REC retirement check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser."}}, {"@type": "Question", "name": "Why reconcile RECs across registries?", "acceptedAnswer": {"@type": "Answer", "text": "Each tracking system (WREGIS, NAR, M-RETS, PJM-GATS, NEPOOL-GIS) prevents double retirement inside itself, but systems do not talk to each other, and one retired MWh can still be assigned to two claims such as a state RPS filing and a voluntary Scope 2 claim. GHG Protocol Scope 2 quality criteria require instruments to be the only claim, tracked and retired for the reporting entity, close in vintage and from the same market. This check is screening only, not certification and not a compliance conclusion."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.small{color:#b8ae93;font-size:.92rem}footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="tic-mrf-check.html">TiC MRF Check</a><a href="fueleu-check.html">FuelEU / EU ETS Check</a></nav></header>
+<main>
+<h1>RECs: Retired Once, <span class="gold">Claimed Twice?</span></h1>
+<p>Every registry — WREGIS, NAR, M-RETS, PJM-GATS, NEPOOL-GIS — stops a certificate being retired twice <strong>inside its own walls</strong>. None of them checks across registries, and none checks whether the same retired MWh is quietly supporting <strong>two claims</strong>: a state RPS filing and a voluntary product, a PPA obligation and a Scope 2 market-based line, two customers at once. Green-e participants face an annual independent audit of exactly this; RPS shortfalls can trigger alternative compliance payments (Delaware: <strong>US$25/MWh</strong>, solar <strong>US$150/MWh</strong>). Answer 8 questions for an instant readiness score. Free, no sign-up — answers never leave your browser, and raw serial numbers never need to leave your building either: hashed serials still expose duplicates.</p>
+<div class="card"><form id="check" autocomplete="off">
+<label for="segregation">1. Claim segregation — is every retired MWh assigned to exactly one claim (state RPS, Green-e product, Scope 2 market-based, customer or PPA obligation), with no MWh supporting two claims?</label>
+<select id="segregation"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="crossreg">2. Cross-registry duplicates — have retirement lists from every registry you use (WREGIS, NAR, M-RETS, PJM-GATS, NEPOOL-GIS) been compared against each other, not just checked inside each system?</label>
+<select id="crossreg"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="beneficiary">3. Retirement beneficiary — do retirement records name your organisation (or your customer) as beneficiary, with retirement reason matching the claim you make?</label>
+<select id="beneficiary"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="vintage">4. Vintage and market — does each certificate's vintage sit inside the claim window (for example Green-e's 21-month window) and come from the same market as the consumption or obligation?</label>
+<select id="vintage"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="ppa">5. PPA delivery — for PPA supply, do contracted delivery, certificates issued, and certificates retired reconcile MWh by MWh, including shortfalls and replacement purchases?</label>
+<select id="ppa"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="voluntary">6. Voluntary versus compliance — are voluntary-claim RECs kept separate from RECs counted toward a government mandate, so no certificate does both jobs?</label>
+<select id="voluntary"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="serials">7. Serial control — could you prove no serial range was retired twice or allocated to two products, using hashed serials if raw serials must stay internal?</label>
+<select id="serials"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="retrieval">8. Retrieval readiness — could you produce the evidence trail for any single claim (registry export, retirement date, beneficiary, claim assignment) within one working day of an auditor request?</label>
+<select id="retrieval"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">0 / 100</div>
+<div class="bar"><div id="bar"></div></div>
+<div class="band" id="band">Answer the 8 questions to see your readiness band.</div>
+<p class="small" id="advice"></p>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 REC 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the REC retirement reconciliation — from US$300</a>
+<p class="small">Screening only: evidence-gap inventory of your retirement and claim lists, not certification, no certificates bought, sold or retired for you, no compliance conclusion. Your team decides; your auditor judges.</p>
+</div></div>
+</main>
+<footer>CleanStart Tools — free evidence-readiness checks for regulated teams. AI-assisted content, human-reviewed. Independent tool, not affiliated with Green-e, Center for Resource Solutions, WREGIS, NAR, M-RETS, PJM-GATS or NEPOOL-GIS.</footer>
+<script>
+const ids=['segregation','crossreg','beneficiary','vintage','ppa','voluntary','serials','retrieval'];
+function upd(){let s=0;ids.forEach(id=>s+=+document.getElementById(id).value);
+document.getElementById('score').textContent=s+' / 100';
+document.getElementById('bar').style.width=s+'%';
+let b,a;
+if(s>=85){b='Audit-ready claim discipline';a='Keep the cross-registry comparison running each compliance year; watch vintage windows as reporting rules tighten.';}
+else if(s>=60){b='Mostly reconciled, named gaps exposed';a='Close the segregation and beneficiary gaps before the next RPS filing or Green-e audit samples them.';}
+else if(s>=35){b='Double-count exposure';a='The same MWh may be supporting two claims and no registry will tell you. Inventory retirements against claims.';}
+else{b='Claiming blind';a='Start with a reconciliation of retirement lists against claim lists — hashed serials are enough to find duplicates.';}
+document.getElementById('band').textContent=b;
+document.getElementById('advice').textContent=a;}
+ids.forEach(id=>document.getElementById(id).addEventListener('change',upd));upd();
+</script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heirs' Property Title Risk Check — Free Self-Assessment | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute heirs' property check: heir documentation, probate gaps, tax status and partition-sale exposure scored. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/heirs-property-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Heirs' Property Title Risk Check">
+<meta property="og:description" content="Land passed down without probate can't be sold, mortgaged, or protected from a forced partition sale. How exposed is your family's title? Free 2-minute check.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/heirs-property-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this heirs' property check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"What is heirs' property?","acceptedAnswer":{"@type":"Answer","text":"Family land inherited without a will or completed probate, so every descendant co-owns an undivided fractional share. No single heir can sell, mortgage, or develop the whole property, and any co-owner can ask a court to force a partition sale."}},{"@type":"Question","name":"Can one heir force the sale of family land?","acceptedAnswer":{"@type":"Answer","text":"In most states, yes — any co-owner, even with a tiny share, can file a partition action. The Uniform Partition of Heirs Property Act, enacted in about 24 states, adds appraisal, buyout, and open-market-sale protections, but it does not clear the title."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="legacy-system-check.html">Legacy System Check</a>
+<a href="hts-check.html">HTS Check</a>
+<a href="mineral-royalty-check.html">Mineral Royalty Check</a>
+</nav>
+</header>
+<main>
+<h1>How Tangled Is Your Family's <span class="gold">Inherited Land Title?</span></h1>
+<p>When land passes down without a will or completed probate, every descendant co-owns a fractional share — nobody can sell, mortgage, or get repair help for the whole property, and any one co-owner can ask a court to force a sale. USDA researchers identified roughly 444,000 such parcels covering 9.2 million acres. Answer 8 questions and get an instant title-risk score. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="record">1. Whose name is on the deed / tax records today?</label>
+<select id="record">
+<option value="3">A grandparent or earlier ancestor who has passed away</option>
+<option value="3">"Heirs of" / "Estate of" a deceased relative</option>
+<option value="2">A parent who has passed away, estate never probated</option>
+<option value="1">Living family members, but not all heirs are on it</option>
+<option value="0">Current owners, recorded and up to date</option>
+</select>
+
+<label for="probate">2. Was probate (court estate process) completed for each generation that passed?</label>
+<select id="probate">
+<option value="3">No probate was ever opened</option>
+<option value="2">Started once, never finished</option>
+<option value="1">Done for some generations, not others</option>
+<option value="0">Yes — completed and recorded each time</option>
+</select>
+
+<label for="heirs">3. Could you list every living co-owner and their share today?</label>
+<select id="heirs">
+<option value="3">No idea how many heirs there are</option>
+<option value="2">We know the branches, not every person</option>
+<option value="1">Mostly — a few relatives unaccounted for</option>
+<option value="0">Yes — documented family tree with shares</option>
+</select>
+
+<label for="generations">4. How many generations has the land passed through without clear title?</label>
+<select id="generations">
+<option value="0">One</option>
+<option value="1">Two</option>
+<option value="2">Three</option>
+<option value="3">Four or more / nobody is sure</option>
+</select>
+
+<label for="taxes">5. Property taxes — who pays, and are they current?</label>
+<select id="taxes">
+<option value="3">Behind / tax-sale notices have arrived</option>
+<option value="2">Nobody is clearly responsible</option>
+<option value="1">One relative pays informally, no agreement</option>
+<option value="0">Current, with a written family arrangement</option>
+</select>
+
+<label for="blocked">6. Has the title already blocked something?</label>
+<select id="blocked">
+<option value="0">Never tried to sell, borrow, or apply</option>
+<option value="1">We suspect it would be a problem</option>
+<option value="2">A loan, sale, or repair program stalled on title</option>
+<option value="3">A buyer, lender, or agency formally refused</option>
+</select>
+
+<label for="dispute">7. Family agreement about the land's future?</label>
+<select id="dispute">
+<option value="3">A relative wants out / has threatened court</option>
+<option value="2">Serious disagreement, no agreement</option>
+<option value="1">Mostly aligned, never written down</option>
+<option value="0">Written agreement signed by the co-owners</option>
+</select>
+
+<label for="docs">8. Documents you could hand a lawyer tomorrow?</label>
+<select id="docs">
+<option value="3">Almost nothing — no deed, no death certificates</option>
+<option value="2">A deed copy, little else</option>
+<option value="1">Deed plus some death / marriage certificates</option>
+<option value="0">Deed, certificates, and a family tree, organized</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 繼承土地 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get an Heir Map Research Pack (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">Research and organization only — not a law firm, not legal advice, no court filings. Title clearing needs a licensed attorney in the property's state; a research pack makes that attorney faster and cheaper.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Why "everyone knows it's ours" is not enough</h2>
+<ul>
+<li><strong>Every heir must sign:</strong> a title company will not insure a sale or loan until every co-owner is identified and signs, is bought out, or is bound by a court order.</li>
+<li><strong>One heir can force a sale:</strong> any co-owner — even one holding 1/42 — can file for partition. About 24 states have adopted the Uniform Partition of Heirs Property Act (appraisal, family buyout window, open-market sale), which slows a forced sale but does not clear title.</li>
+<li><strong>Programs need paperwork:</strong> USDA farm numbers, Heirs' Property Relending Program loans, disaster and repair aid all start with documenting who the heirs are.</li>
+<li><strong>Clearing title is expensive without preparation:</strong> legal fees can exceed $10,000 even for a few acres; attorneys bill for the family-tree and document work a research pack does first.</li>
+</ul>
+<p class="small">This check is a screening estimate, not a title opinion. A paid research pack reconstructs the heir map generation by generation from records you provide and public sources, lists exactly which documents are missing, and gives your attorney (or a legal-aid intake) a file they can act on immediately.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you sign.</footer>
+
+<script>
+(function(){
+  var fields=["record","probate","heirs","generations","taxes","blocked","dispute","docs"];
+  var weights={record:18,probate:16,heirs:16,generations:10,taxes:12,blocked:10,dispute:10,docs:8};
+  var maxRaw={record:3,probate:3,heirs:3,generations:3,taxes:3,blocked:3,dispute:3,docs:3};
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=70){
+      band="HIGH RISK — title is blocking you now";
+      advice="<p>The deed likely still names a deceased ancestor, probate was never completed, and the heir list is unknown. You probably cannot sell, mortgage, or qualify for aid, and a single co-owner (or someone who buys their share) could force a partition sale. Priorities: confirm taxes are current to avoid a tax sale, build the heir map, then take it to a local attorney or legal-aid program.</p><p>If a partition suit or tax sale is already filed, see a licensed attorney in the property's state immediately — deadlines matter more than research.</p>";
+    }else if(score>=45){
+      band="ELEVATED RISK — clear it before you need to";
+      advice="<p>The family may agree today, but the paper trail does not match the family tree. One death, dispute, or loan application turns this into a crisis. An heir-map research pack plus a document gap list is the cheapest first step before an attorney bills by the hour.</p>";
+    }else if(score>=25){
+      band="MODERATE RISK — finish the paperwork";
+      advice="<p>Basics exist but gaps remain: an unprobated generation, a missing branch, or no written family agreement. Close the gaps while the elders who remember the family history are still here to ask.</p>";
+    }else{
+      band="LOW RISK — keep it that way";
+      advice="<p>Recorded owners, documented heirs, taxes handled. You probably don't need a research pack. Protect it: wills or transfer-on-death deeds for current owners, and a written co-ownership agreement.</p>";
+    }
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATEX / IECEx QAN-QAR Evidence Check | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute ATEX/IECEx check: QAN/QAR certificate scope, model coverage, change records and routine-test evidence before surveillance. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/atex-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="ATEX / IECEx QAN-QAR Evidence Check">
+<meta property="og:description" content="QAN and QAR run on a 3-year cycle with surveillance every 12-18 months. Is your evidence index joined up? Check in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/atex-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this ATEX QAN / IECEx QAR evidence check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser."}}, {"@type": "Question", "name": "How long are QAN and QAR valid?", "acceptedAnswer": {"@type": "Answer", "text": "ATEX Quality Assurance Notifications (QAN) for Category 1 and 2 equipment and IECEx Quality Assessment Reports (QAR) are issued for three years, with a surveillance audit within 18 months, or within 12 months if the manufacturer holds no ISO 9001 certificate. Re-assessment is booked 2-3 months before expiry. This check is screening only, not a certification decision."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px}
+h1{font-size:1.9rem;line-height:1.25;margin:.4em 0}h1 .gold{color:#c9a227}
+.lede{color:#d8cfb4;max-width:44em}
+.q{background:#141414;border:1px solid #333;border-radius:12px;padding:16px 18px;margin:14px 0}
+.q p{margin:0 0 10px;font-weight:600}
+.q label{display:block;padding:6px 10px;border-radius:8px;cursor:pointer;color:#e8e2d0}
+.q label:hover{background:#1d1d1d}
+input[type=radio]{accent-color:#c9a227;margin-right:8px}
+button{background:#c9a227;color:#0a0a0a;border:0;border-radius:999px;padding:12px 28px;font-size:1rem;font-weight:700;cursor:pointer;margin:10px 0}
+button:hover{background:#dbb63a}
+#result{display:none;background:#141414;border:1px solid #c9a227;border-radius:12px;padding:20px;margin:18px 0}
+#score{font-size:2.4rem;font-weight:800;color:#c9a227}
+.cta{display:inline-block;background:#c9a227;color:#0a0a0a;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 26px;margin-top:10px}
+.note{color:#a99f83;font-size:.9rem}
+footer{border-top:1px solid #333;color:#a99f83;padding:18px 20px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./">CleanStart <span>Tools</span></a>
+<nav><a href="./">All tools</a></nav></header>
+<main>
+<h1>ATEX / IECEx evidence check: <span class="gold">will your QAN and QAR evidence join up at surveillance?</span></h1>
+<p class="lede">Category 1 and 2 ATEX equipment needs a valid Quality Assurance Notification, and every IECEx certificate needs a Quality Assessment Report — both run three years, with surveillance inside 18 months (12 without ISO 9001) and re-assessment booked 2–3 months before expiry. Auditors sample records, changes and routine tests against your certificate scope. Answer 8 questions about your index, not your design. Screening only: this page never judges a design or predicts an audit outcome.</p>
+<form id="check"></form>
+<button id="go" type="button">See my score</button>
+<div id="result" aria-live="polite">
+<div id="score"></div>
+<p id="verdict"></p>
+<ul id="gaps"></ul>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 ATEX 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the surveillance evidence reconciliation — from $300</a>
+<p class="note">One-time reconciliation of your coded index: certificates × model scope × sites × change records × routine tests. Not a notified body, no design judgement, no audit prediction. Coded lines only — no drawings, no certificate numbers.</p>
+</div>
+<p class="note">Free, no sign-up, answers never leave your browser. AI-assisted screening, not certification or legal advice; certification decisions stay with your notified body / ExCB.</p>
+</main>
+<footer>CleanStart Tools — evidence checks for Ex manufacturers who would rather find gaps six months before surveillance than during it.</footer>
+<script>
+var Q=[{"w": 18, "q": "Certificate scope: does every model you ship sit inside a current product certificate and QAN/QAR scope, site by site?", "g": "Models shipped outside certificate or QAN/QAR scope, or made at a site the notification does not cover.", "o": [["Yes, scope mapped model by model", 1], ["Mostly, a few models or sites unverified", 0.5], ["Scope lives in certificates nobody has joined up", 0]]}, {"w": 16, "q": "Surveillance calendar: do you track each QAN/QAR expiry, the 12/18-month surveillance window and re-assessment booking?", "g": "No single calendar across certificates \u2014 surveillance windows and 3-year expiries found late.", "o": [["Yes, one calendar with owners", 1], ["Dates known, booking ad hoc", 0.5], ["We wait for the notified body to remind us", 0]]}, {"w": 16, "q": "Change control: is every design, component or process change assessed and, where required, notified before implementation?", "g": "Changes implemented with no dated assessment or notification record against the certificate.", "o": [["Yes, dated record for every change", 1], ["Assessed, notification records patchy", 0.5], ["Changes happen first, paperwork later", 0]]}, {"w": 14, "q": "Routine tests: are routine-test records complete and traceable to model, batch and the scheduled requirements?", "g": "Routine-test gaps or records that cannot be traced to the batch that shipped.", "o": [["Complete and traceable", 1], ["Done, traceability manual", 0.5], ["Records scattered or incomplete", 0]]}, {"w": 10, "q": "Calibration: is every instrument used for Ex-critical checks in date, with status visible at point of use?", "g": "Out-of-date or unidentified instruments behind Ex-critical measurements.", "o": [["Yes, register current", 1], ["Mostly, a few overdue items", 0.5], ["Calibration status unknown", 0]]}, {"w": 10, "q": "Critical components and suppliers: are Ex-critical parts bought to the certified specification, with supplier control records?", "g": "Ex-critical components with no specification or supplier-control evidence on file.", "o": [["Yes, controlled by specification", 1], ["Key parts controlled, tail unmanaged", 0.5], ["Purchasing buys equivalents freely", 0]]}, {"w": 8, "q": "Findings and CAPA: are previous audit findings closed on time, with repeat findings flagged?", "g": "Overdue corrective actions or the same finding returning at the next surveillance.", "o": [["Closed on time, repeats tracked", 1], ["Closed, repeats not analysed", 0.5], ["Open findings ageing quietly", 0]]}, {"w": 8, "q": "People and retrieval: are Ex-authorized persons named and trained, and could you assemble the audit evidence pack today?", "g": "No named Ex-authorized person, training records thin, or evidence pack would take weeks to assemble.", "o": [["Named, trained, pack ready", 1], ["Named, retrieval untested", 0.5], ["Nobody clearly owns it", 0]]}];
+var form=document.getElementById('check');
+Q.forEach(function(item,i){
+ var d=document.createElement('div');d.className='q';
+ var p=document.createElement('p');p.textContent=(i+1)+'. '+item.q;d.appendChild(p);
+ item.o.forEach(function(opt,j){
+  var l=document.createElement('label');
+  var r=document.createElement('input');r.type='radio';r.name='q'+i;r.value=opt[1];
+  if(j===2)r.checked=true;
+  l.appendChild(r);l.appendChild(document.createTextNode(opt[0]));d.appendChild(l);
+ });
+ form.appendChild(d);
+});
+document.getElementById('go').addEventListener('click',function(){
+ var score=0,gaps=[];
+ Q.forEach(function(item,i){
+  var sel=form.querySelector('input[name=q'+i+']:checked');
+  var v=sel?parseFloat(sel.value):0;
+  score+=item.w*v;
+  if(v<1)gaps.push(item.g);
+ });
+ score=Math.round(score);
+ document.getElementById('score').textContent=score+' / 100';
+ document.getElementById('verdict').textContent=score>=85?'Your index looks joined up. Keep the surveillance calendar and re-check after any design or supplier change.':score>=55?'Workable, with exposed lines. The gaps below are exactly what a surveillance audit samples first — fix them before the window opens.':'High exposure: shipped models likely outrun the evidence behind them. Reconcile before the next surveillance or re-assessment.';
+ var ul=document.getElementById('gaps');ul.innerHTML='';
+ gaps.forEach(function(g){var li=document.createElement('li');li.textContent=g;ul.appendChild(li);});
+ if(!gaps.length){var li=document.createElement('li');li.textContent='No gaps flagged by this screening. A line-level reconciliation can still sample-test the join.';ul.appendChild(li);}
+ var r=document.getElementById('result');r.style.display='block';r.scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>

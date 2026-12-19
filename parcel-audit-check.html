@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parcel Shipping Bill Leakage Check — Free Self-Assessment | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute parcel audit check: UPS/FedEx surcharges, address corrections and missed late-delivery refunds leaking spend? No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/parcel-audit-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Parcel Shipping Bill Leakage Check">
+<meta property="og:description" content="Address corrections at $25.50 a pop, residential misflags, DIM-weight surprises. Check your leakage risk in 2 minutes — free, instant score.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/parcel-audit-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this parcel bill check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"How much do parcel billing errors cost shippers?","acceptedAnswer":{"@type":"Answer","text":"Published figures vary by what is counted: hard carrier billing errors run about 0.2% to 0.7% of parcel spend for a typical mid-market shipper, while shipper-side issues like dimensional weight and residential misflags add roughly 1.5% to 3%. Audit vendors often cite 1% to 5% total leakage; treat the top of that range as a ceiling, not a promise."}},{"@type":"Question","name":"How long do I have to dispute a UPS or FedEx charge?","acceptedAnswer":{"@type":"Answer","text":"Most U.S. domestic billing errors can be disputed within 180 days of the invoice. Late-delivery refunds on guaranteed express services are far tighter: about 15 calendar days. Ground services currently carry no late-delivery guarantee at either carrier, so those refunds do not exist to claim."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+<a href="pressure-washing-quote-calculator.html">Pressure Washing</a>
+</nav>
+</header>
+<main>
+<h1>Is Your UPS / FedEx Bill <span class="gold">Leaking Surcharges?</span></h1>
+<p>Hard carrier billing errors run about 0.2–0.7% of parcel spend — but address corrections ($25.50 each), residential misflags, and dimensional-weight surprises on your side of the label can add 1.5–3% more. Answer 8 questions and get an instant leakage-risk score. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="spend">1. Roughly what do you spend on UPS/FedEx parcel shipping per year?</label>
+<select id="spend">
+<option value="3">Over $500,000 a year</option>
+<option value="2">$150,000–$500,000 a year</option>
+<option value="1">$50,000–$150,000 a year</option>
+<option value="0">Under $50,000 a year</option>
+</select>
+
+<label for="audit">2. When did anyone last check your carrier invoices line by line?</label>
+<select id="audit">
+<option value="3">Never — we just pay the weekly invoice</option>
+<option value="2">Over a year ago / only when a bill looked odd</option>
+<option value="1">Spot checks within the last year</option>
+<option value="0">Every invoice, every week, against our contract</option>
+</select>
+
+<label for="address">3. Do address-correction fees show up on your invoices?</label>
+<select id="address">
+<option value="3">Yes, regularly — and nobody tracks why</option>
+<option value="2">Sometimes</option>
+<option value="1">Rarely</option>
+<option value="0">Never / addresses validated before labels print</option>
+</select>
+
+<label for="residential">4. Do you ship to a mix of homes and businesses?</label>
+<select id="residential">
+<option value="3">Yes — and we don't verify residential vs. commercial flags</option>
+<option value="2">Yes, mixed, flags mostly come from checkout data</option>
+<option value="1">Mostly one type</option>
+<option value="0">One type only, flags verified</option>
+</select>
+
+<label for="dim">5. How are package dimensions captured when labels are created?</label>
+<select id="dim">
+<option value="3">Guessed / one default box size for everything</option>
+<option value="2">Measured sometimes, defaults the rest</option>
+<option value="1">Measured per SKU, carton choice is manual</option>
+<option value="0">Dimensioned and cartonized systematically</option>
+</select>
+
+<label for="express">6. How much of your volume is guaranteed express (overnight / 2Day A.M.)?</label>
+<select id="express">
+<option value="3">A lot — and we never claim late-delivery refunds</option>
+<option value="2">Some express, claims are hit-or-miss</option>
+<option value="1">Very little express</option>
+<option value="0">Express refunds claimed within the 15-day window, every time</option>
+</select>
+
+<label for="contract">7. Do you know your contracted discounts by service and zone — and whether invoices match them?</label>
+<select id="contract">
+<option value="3">No idea what our contract actually says</option>
+<option value="2">We have a contract but never verify invoice pricing</option>
+<option value="1">Verified once, long ago</option>
+<option value="0">Invoice pricing verified against the agreement regularly</option>
+</select>
+
+<label for="voids">8. Could voided labels, duplicate charges, or never-tendered packages be billing you?</label>
+<select id="voids">
+<option value="3">Possibly — nobody reconciles labels against invoices</option>
+<option value="2">We void labels often and never check the credits</option>
+<option value="0">Labels reconciled against invoices monthly</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 包裹運費 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Fixed-Fee Parcel Bill Health Check (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">The paid check reviews your invoice exports line by line and returns a ranked anomaly list with dispute-ready math and root-cause fixes. Fixed fee, no percentage of your refunds, no account passwords — document audit only, no refund is guaranteed.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Where the money hides</h2>
+<ul>
+<li><strong>Address corrections:</strong> $25.50 per package at FedEx, $25.25 at UPS (2026 list) — often billed even when the address you shipped to was correct.</li>
+<li><strong>Residential misflags:</strong> a business address billed as residential adds about $6.45–$6.50 per package, every package, invisibly.</li>
+<li><strong>Dimensional weight:</strong> oversized cartons and default dimensions quietly bill you for air.</li>
+<li><strong>Missed late refunds:</strong> guaranteed express refunds must be claimed within about 15 days — Ground currently has no guarantee to claim at all.</li>
+<li><strong>The dispute clock:</strong> most billing errors can be disputed within 180 days of the invoice. Older errors are simply gone.</li>
+</ul>
+<p class="small">This check is a screening estimate, not a guarantee of savings. A paid health check works from your actual invoice exports and shows the math behind every flag.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+
+<script>
+(function(){
+  var fields=["spend","audit","address","residential","dim","express","contract","voids"];
+  var weights={spend:14,audit:18,address:14,residential:12,dim:12,express:10,contract:12,voids:8};
+  var maxRaw={spend:3,audit:3,address:3,residential:3,dim:3,express:3,contract:3,voids:3};
+  var gaps={
+    audit:"Invoices never checked line by line — surcharge errors do not announce themselves, and the 180-day dispute window keeps closing.",
+    address:"Recurring address corrections — each one is $25.50 at list; check how many were billed on addresses that were actually correct.",
+    residential:"Residential/commercial flags unverified — misflags add roughly $6.45 per package in one direction only: yours.",
+    dim:"Dimensions guessed or defaulted — dimensional-weight billing punishes oversized cartons on every shipment.",
+    express:"Guaranteed express volume with no refund process — late-delivery refunds expire about 15 days after the invoice.",
+    contract:"Contract discounts unverified — zone and service discounts drift below the agreement without anyone noticing.",
+    voids:"Labels not reconciled — voided and never-tendered labels can keep billing until someone matches them."
+  };
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=65){
+      band="HIGH LEAKAGE RISK — a line-by-line check is overdue";
+      advice="<p>Multiple leakage triggers are present at once, and at your spend level even 1% is real money. Remember the clocks: about 15 days for late-express refunds, 180 days for billing disputes.</p>";
+    }else if(score>=40){
+      band="REAL RISK — worth a fixed-fee health check";
+      advice="<p>Enough triggers are present that a structured check of the last 3–6 months of invoices usually pays for itself if it finds even one recurring surcharge problem.</p>";
+    }else if(score>=20){
+      band="MODERATE RISK — check the flagged items";
+      advice="<p>Core billing looks controlled, but the flagged items below are exactly where quiet surcharge leakage lives.</p>";
+    }else{
+      band="LOW RISK — keep reconciling weekly";
+      advice="<p>Invoices checked, flags verified, dimensions controlled. Re-run this after a carrier change, a new warehouse, or a packaging change.</p>";
+    }
+    var items=[];
+    for(var g in gaps){if(val(g)>=2){items.push("<li>"+gaps[g]+"</li>");}}
+    if(val("spend")===0){items.push("<li>Honest note: under $50,000 a year in parcel spend, a paid audit rarely pays back — a free contingency audit tool will serve you better than paying us.</li>");}
+    if(items.length){advice+="<p><strong>Your risk flags:</strong></p><ul>"+items.join("")+"</ul>";}
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

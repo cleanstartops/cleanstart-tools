@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MoCRA Compliance Gap Check — Free Self-Assessment | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute MoCRA check: facility registration, product listing, label contact, safety substantiation and adverse events. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/mocra-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="MoCRA Compliance Gap Check">
+<meta property="og:description" content="Registration and listing have been enforced since July 2024. Check your catalog's MoCRA gaps in 2 minutes — free, instant score.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/mocra-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this MoCRA check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"Does the small-business exemption cover everything?","acceptedAnswer":{"@type":"Answer","text":"No. Businesses under $1M average US cosmetic sales may skip facility registration and product listing only. Adverse-event reporting, safety substantiation, and the label contact still apply, and eye-area, injected, internal-use, and 24-hour appearance products lose the exemption entirely."}},{"@type":"Question","name":"What does the gap score mean?","acceptedAnswer":{"@type":"Answer","text":"A 0-100 screening estimate across exemption status, product categories, listing, facility registration, label contact, safety records, adverse-event process, and drug-claim boundaries. It is not legal advice."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+<a href="pressure-washing-quote-calculator.html">Pressure Washing</a>
+</nav>
+</header>
+<main>
+<h1>How Big Is Your <span class="gold">MoCRA Compliance Gap?</span></h1>
+<p>Since July 1, 2024, FDA has enforced MoCRA facility registration and product listing for cosmetics sold in the US. Answer 8 questions about your catalog and get an instant gap score. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="sales">1. Average gross US cosmetic sales, last 3 years?</label>
+<select id="sales">
+<option value="3">Over $1,000,000 a year</option>
+<option value="2">Close to $1,000,000 / not sure</option>
+<option value="0">Well under $1,000,000</option>
+</select>
+
+<label for="carveout">2. Do you sell eye-area (mascara, eyeliner, eyeshadow), injected, internal-use, or 24-hour appearance products (some dyes, tattoo inks, long-wear stains)?</label>
+<select id="carveout">
+<option value="3">Yes — at least one</option>
+<option value="2">Not sure / planning to</option>
+<option value="0">No — none of these</option>
+</select>
+
+<label for="listing">3. Is every marketed product listed with FDA (Cosmetics Direct), ingredients included, updated within the last year?</label>
+<select id="listing">
+<option value="3">No listings yet</option>
+<option value="2">Some listed / updates overdue</option>
+<option value="1">Listed, but ingredient or facility data may be stale</option>
+<option value="0">All listed and updated on schedule</option>
+</select>
+
+<label for="facility">4. Is every manufacturing facility registered (FEI number known, renewal date tracked)?</label>
+<select id="facility">
+<option value="3">No / don't know our contract manufacturer's status</option>
+<option value="2">Registered, but renewal or US Agent details unclear</option>
+<option value="0">Registered, FEI on file, renewal tracked</option>
+</select>
+
+<label for="label">5. Does every label show a US address, US phone, or electronic contact for adverse-event reports?</label>
+<select id="label">
+<option value="3">No</option>
+<option value="2">Some products only</option>
+<option value="0">Yes — every label</option>
+</select>
+
+<label for="safety">6. Do you hold safety substantiation records for each product (tests, studies, or qualified-expert evidence)?</label>
+<select id="safety">
+<option value="3">No records</option>
+<option value="2">Supplier claims only, nothing organized</option>
+<option value="1">Records for most products</option>
+<option value="0">Complete file per product</option>
+</select>
+
+<label for="ae">7. If a serious adverse event arrived today, could you report it to FDA within 15 business days and keep records 6 years?</label>
+<select id="ae">
+<option value="3">No process at all</option>
+<option value="2">We'd improvise</option>
+<option value="0">Written process, owner named, log kept</option>
+</select>
+
+<label for="claims">8. Do any products make drug claims (SPF, anti-acne, hair regrowth, antiperspirant) while listed only as cosmetics?</label>
+<select id="claims">
+<option value="3">Yes / probably</option>
+<option value="2">Not sure where the line is</option>
+<option value="0">No — cosmetic claims only, or drug-listed properly</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 MoCRA 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Catalog Gap Check (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">The paid check reviews your whole catalog — listings, facility data, labels, safety files — and returns a sequenced fix list. Document audit only: we are not your responsible person and this is not legal advice.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>MoCRA traps that catch small brands</h2>
+<ul>
+<li><strong>The exemption is narrow:</strong> under $1M average sales skips registration and listing only — adverse events, safety records, and the label contact still apply.</li>
+<li><strong>One SKU can end it:</strong> adding a mascara or long-wear stain removes the small-business exemption for the whole business.</li>
+<li><strong>Marketplaces ask anyway:</strong> Amazon beauty approval can require facility registration, listings, and safety records regardless of exemption.</li>
+<li><strong>No certificates exist:</strong> FDA issues no registration or listing certificate — anyone selling you one is selling paper.</li>
+<li><strong>Still pending:</strong> cosmetic GMP and fragrance-allergen labeling rules have not been proposed yet; plan data collection, don't reprint labels.</li>
+</ul>
+<p class="small">This check is a screening estimate, not legal advice. A paid catalog check inventories every SKU against each duty and sequences the fixes by risk and deadline.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+
+<script>
+(function(){
+  var fields=["sales","carveout","listing","facility","label","safety","ae","claims"];
+  var weights={sales:16,carveout:14,listing:16,facility:12,label:10,safety:12,ae:10,claims:10};
+  var maxRaw={sales:3,carveout:3,listing:3,facility:3,label:3,safety:3,ae:3,claims:3};
+  var gaps={
+    listing:"Product listings missing or stale — list each product within 120 days of marketing, update yearly.",
+    facility:"Facility registration / FEI / renewal unclear — get the FEI and renewal date from every manufacturer.",
+    label:"Label adverse-event contact missing — required on every label since Dec 29, 2024.",
+    safety:"Safety substantiation file incomplete — organize tests, studies, or expert evidence per product.",
+    ae:"No adverse-event process — serious events are due to FDA within 15 business days, records kept 6 years.",
+    claims:"Possible drug claims on cosmetic-only listings — SPF/acne/regrowth products follow drug rules, not MoCRA listing."
+  };
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=65){
+      band="LARGE GAP — fix before your next marketplace review";
+      advice="<p>Several enforceable duties look unmet at once. Registration and listing have been enforced since July 2024, and marketplaces can ask for the documents any time.</p>";
+    }else if(score>=40){
+      band="REAL GAPS — sequence the fixes this quarter";
+      advice="<p>You are partly covered, but the open items are the ones FDA and marketplaces actually check. A catalog-level check turns this into a sequenced fix list.</p>";
+    }else if(score>=20){
+      band="MOSTLY COVERED — close the remaining items";
+      advice="<p>Core duties look handled. Remaining risk is usually stale listing data, renewal dates, or one exempt-ending SKU.</p>";
+    }else{
+      band="LOW GAP — keep the calendar current";
+      advice="<p>Listings, facility, labels, safety files, and adverse-event process all look in place. Track annual listing updates and the 2-year facility renewal.</p>";
+    }
+    var items=[];
+    for(var g in gaps){if(val(g)>=2){items.push("<li>"+gaps[g]+"</li>");}}
+    if(val("sales")>=2&&val("carveout")>=2){items.push("<li>Exemption risk: sales near/over $1M or a carve-out category means registration and listing apply in full.</li>");}
+    if(items.length){advice+="<p><strong>Your open gaps:</strong></p><ul>"+items.join("")+"</ul>";}
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

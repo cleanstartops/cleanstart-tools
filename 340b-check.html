@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>340B Audit-Readiness File Check — Free | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute 340B check: OPAIS consistency, Medicaid Exclusion File, contract pharmacy agreements and independent audit records. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/340b-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="340B Audit-Readiness File Check">
+<meta property="og:description" content="Most HRSA findings are file problems: incorrect OPAIS records and Medicaid Exclusion File mismatches. Check your file layer in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/340b-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this 340B audit-readiness check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser. Never enter patient data, claims, OPAIS logins or any credentials into any web form."}}, {"@type": "Question", "name": "Does a good score mean our 340B program complies?", "acceptedAnswer": {"@type": "Answer", "text": "No. This is a screening checklist about file and record completeness only. It does not test diversion or duplicate discounts at claim level, is not an independent audit, and is not legal or compliance advice."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.small{color:#b8ae93;font-size:.92rem}footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="carf-check.html">CARF Check</a><a href="cmmc-l1-check.html">CMMC Check</a></nav></header>
+<main>
+<h1>Would Your <span class="gold">340B Files</span> Survive a HRSA Audit?</h1>
+<p>HRSA audits roughly 200 covered entities a year, and in FY25 <strong>59% of finalized audits had adverse findings</strong>. The top two were file problems, not pharmacy problems: <strong>incorrect 340B OPAIS records (40%)</strong> and <strong>Medicaid Exclusion File / duplicate-discount mismatches (30%)</strong>, ahead of diversion (24%). About <strong>36%</strong> ended in repayment to manufacturers. A full mock audit starts around <strong>US$6,500</strong> — but the file layer that causes most findings can be checked first, without touching a single claim. Answer 8 questions for an instant readiness score and gap list. Free, no sign-up — answers never leave your browser. <strong>Never enter patient data or logins here.</strong></p>
+<div class="card"><form id="check" autocomplete="off">
+<label for="opais">1. OPAIS consistency — does every child site, grant site, shipping address and contract pharmacy in OPAIS match your Medicare cost report (or grant), signed contracts and current operations, with closed sites and ended pharmacies removed?</label>
+<select id="opais"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="recert">2. Recertification — is annual recertification calendared with the Authorizing Official and Primary Contact current, and are OPAIS change requests filed when things change rather than saved for recertification?</label>
+<select id="recert"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="mef">3. Medicaid Exclusion File — does your MEF listing (carve-in/carve-out, per site and NPI) match how each site actually bills Medicaid today, checked before each quarterly snapshot?</label>
+<select id="mef"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="contracts">4. Contract pharmacy agreements — is there a current, executed written agreement for every contract pharmacy in OPAIS, with ship-to/bill-to, reporting and HRSA/manufacturer audit-access provisions?</label>
+<select id="contracts"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="indaudit">5. Annual independent audit — has an independent audit of contract pharmacies been completed within the last 12 months, with the report, findings and follow-up on file?</label>
+<select id="indaudit"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="policies">6. Policies and procedures — do written policies cover eligibility, patient definition, diversion and duplicate-discount prevention, contract pharmacy oversight, self-audits and self-disclosure, reviewed within the last year?</label>
+<select id="policies"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="selfaudit">7. Self-audit program — are internal self-audits run on a set cadence across in-house and contract pharmacies, with results, repayment analysis and corrective actions documented?</label>
+<select id="selfaudit"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="records">8. Audit records — could you produce eligibility documentation, OPAIS history, MEF snapshots, agreements and audit reports within days of a HRSA data request, with a named owner for the response?</label>
+<select id="records"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">0 / 100</div>
+<div class="band" id="band">Answer the 8 questions to see your readiness band.</div>
+<div class="bar"><div id="barfill"></div></div>
+<ul id="gaps"></ul>
+<p class="small">Screening only — file and record completeness, not an independent audit, not a compliance determination, and not legal advice. It does not test diversion or duplicate discounts at claim level.</p>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 340B 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the 340B audit-readiness file check — from $300</a>
+</div></div>
+<p class="small">How the paid pack works: you send a de-identified file summary — entity type, counts of child sites and contract pharmacies, OPAIS-versus-cost-report/grant match status, MEF listing versus billing method per site, agreement coverage, dates of last independent and internal audits, and which policy topics exist. Never patient data, claims, prices or logins. We return a gap register: OPAIS inconsistencies, MEF mismatches, missing agreements, audit-calendar gaps and missing policy topics, ranked by HRSA finding frequency, ready for your compliance team or mock-audit firm. We are not auditors and this does not satisfy the annual independent audit expectation — it shows where your files disagree with each other before HRSA does.</p>
+</main>
+<footer>CleanStart Tools — free screening checklists for operators. Not legal, tax, or accounting advice.</footer>
+<script>
+var items=[["opais","OPAIS drift: the single most common HRSA finding (40% of FY25 audits) — unlisted sites, pharmacies without contracts, stale cost-report dates. Reconcile quarterly."],["recert","Recertification risk: a missed window can end participation, and stale Authorizing Official records stall every change request."],["mef","MEF mismatch: 30% of FY25 audits — billing Medicaid while listed wrong (or not listed) creates duplicate-discount exposure even when no duplicate occurred."],["contracts","Agreement gaps: a contract pharmacy in OPAIS without a current written contract is a finding by itself and can be terminated from the program."],["indaudit","Independent audit gap: HRSA expects contract pharmacies to be audited by an independent firm at least annually — an overdue audit is visible on day one."],["policies","Policy gaps: auditors ask for policies first; missing self-audit, oversight or self-disclosure procedures turn small errors into systemic findings."],["selfaudit","Self-audit gap: without documented internal audits, you cannot show oversight — and findings you would have caught become repayments."],["records","Records risk: HRSA data requests run on short clocks — if eligibility, MEF snapshots and audit reports take weeks to assemble, the audit starts badly."]];
+function render(){
+ var total=0,gaps=[];
+ items.forEach(function(it){
+  var el=document.getElementById(it[0]);var v=parseInt(el.value,10)||0;total+=v;
+  var max=parseInt(el.options[el.options.length-1].value,10);
+  if(v<max)gaps.push(it[1]);
+ });
+ document.getElementById("score").textContent=total+" / 100";
+ document.getElementById("barfill").style.width=total+"%";
+ var band=total>=85?"Audit-ready files — keep the quarterly reconciliation habit.":total>=60?"Mostly ready — specific registers or agreements need work.":total>=35?"High exposure — file gaps HRSA cites most.":"Severe gaps — rebuild the file register before any audit notice.";
+ document.getElementById("band").textContent=band;
+ document.getElementById("gaps").innerHTML=gaps.map(function(g){return "<li>"+g+"</li>"}).join("");
+}
+document.getElementById("check").addEventListener("change",render);render();
+</script>
+</body>
+</html>

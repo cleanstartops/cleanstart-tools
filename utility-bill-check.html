@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Utility Bill Error Risk Check — Free Self-Assessment | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute self-check: how likely are your commercial electric, gas, and water bills to contain recoverable billing errors? Instant risk score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/utility-bill-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Utility Bill Error Risk Check">
+<meta property="og:description" content="Auditors find recoverable errors on most commercial accounts they review. Check your error risk in 2 minutes — free, instant score.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/utility-bill-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this utility bill check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"How common are commercial utility billing errors?","acceptedAnswer":{"@type":"Answer","text":"Published figures vary by what is counted: EnergyCAP cites 7% of bills with errors that lead to cost recovery, ENGIE Impact nearly 17% of invoices with an error, and contingency auditors report recoveries typically equal to 3% to 15% of annual utility spend. Material errors cluster in rate classification, demand charges, taxes, and orphaned accounts."}},{"@type":"Question","name":"How far back can a utility refund go?","acceptedAnswer":{"@type":"Answer","text":"It depends on state rules and the utility tariff — typically 1 to 5 years, up to 6 years in Maine and Wisconsin, and the entire overbilling period under Texas retail rules. Every month an error runs unfound can fall outside the refund window."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+<a href="pressure-washing-quote-calculator.html">Pressure Washing</a>
+</nav>
+</header>
+<main>
+<h1>Are Your Utility Bills <span class="gold">Quietly Overcharging You?</span></h1>
+<p>Contingency auditors report recoveries typically equal to 3% to 15% of annual utility spend — wrong rate classes, demand ratchets, sales tax on exempt accounts, meters still billing at closed sites. Answer 8 questions and get an instant error-risk score. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="sites">1. How many utility accounts (meters) do you pay across all sites?</label>
+<select id="sites">
+<option value="3">16 or more accounts</option>
+<option value="2">6–15 accounts</option>
+<option value="1">2–5 accounts</option>
+<option value="0">1 account</option>
+</select>
+
+<label for="spend">2. Roughly what do you spend on utilities per year, all sites combined?</label>
+<select id="spend">
+<option value="3">Over $250,000 a year</option>
+<option value="2">$60,000–$250,000 a year</option>
+<option value="1">$15,000–$60,000 a year</option>
+<option value="0">Under $15,000 a year</option>
+</select>
+
+<label for="audit">3. When were your bills last checked line by line against the tariff?</label>
+<select id="audit">
+<option value="3">Never</option>
+<option value="2">Over 3 years ago / only when a bill looked odd</option>
+<option value="1">Within the last 3 years, spot checks only</option>
+<option value="0">Every bill, every month, against the tariff</option>
+</select>
+
+<label for="changes">4. In the last 3 years: site openings/closures, moves, tenant changes, or big load changes (new equipment, hours, HVAC)?</label>
+<select id="changes">
+<option value="3">Several of these</option>
+<option value="2">One or two</option>
+<option value="0">None — same sites, same load</option>
+</select>
+
+<label for="demand">5. Do any electric bills show a demand (kW) charge?</label>
+<select id="demand">
+<option value="3">Yes — and it is a large share of the bill</option>
+<option value="2">Yes, but I don't know how it's calculated</option>
+<option value="1">Not sure</option>
+<option value="0">No demand charges</option>
+</select>
+
+<label for="tax">6. Are you tax-exempt (nonprofit, manufacturer, resale), or unsure whether sales tax should be on your bills?</label>
+<select id="tax">
+<option value="3">Exempt — but tax still appears on bills</option>
+<option value="2">Not sure if we qualify / certificate may have expired</option>
+<option value="0">Tax correctly applied / confirmed not exempt</option>
+</select>
+
+<label for="estimated">7. Do bills show estimated reads, or usage spikes you never explained?</label>
+<select id="estimated">
+<option value="3">Estimated reads are common</option>
+<option value="2">Occasional estimates or unexplained spikes</option>
+<option value="0">Always actual reads, usage stable</option>
+</select>
+
+<label for="orphan">8. Could any closed site, vacated unit, or old account still be billing you?</label>
+<select id="orphan">
+<option value="3">Possibly — nobody reconciles the account list</option>
+<option value="2">We closed/moved sites without confirming final bills</option>
+<option value="0">Account list reconciled against open sites</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 公用帳單 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Fixed-Fee Bill Health Check (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">The paid check reviews your bill PDFs line by line against the tariff and returns a ranked anomaly list with dispute-ready math. Fixed fee, no percentage of your refund — document audit only, no refund is guaranteed.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Where the money hides</h2>
+<ul>
+<li><strong>Wrong rate class:</strong> load changes or a move can leave you on a schedule that no longer fits — every bill wrong, invisibly, for years.</li>
+<li><strong>Demand ratchets:</strong> one hot afternoon can set a billing floor at 70–80% of that peak for the next 11 months.</li>
+<li><strong>Tax on exempt accounts:</strong> a missing or expired exemption certificate quietly adds tax to every invoice.</li>
+<li><strong>Orphaned accounts:</strong> meters at closed sites and vacated units keep billing until someone reconciles the account list.</li>
+<li><strong>The refund clock:</strong> most states limit refunds to roughly 1–5 years of overbilling. Errors found late are partly unrecoverable.</li>
+</ul>
+<p class="small">This check is a screening estimate, not a guarantee of savings. A paid health check works from your actual bill PDFs and shows the math behind every flag.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+
+<script>
+(function(){
+  var fields=["sites","spend","audit","changes","demand","tax","estimated","orphan"];
+  var weights={sites:14,spend:14,audit:18,changes:12,demand:12,tax:10,estimated:10,orphan:10};
+  var maxRaw={sites:3,spend:3,audit:3,changes:3,demand:3,tax:3,estimated:3,orphan:3};
+  var gaps={
+    audit:"Bills never checked against the tariff — classification and calculation errors do not announce themselves.",
+    changes:"Site/load changes without a rate review — the classic trigger for wrong rate class and orphaned accounts.",
+    demand:"Demand charges unexamined — check the ratchet floor, coincident peak, and meter multiplier.",
+    tax:"Possible sales tax on an exempt account — verify the exemption certificate is on file and current.",
+    estimated:"Estimated reads in play — confirm true-ups actually happened and usage history reconciles.",
+    orphan:"Account list not reconciled — closed sites and vacated units may still be billing monthly."
+  };
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=65){
+      band="HIGH ERROR RISK — a line-by-line check is overdue";
+      advice="<p>Multiple error triggers are present at once, and the spend level means even a small percentage error is real money. Remember the refund clock: most states only reach back about 1–5 years.</p>";
+    }else if(score>=40){
+      band="REAL RISK — worth a fixed-fee health check";
+      advice="<p>Enough triggers are present that a structured check of the last 12–24 months usually pays for itself if it finds even one recurring error.</p>";
+    }else if(score>=20){
+      band="MODERATE RISK — check the flagged items";
+      advice="<p>Core billing looks controlled, but the flagged items below are exactly where quiet overcharges live.</p>";
+    }else{
+      band="LOW RISK — keep reconciling monthly";
+      advice="<p>Few accounts, stable load, bills checked against the tariff. Re-run this after any move, closure, or major load change.</p>";
+    }
+    var items=[];
+    for(var g in gaps){if(val(g)>=2){items.push("<li>"+gaps[g]+"</li>");}}
+    if(val("spend")===0){items.push("<li>Honest note: under $15,000 a year in utility spend, a paid audit rarely pays back — use the free list above instead.</li>");}
+    if(items.length){advice+="<p><strong>Your risk flags:</strong></p><ul>"+items.join("")+"</ul>";}
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

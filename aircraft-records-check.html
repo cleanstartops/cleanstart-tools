@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aircraft Logbook &amp; AD Records Check — Free Self-Assessment | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute aircraft records check: logbooks, AD status list and Form 337s complete enough for prebuy, loan or sale? No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/aircraft-records-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Aircraft Logbook &amp; AD Records Check">
+<meta property="og:description" content="Missing logbooks can cut an aircraft's value 10-50%. Check your records gaps before a buyer, lender, or IA finds them.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/aircraft-records-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this aircraft records check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up. Your answers never leave your browser."}},{"@type":"Question","name":"Does this replace an A&P or IA inspection?","acceptedAnswer":{"@type":"Answer","text":"No. This is a records screening tool. Only a certificated mechanic or IA can determine airworthiness; have one review the actual logbooks before you buy, sell, or fly."}},{"@type":"Question","name":"What records does the FAA require?","acceptedAnswer":{"@type":"Answer","text":"Under 14 CFR 91.417, owners keep total time in service, life-limited part status, overhaul times, inspection status, current AD status with method of compliance, and Form 337 copies for major alterations — and transfer them with the aircraft when sold."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="legacy-system-check.html">Legacy System Check</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+</nav>
+</header>
+<main>
+<h1>Are Your <span class="gold">Aircraft Logbooks</span> Sale-Ready?</h1>
+<p>Appraisers estimate missing logbooks cut an aircraft's value by 10–50% — missing engine logs alone can cost 20–40%, because overhaul time can't be proven. Answer 8 questions to score your records gaps before a buyer, lender, or IA finds them. Free, no sign-up — answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="logs">1. How complete are the airframe, engine, and propeller logbooks?</label>
+<select id="logs">
+<option value="3">A logbook is missing, or years are unaccounted for</option>
+<option value="2">Mostly there, but with gaps or reconstructed periods</option>
+<option value="1">Complete, but disorganized across binders and shops</option>
+<option value="0">Complete and continuous since new / since overhaul</option>
+</select>
+
+<label for="ad">2. Do you have a current AD status list (each AD, method of compliance, next due)?</label>
+<select id="ad">
+<option value="3">No list — ADs are only in the logbook entries</option>
+<option value="2">A list exists but is years out of date</option>
+<option value="1">Current list, but recurring AD due times not tracked</option>
+<option value="0">Current list with method, date, and next-due for recurring ADs</option>
+</select>
+
+<label for="f337">3. Major alterations: do you hold the FAA Form 337 copies, matched to log entries?</label>
+<select id="f337">
+<option value="3">Alterations exist but no 337s in my files</option>
+<option value="2">Some 337s, never matched against the logs</option>
+<option value="1">All 337s on file, matching not verified</option>
+<option value="0">Every 337 matched to its logbook entry</option>
+</select>
+
+<label for="times">4. Can you prove total time, engine/prop time since overhaul, from the records?</label>
+<select id="times">
+<option value="3">Times are estimated or inconsistent between logs</option>
+<option value="2">Times stated, but tach/total-time breaks unexplained</option>
+<option value="1">Times traceable with minor gaps</option>
+<option value="0">Fully traceable, no backwards or jumping times</option>
+</select>
+
+<label for="damage">5. Damage history (prop strike, gear-up, hard landing, corrosion)?</label>
+<select id="damage">
+<option value="3">Known damage with no repair documentation</option>
+<option value="2">Damage mentioned, repair entries incomplete</option>
+<option value="1">Damage fully documented with 337s where required</option>
+<option value="0">No known damage, records support that</option>
+</select>
+
+<label for="digital">6. Are the records scanned / backed up off-site?</label>
+<select id="digital">
+<option value="3">Paper only, single copy</option>
+<option value="2">Partial scans or photos on a phone</option>
+<option value="1">Fully scanned, stored in one place</option>
+<option value="0">Fully scanned, backed up, page-indexed</option>
+</select>
+
+<label for="llp">7. Life-limited parts and component status (where applicable)?</label>
+<select id="llp">
+<option value="3">No component status list at all</option>
+<option value="2">List exists, back-to-birth trace missing for some parts</option>
+<option value="1">Status current, trace mostly complete</option>
+<option value="0">Current status with full traceability</option>
+</select>
+
+<label for="deal">8. What is coming up?</label>
+<select id="deal">
+<option value="3">Selling, buying, or financing within 90 days</option>
+<option value="2">Annual / prebuy inspection coming up</option>
+<option value="1">Insurance renewal or lender review</option>
+<option value="0">Nothing — just want the records straight</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 航空紀錄 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Records Audit Pack (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">Records organization only — not an airworthiness determination. Only your A&amp;P/IA can sign off the aircraft. AI assists extraction; every finding cites the logbook page.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>What buyers, lenders, and IAs actually check</h2>
+<ul>
+<li><strong>14 CFR 91.417 status records:</strong> total time, life-limited parts, overhaul times, inspection status, AD status with method of compliance, and Form 337s — these transfer with the aircraft at sale.</li>
+<li><strong>AD compliance:</strong> an AD with no documented method of compliance reads as not complied with, however good the work was.</li>
+<li><strong>337 matching:</strong> a major alteration with no 337 on file can ground a deal until the FAA record is pulled and matched.</li>
+<li><strong>Time continuity:</strong> tach or total times that jump or run backwards invite a full records reconstruction — at the seller's expense.</li>
+</ul>
+<p class="small">This check is a screening estimate, not an audit. A paid records pack indexes every page, builds the AD status table, matches 337s to entries, and lists each gap with the page that proves it — so your mechanic verifies instead of hunting.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+
+<script>
+(function(){
+  var fields=["logs","ad","f337","times","damage","digital","llp","deal"];
+  var weights={logs:25,ad:20,f337:15,times:10,damage:10,digital:8,llp:7,deal:5};
+  var maxRaw={logs:3,ad:3,f337:3,times:3,damage:3,digital:3,llp:3,deal:3};
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=65){
+      band="HIGH RECORDS RISK — fix before any deal";
+      advice="<p>Gaps like these are exactly what appraisers price at 10–50% off. Before listing, financing, or a prebuy: pull the FAA aircraft record (337s on file), inventory every logbook by year, and build the AD status list with methods of compliance. A records audit pack gives your IA a cited gap list instead of a shoebox.</p>";
+    }else if(score>=40){
+      band="ELEVATED RISK — audit before the annual/prebuy";
+      advice="<p>The aircraft may be fine; the paper trail is where value leaks. Match every 337 to its entry, refresh the AD list with next-due times, and explain any time breaks in writing while the shops still remember.</p>";
+    }else if(score>=20){
+      band="MODERATE — organize and back up";
+      advice="<p>Mostly solid. Scan everything off-site with a page index, keep the AD list current at each annual, and file 337s with the logs they belong to. Cheap insurance against a lost binder.</p>";
+    }else{
+      band="LOW RISK — records are an asset";
+      advice="<p>Complete, traceable, backed up. Keep the AD list and component status updated at every inspection and your records will support full value at sale.</p>";
+    }
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

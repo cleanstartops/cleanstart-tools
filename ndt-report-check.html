@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NDT Report Package Readiness Check — Free | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute NDT check: will your report package survive owner review? Procedures, certs, calibration, weld traceability, index. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/ndt-report-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="NDT Report Package Readiness Check">
+<meta property="og:description" content="Missing procedure revision, expired calibration, weld IDs that don't match the log — catch package defects before the owner's reviewer does. Free instant check.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/ndt-report-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this NDT package check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up. Your answers never leave your browser, and you should never paste client report data into a web form."}},{"@type":"Question","name":"Who is it for?","acceptedAnswer":{"@type":"Answer","text":"Small NDT service companies, fabricators, and owner-user mechanical integrity coordinators who submit UT, RT, MT, PT, or API 510/570/653 report packages for owner review, audit, or turnaround closeout."}},{"@type":"Question","name":"What does the score mean?","acceptedAnswer":{"@type":"Answer","text":"A 0-100 readiness estimate based on procedure control, certification and calibration traceability, weld identification, acceptance criteria, package indexing, and arithmetic consistency. It is a screening tool, not an inspection or an accept/reject decision."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="legacy-system-check.html">Legacy System Check</a><a href="gpsr-check.html">GPSR Check</a></nav>
+</header>
+<main>
+<h1>Will Your NDT Report Package <span class="gold">Survive Owner Review?</span></h1>
+<p>Reports rarely get bounced for the metal. They get bounced for the paperwork: no procedure revision, an unnamed calibration block, a technician cert that expired before the exam date, weld IDs that don't match the weld log. Answer 8 questions about your package process and get an instant readiness score. Free, no sign-up — and never paste client report data into any web form, including this one.</p>
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="procedure">1. Does every report cite the procedure number AND revision in force on the exam date?</label>
+<select id="procedure"><option value="0">Yes — header block, checked against the controlled list</option><option value="1">Procedure named, revision sometimes missing or stale</option><option value="2">No — procedure reference is informal or absent</option></select>
+<label for="certs">2. Technician certification (method, level, expiry) verified against each exam date?</label>
+<select id="certs"><option value="0">Yes — cert matrix cross-checked before issue</option><option value="1">Certs on file, dates not compared to exam dates</option><option value="2">No — we assume everyone is current</option></select>
+<label for="calibration">3. Equipment and calibration standard IDs with due dates on every report?</label>
+<select id="calibration"><option value="0">Yes — instrument, block/standard, cal due date recorded</option><option value="1">Equipment named, calibration status not shown</option><option value="2">No — calibration lives in a separate spreadsheet nobody checks</option></select>
+<label for="traceability">4. Do weld / component IDs match exactly across weld log, NDE report, and traveler?</label>
+<select id="traceability"><option value="0">Yes — one ID system, reconciled before submission</option><option value="1">Mostly, with occasional renumbering confusion</option><option value="2">Each document identifies joints its own way</option></select>
+<label for="acceptance">5. Acceptance criteria cited by code and edition, results tied to those criteria?</label>
+<select id="acceptance"><option value="0">Yes — criteria and disposition stated on every report</option><option value="1">Pass/fail stated, criteria reference vague</option><option value="2">Results listed with no criteria or disposition</option></select>
+<label for="index">6. Is there a package index — every required record listed, present, and findable?</label>
+<select id="index"><option value="0">Yes — index built as work progresses, gaps tracked</option><option value="1">Index assembled at closeout from memory</option><option value="2">No index — a folder of PDFs</option></select>
+<label for="arithmetic">7. Thickness, corrosion-rate, remaining-life, and next-date figures recomputed before issue?</label>
+<select id="arithmetic"><option value="0">Yes — independent arithmetic check, dates reconcile</option><option value="1">Spot-checked when numbers look odd</option><option value="2">No — figures copied forward from the last report</option></select>
+<label for="review">8. Does someone other than the examiner QC the package before it goes to the owner?</label>
+<select id="review"><option value="0">Yes — named reviewer, checklist, findings tracked to closure</option><option value="1">A supervisor glances at it if time allows</option><option value="2">No — reports go out as the technician wrote them</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 NDT 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Fixed-Price NDT Package Audit (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">The paid audit checks document completeness and consistency only — procedure revisions, cert/calibration dates vs exam dates, ID traceability, index gaps, arithmetic. No indication interpretation, no accept/reject calls, no signatures. Your Level II/III and API inspector keep every technical decision.</p>
+</div>
+</div>
+<div class="card">
+<h2>Why packages get bounced</h2>
+<ul>
+<li><strong>Mandatory record content:</strong> ASME Section V (Article 1 T-190 plus each method article) names what every examination record must carry — procedure and revision, examiner identity and level, equipment and calibration identity, results. Missing fields fail the code, not just the format.</li>
+<li><strong>Expired on the day:</strong> a cert or calibration that lapsed before the exam date undermines the whole report, however good the examination was.</li>
+<li><strong>Unfindable locations:</strong> if the reviewer can't re-find the weld or CML from the report, the result can't be used.</li>
+<li><strong>Numbers that don't reconcile:</strong> remaining life on page 3 vs next-inspection date on page 1 is the first thing an owner-user reviewer recomputes.</li>
+</ul>
+<p class="small">This check is a screening estimate of your process, not a review of any actual package. A paid audit runs named checks over your report index and documents and returns a report-by-report gap list your team can close before submission.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+<script>
+(function(){
+  var weights={procedure:14,certs:14,calibration:12,traceability:14,acceptance:12,index:12,arithmetic:10,review:12};
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var risk=0;
+    for(var k in weights){risk+=weights[k]*(val(k)/2);}
+    var score=Math.round(100-risk);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=80){band="READY — keep the discipline";advice="<p>Controlled procedures, date-checked certs and calibrations, reconciled IDs, indexed package. You are ahead of most small firms. Keep the independent QC step even when turnaround pressure rises — that is when it pays.</p>";}
+    else if(score>=55){band="WORKABLE — fix the leaks";advice="<p>Packages get accepted, but with comment rounds. Highest-value fixes: a cert/calibration expiry matrix checked against exam dates, one weld ID system across log, report, and traveler, and an index built during the job instead of at closeout.</p>";}
+    else if(score>=30){band="AT RISK — bounce likely";advice="<p>Missing revisions, unchecked expiry dates, or unreconciled IDs will surface in owner review while equipment stays isolated and invoices wait. Audit the next package before submission, not after rejection.</p>";}
+    else{band="NOT READY — rebuild the paper trail first";advice="<p>Without procedure control, traceable IDs, and an index, even sound examinations can't be proven. Start with a controlled report form carrying the ASME Section V record fields, a cert/calibration matrix, and a package index owned by a named person.</p>";}
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  Object.keys(weights).forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

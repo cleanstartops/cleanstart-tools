@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prior Art Search Readiness Check — Free Self-Assessment | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute prior art readiness check: disclosure, feature list, known art and timing scored before you pay for a search. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/prior-art-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Prior Art Search Readiness Check">
+<meta property="og:description" content="A $40 search and a $3,000 attorney search answer different questions. Check what you actually need before you pay — free, instant score.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/prior-art-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this prior art check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser, and you do not describe your invention here."}},{"@type":"Question","name":"Can a search guarantee my invention is patentable?","acceptedAnswer":{"@type":"Answer","text":"No. No search finds everything: unpublished applications, non-patent literature, and foreign-language art can surface later. A good search documents its strategy and closest references so an attorney can judge patentability."}},{"@type":"Question","name":"If a search finds close prior art, must I disclose it?","acceptedAnswer":{"@type":"Answer","text":"People substantively involved in a US application have a duty of candor under 37 CFR 1.56 to disclose information known to be material to patentability, usually via an Information Disclosure Statement. There is no duty to search, but known material art cannot be buried. Ask your patent attorney."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+<a href="pressure-washing-quote-calculator.html">Pressure Washing</a>
+</nav>
+</header>
+<main>
+<h1>Are You Ready for a <span class="gold">Prior Art Search?</span></h1>
+<p>Patent searches run from free DIY and $19 AI reports to $3,000 attorney opinions — they answer different questions. Paying before your invention is described feature by feature buys a vague answer. Answer 8 questions and get an instant readiness score. Free, no sign-up, and you never describe your invention on this page.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="disclosure">1. Can you describe your invention in writing — what it does, how, and what is new — without hand-waving?</label>
+<select id="disclosure">
+<option value="3">Just an idea in my head</option>
+<option value="2">Rough notes or sketches</option>
+<option value="1">Written description, gaps remain</option>
+<option value="0">Clear written disclosure with drawings/photos</option>
+</select>
+
+<label for="features">2. Have you listed the specific features you believe are new (the parts a claim would cover)?</label>
+<select id="features">
+<option value="3">No feature list</option>
+<option value="2">General benefits only ("faster", "cheaper")</option>
+<option value="1">Feature list drafted, not ranked</option>
+<option value="0">Ranked feature list: must-have vs nice-to-have</option>
+</select>
+
+<label for="known">3. Have you done a first free pass yourself (Google Patents, Espacenet, USPTO Patent Public Search)?</label>
+<select id="known">
+<option value="3">Never searched</option>
+<option value="2">A few keywords once</option>
+<option value="1">Searched, saved closest results</option>
+<option value="0">Searched with synonyms/classifications, closest art documented</option>
+</select>
+
+<label for="npl">4. Could the closest art be non-patent literature — products, videos, papers, manuals, crowdfunding?</label>
+<select id="npl">
+<option value="3">Never considered it</option>
+<option value="2">Probably exists, not looked</option>
+<option value="1">Checked marketplaces/videos briefly</option>
+<option value="0">Known products and publications listed with dates</option>
+</select>
+
+<label for="public">5. Have you publicly disclosed, sold, or offered the invention (posts, demos, sales, crowdfunding)?</label>
+<select id="public">
+<option value="3">Disclosed/sold over a year ago</option>
+<option value="2">Disclosed within the last year</option>
+<option value="1">Shown privately under NDA only</option>
+<option value="0">Not disclosed to anyone</option>
+</select>
+
+<label for="goal">6. What decision will the search drive?</label>
+<select id="goal">
+<option value="3">Just curious if it exists</option>
+<option value="2">Decide whether to build a prototype</option>
+<option value="1">Decide whether to file a provisional</option>
+<option value="0">Brief a patent attorney / decide on full filing spend</option>
+</select>
+
+<label for="budget">7. What is your realistic budget for search plus next step?</label>
+<select id="budget">
+<option value="3">Under $50 total</option>
+<option value="2">$50–$300</option>
+<option value="1">$300–$1,500</option>
+<option value="0">Over $1,500, attorney included</option>
+</select>
+
+<label for="ids">8. If close art turns up, do you have a plan for it (design around, narrow claims, disclose via IDS)?</label>
+<select id="ids">
+<option value="3">I'd rather not know</option>
+<option value="2">No plan yet</option>
+<option value="1">Would discuss with an attorney</option>
+<option value="0">Attorney engaged; references will go on an IDS</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 Prior Art 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Prior Art Search Pack (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">The paid pack documents its search strategy, ranks the closest references against your feature list, and hands your attorney an IDS-ready reference list. Research only: not a patent attorney, no patentability opinion, and no search can guarantee completeness.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Search traps that waste money</h2>
+<ul>
+<li><strong>Price tells you the question, not the quality:</strong> free databases and $19–$499 AI reports screen for obvious duplicates; professional search firms run about $300–$1,000; attorney search plus opinion runs $1,000–$3,000. A $40 gig cannot include attorney judgment, whatever it promises.</li>
+<li><strong>No search is complete:</strong> unpublished applications (18-month secrecy), non-patent literature, and foreign-language art surface later. Judge a search by its documented strategy — classifications, synonyms, databases — not by a promise to find everything.</li>
+<li><strong>Known close art cannot be buried:</strong> under 37 CFR 1.56, people substantively involved in a US application must disclose information known to be material to patentability, usually on an Information Disclosure Statement. There is no duty to search — but once you know, you disclose.</li>
+<li><strong>Your own disclosure starts clocks:</strong> public disclosure or sale can bar patent rights, with only a limited US grace period and none in most other countries. Search and file before you launch, post, or crowdfund.</li>
+<li><strong>Features, not benefits, get searched:</strong> "faster and cheaper" matches nothing. A ranked feature list is what turns results into a claim chart your attorney can use.</li>
+</ul>
+<p class="small">This check is a screening estimate, not legal advice. A paid search pack maps the closest references to your features and sequences the attorney conversation.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+
+<script>
+(function(){
+  var fields=["disclosure","features","known","npl","public","goal","budget","ids"];
+  var weights={disclosure:16,features:16,known:12,npl:10,public:16,goal:10,budget:8,ids:12};
+  var maxRaw={disclosure:3,features:3,known:3,npl:3,public:3,goal:3,budget:3,ids:3};
+  var gaps={
+    disclosure:"No written disclosure yet — a searcher cannot search an idea that is not described feature by feature.",
+    features:"No ranked feature list — benefits do not match claims; features do.",
+    known:"No free first pass — Google Patents, Espacenet, and USPTO Patent Public Search cost nothing and kill obvious duplicates.",
+    npl:"Non-patent literature unchecked — products, videos, and papers are prior art too.",
+    public:"Public disclosure already happened — filing clocks may be running; talk to a patent attorney before spending on search.",
+    goal:"No decision attached to the search — curiosity searches rarely justify paid reports.",
+    budget:"Budget below a documented search — start with free databases and AI screening, then reassess.",
+    ids:"No plan for close art — known material references belong on an IDS (37 CFR 1.56), not in a drawer."
+  };
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=65){
+      band="NOT READY — describe and screen free first";
+      advice="<p>Paying for a search now buys a vague answer. Write the disclosure, list the features, and run the free databases first.</p>";
+    }else if(score>=40){
+      band="REAL GAPS — a documented search would help";
+      advice="<p>The invention is described well enough to search, but open items — features, non-patent literature, disclosure timing — decide what the search must cover.</p>";
+    }else if(score>=20){
+      band="MOSTLY READY — close the remaining items";
+      advice="<p>Core preparation looks done. A strategy-documented search with a feature matrix is the step that makes an attorney meeting productive.</p>";
+    }else{
+      band="SEARCH-READY — brief the attorney with evidence";
+      advice="<p>Disclosure, features, first-pass results, and an IDS plan are in place. The remaining spend belongs on judgment: yours and your attorney's.</p>";
+    }
+    var items=[];
+    for(var g in gaps){if(val(g)>=2){items.push("<li>"+gaps[g]+"</li>");}}
+    if(items.length){advice+="<p><strong>Your open gaps:</strong></p><ul>"+items.join("")+"</ul>";}
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Backflow Compliance Check for Property Managers — Free | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute check: how exposed is your property portfolio to missed backflow annual tests, fines, and water shutoff notices? Instant risk score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/backflow-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Backflow Compliance Check for Property Managers">
+<meta property="og:description" content="Forty devices across twelve properties is a system, not a task. Check your missed-deadline exposure in 2 minutes.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/backflow-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How often must backflow preventers be tested?","acceptedAnswer":{"@type":"Answer","text":"In most US jurisdictions, at least once a year by a certified tester, plus after installation, repair, or relocation. Your water purveyor's notice and local ordinance govern the exact deadline."}},{"@type":"Question","name":"What happens if a backflow test is late?","acceptedAnswer":{"@type":"Answer","text":"Depending on the city: non-compliance fees added to the water bill, fines (for example $500 per missing report in New York City), and ultimately water shutoff until a passing report is filed."}},{"@type":"Question","name":"Is this check free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="legacy-system-check.html">Legacy System Check</a>
+<a href="gpsr-check.html">GPSR Check</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+</nav>
+</header>
+<main>
+<h1>How Exposed Is Your Portfolio to a <span class="gold">Missed Backflow Test?</span></h1>
+<p>Most water purveyors require every backflow assembly to be tested at least once a year by a certified tester — and the report filed on time. One device is a task; forty devices across twelve properties, three purveyors, and four portals (BSI Online, SwiftComply, VEPO, paper) is a system. Late means non-compliance fees on the water bill, fines, and eventually a shutoff notice. Answer 8 questions for an instant exposure score. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="devices">1. How many backflow assemblies do you manage?</label>
+<select id="devices">
+<option value="0">1–5</option>
+<option value="1" selected>6–15</option>
+<option value="2">16–40</option>
+<option value="3">41–100</option>
+<option value="3">Over 100 / honestly not sure</option>
+</select>
+
+<label for="inventory">2. Do you have a device-level inventory (one row per assembly: type, serial, size, location, service protected)?</label>
+<select id="inventory">
+<option value="3">No — we track by property, or not at all</option>
+<option value="2">Partial — inherited spreadsheet, gaps unknown</option>
+<option value="1">Yes, but last verified over a year ago</option>
+<option value="0">Yes, verified against reports within 12 months</option>
+</select>
+
+<label for="duedates">3. Do you know every device's next due date and which purveyor/portal it reports to?</label>
+<select id="duedates">
+<option value="3">No — we react when a notice letter arrives</option>
+<option value="2">Mostly — some dates or portals unknown</option>
+<option value="1">Yes, from last year's reports</option>
+<option value="0">Yes, with 60/30-day advance reminders set</option>
+</select>
+
+<label for="notices">4. Where do purveyor notices actually land?</label>
+<select id="notices">
+<option value="3">Tenants, prior manager, or a billing address nobody checks</option>
+<option value="2">One person's inbox — if they're away, it waits</option>
+<option value="1">A shared mailbox someone monitors</option>
+<option value="0">Shared mailbox + named backup owner per property</option>
+</select>
+
+<label for="proof">5. After a test passes, do you keep proof the report was accepted (not just performed)?</label>
+<select id="proof">
+<option value="3">No — we assume the tester filed it</option>
+<option value="2">We keep invoices, not filing confirmations</option>
+<option value="1">Confirmations kept, but scattered across email/folders</option>
+<option value="0">Confirmation filed per device, checked against the portal</option>
+</select>
+
+<label for="failures">6. When a device fails, is there a tracked repair → retest path with a deadline?</label>
+<select id="failures">
+<option value="3">No — failures surface when the next notice arrives</option>
+<option value="2">Tester quotes repair; nobody owns the follow-up</option>
+<option value="1">Tracked informally by one person</option>
+<option value="0">Logged with owner, repair deadline, and retest date</option>
+</select>
+
+<label for="history">7. In the last 24 months: late notices, non-compliance fees, or shutoff warnings?</label>
+<select id="history">
+<option value="3">Yes — fees or a shutoff warning already hit</option>
+<option value="2">Late notices, no fees yet</option>
+<option value="1">None that we know of (records are thin)</option>
+<option value="0">None, and records prove it</option>
+</select>
+
+<label for="turnover">8. How did you get this portfolio's records?</label>
+<select id="turnover">
+<option value="3">Took over from another manager/owner — records incomplete</option>
+<option value="2">Grew by acquisition; each property kept its own system</option>
+<option value="1">Same team for years, knowledge in people's heads</option>
+<option value="0">Documented system that survives staff changes</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 Backflow 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Portfolio Backflow Audit (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">Document audit only — not a certified tester, no testing, no filing on your behalf. You send past reports and notices; you get a verified device register, due-date calendar, and a gap list. AI-assisted extraction, every row checked against your documents.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Why portfolios miss deadlines</h2>
+<ul>
+<li><strong>Tracking properties, not devices:</strong> one building can have domestic, irrigation, fire, and boiler assemblies, each with its own serial and due date.</li>
+<li><strong>Notices go to the wrong mailbox:</strong> tenants, prior managers, and corporate billing addresses eat the 30-day window before you see it.</li>
+<li><strong>Passed ≠ filed:</strong> a report with a wrong serial, account, or portal shows up as missing — the fee lands anyway.</li>
+<li><strong>Failures stall:</strong> repair quotes wait for approval while the compliance clock runs; retest never gets booked.</li>
+</ul>
+<p class="small">This check is a screening estimate, not a compliance determination. Your purveyor's ordinance and notice dates govern. A paid audit rebuilds your device register from past reports and notices, reconciles every due date and portal, and flags overdue, unfiled, and unknown devices before the next notice cycle.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+
+<script>
+(function(){
+  var fields=["devices","inventory","duedates","notices","proof","failures","history","turnover"];
+  var weights={devices:10,inventory:18,duedates:18,notices:14,proof:14,failures:10,history:10,turnover:6};
+  var maxRaw={devices:3,inventory:3,duedates:3,notices:3,proof:3,failures:3,history:3,turnover:3};
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=70){
+      band="HIGH EXPOSURE — a fee or shutoff notice is a matter of time";
+      advice="<p>Your deadlines are being found by the purveyor, not by you. This month: pull every notice and test report from the last 24 months, list devices (not properties), and call your purveyors to confirm which assemblies they have on record for each account.</p><p>Then get the register rebuilt properly — unknown devices and unfiled passes are exactly what an audit finds.</p>";
+    }else if(score>=45){
+      band="ELEVATED EXPOSURE — one staff change or lost letter from a miss";
+      advice="<p>The system works while specific people remember. The gaps are usually: devices nobody listed, passes never confirmed as filed, and failures waiting on approval. A one-time audit closes those and leaves you a calendar that runs itself.</p>";
+    }else if(score>=25){
+      band="MODERATE EXPOSURE — tighten the proof trail";
+      advice="<p>Dates are mostly known. Priorities: filing confirmations per device, a named backup for notices, and a repair-retest log with deadlines. Re-check after any acquisition or manager change.</p>";
+    }else{
+      band="LOW EXPOSURE — your system is doing its job";
+      advice="<p>Device-level register, advance reminders, proof of filing. You probably don't need an audit. Re-run this check when you take over a new property — inherited records are where misses hide.</p>";
+    }
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

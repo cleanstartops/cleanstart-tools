@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Census Data Readiness Check for TPAs &amp; Actuarial Firms — Free | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute census check: is your plan census clean enough for valuation, testing and Form 5500 counts? Instant score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/census-data-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Census Data Readiness Check">
+<meta property="og:description" content="Missing hire dates, blank hours, duplicate IDs — catch census problems before the valuation run does. Free instant check.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/census-data-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this census check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up. Your answers never leave your browser, and you should never paste participant data into a web form."}},{"@type":"Question","name":"Who is it for?","acceptedAnswer":{"@type":"Answer","text":"Small TPAs, enrolled actuary firms, and plan sponsors who receive census spreadsheets for defined benefit, cash balance, or 401(k) plans."}},{"@type":"Question","name":"What does the score mean?","acceptedAnswer":{"@type":"Answer","text":"A 0-100 readiness estimate based on field completeness, date logic, year-over-year reconciliation, ownership data, and intake process. It is a screening tool, not an actuarial opinion."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="legacy-system-check.html">Legacy System Check</a><a href="gpsr-check.html">GPSR Check</a></nav>
+</header>
+<main>
+<h1>Is Your Plan Census <span class="gold">Valuation-Ready?</span></h1>
+<p>Every valuation, nondiscrimination test, and Form 5500 participant count starts from the census — and most census files arrive as a spreadsheet with missing hire dates, blank hours, and terminated employees quietly left off. Answer 8 questions about your intake process and get an instant readiness score. Free, no sign-up — and never paste participant data into any web form, including this one.</p>
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="template">1. Do sponsors get one standard census template with a data dictionary?</label>
+<select id="template"><option value="0">Yes — same layout every year, definitions included</option><option value="1">A template, but sponsors send their own format anyway</option><option value="2">No — every file arrives in a different layout</option></select>
+<label for="fields">2. Required fields (DOB, hire date, status, compensation) — how complete on first receipt?</label>
+<select id="fields"><option value="0">Nearly complete; a handful of blanks</option><option value="1">Several blanks per file, chased by email</option><option value="2">Whole columns missing (hours, hire dates, ownership)</option></select>
+<label for="dates">3. Do you run date-logic checks (birth before hire, hire before termination, plausible ages)?</label>
+<select id="dates"><option value="0">Yes — automated or checklist, every file</option><option value="1">Eyeballed by whoever processes it</option><option value="2">No — problems surface when results look wrong</option></select>
+<label for="yoy">4. Is each census reconciled to last year's (new IDs, missing IDs, pay swings explained)?</label>
+<select id="yoy"><option value="0">Yes — row-level reconciliation with notes</option><option value="1">Headcount compared, details not</option><option value="2">No year-over-year comparison</option></select>
+<label for="ownership">5. Ownership and family-relationship data for HCE / key-employee determination?</label>
+<select id="ownership"><option value="0">Collected on a questionnaire, verified yearly</option><option value="1">Asked, often returned blank</option><option value="2">Assumed from last year</option></select>
+<label for="terminated">6. Are terminated and retired participants included with dates and status?</label>
+<select id="terminated"><option value="0">Yes — full population, statuses current</option><option value="1">Mostly, but leavers sometimes vanish</option><option value="2">Actives only; terminated vested tracked elsewhere (or nowhere)</option></select>
+<label for="ids">7. Employee IDs stable across years — and never SSNs used as IDs?</label>
+<select id="ids"><option value="0">Stable IDs, SSNs kept separate and secure</option><option value="1">IDs change when payroll systems change</option><option value="2">SSNs in the spreadsheet as the identifier</option></select>
+<label for="exceptions">8. When problems are found, does the sponsor get one specific exception list?</label>
+<select id="exceptions"><option value="0">Yes — row-level list, tracked to resolution</option><option value="1">Email threads, answers scattered</option><option value="2">We fix what we can and estimate the rest</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 精算後台 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Fixed-Price Census Integrity Check (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">The paid check works on de-identified census extracts only — coded IDs, no SSNs, no names. AI-assisted rule checks, findings listed row by row for your reviewer. Not an actuarial opinion.</p>
+</div>
+</div>
+<div class="card">
+<h2>Why census errors are expensive</h2>
+<ul>
+<li><strong>Re-runs:</strong> one wrong status or compensation figure can force valuation and testing re-runs in peak season.</li>
+<li><strong>Wrong counts:</strong> Form 5500 participant counts and PBGC premiums inherit census mistakes.</li>
+<li><strong>Stale populations:</strong> deceased or long-gone terminated vested participants left on file overstate obligations.</li>
+<li><strong>Deadline fees:</strong> firms commonly charge rush fees when complete data arrives late — the census is usually the long pole.</li>
+</ul>
+<p class="small">This check is a screening estimate of your process, not a review of any actual census. A paid integrity check runs named rules over a de-identified extract and returns a row-level exception list your team can send straight to the sponsor.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+<script>
+(function(){
+  var weights={template:12,fields:16,dates:14,yoy:16,ownership:12,terminated:12,ids:8,exceptions:10};
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var risk=0;
+    for(var k in weights){risk+=weights[k]*(val(k)/2);}
+    var score=Math.round(100-risk);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=80){band="READY — keep the discipline";advice="<p>Standard template, reconciled years, tracked exceptions. Your census process is ahead of most small firms. Spot-check one file per season and keep IDs stable when sponsors change payroll providers.</p>";}
+    else if(score>=55){band="WORKABLE — fix the leaks";advice="<p>You get there, but by chasing. The highest-value fixes: one enforced template with definitions, a date-logic checklist on every file, and a single row-level exception list instead of email threads.</p>";}
+    else if(score>=30){band="AT RISK — re-runs likely";advice="<p>Missing columns, unreconciled years, or vanishing terminated participants will surface as wrong test results and deadline pressure. Run an integrity check on the next census before valuation work starts, not after.</p>";}
+    else{band="NOT READY — rebuild intake first";advice="<p>Estimating around bad census data puts valuation, testing, and filing counts at risk. Start with a standard template, stable coded IDs, and a full-population file including terminated and retired participants.</p>";}
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  Object.keys(weights).forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>
