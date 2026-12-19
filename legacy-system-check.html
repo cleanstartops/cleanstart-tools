@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legacy Access / VBA System Risk Check — Free Self-Assessment | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute self-check: how risky is your old Microsoft Access, Excel VBA, or FoxPro system? Get a risk score and a migration recommendation instantly. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/legacy-system-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Legacy Access / VBA System Risk Check">
+<meta property="og:description" content="Access 2019 support has ended. One person understands your VBA. How risky is your system? Free 2-minute check, instant score.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/legacy-system-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this legacy system check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"What systems does it cover?","acceptedAnswer":{"@type":"Answer","text":"Microsoft Access databases, Excel VBA workbooks, FoxPro/dBASE, and VB6 front ends used by small businesses for orders, inventory, invoicing, or scheduling."}},{"@type":"Question","name":"What does the risk score mean?","acceptedAnswer":{"@type":"Answer","text":"A 0-100 estimate based on support status, single-person knowledge, sharing/corruption exposure, code complexity, and backup quality. It is a screening tool, not a full diagnostic."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+<a href="pressure-washing-quote-calculator.html">Pressure Washing</a>
+</nav>
+</header>
+<main>
+<h1>How Risky Is Your <span class="gold">Legacy Access / VBA System?</span></h1>
+<p>Access 2016 and 2019 no longer receive security updates, and Access 2021 support ends in October 2026. If your orders, inventory, or invoicing run on an old Access database, Excel VBA workbook, or FoxPro system, answer 7 questions and get an instant risk score. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="systype">1. What kind of system is it?</label>
+<select id="systype">
+<option value="access">Microsoft Access database</option>
+<option value="excel">Excel workbook with macros (VBA)</option>
+<option value="foxpro">FoxPro / dBASE</option>
+<option value="vb6">VB6 program over an Access file</option>
+<option value="other">Other / not sure</option>
+</select>
+
+<label for="version">2. How old is the software version?</label>
+<select id="version">
+<option value="3">Access 2019 or older / Office 2019 or older (support ended)</option>
+<option value="2">Access 2021 (support ends Oct 2026)</option>
+<option value="1">Microsoft 365 / current version</option>
+<option value="2">Don't know</option>
+</select>
+
+<label for="size">3. Roughly how big is it? (tables + forms + reports, or workbook sheets with logic)</label>
+<select id="size">
+<option value="0">Small — under 10</option>
+<option value="1" selected>Medium — 10 to 30</option>
+<option value="2">Large — 30 to 60</option>
+<option value="3">Very large — 60+</option>
+</select>
+
+<label for="vba">4. Does it contain VBA code / macros that run business rules (pricing, approvals, calculations)?</label>
+<select id="vba">
+<option value="3">Yes — lots, and it matters</option>
+<option value="2">Yes — some</option>
+<option value="0">No code, just tables/forms</option>
+<option value="2">Don't know</option>
+</select>
+
+<label for="maintainer">5. Who can fix or change it?</label>
+<select id="maintainer">
+<option value="3">One person — and they'd be hard to replace</option>
+<option value="3">The builder already left / retired</option>
+<option value="1">Two or more people understand it</option>
+<option value="2">An outside freelancer, when available</option>
+</select>
+
+<label for="sharing">6. How do people use it day to day?</label>
+<select id="sharing">
+<option value="3">Several people open the same shared file at once</option>
+<option value="2">One PC, but the whole business depends on it</option>
+<option value="1">Split front/back end or proper server database</option>
+<option value="0">Just me, and it's not business-critical</option>
+</select>
+
+<label for="backup">7. Backups?</label>
+<select id="backup">
+<option value="3">No regular backup / not sure</option>
+<option value="2">Backups exist but a restore has never been tested</option>
+<option value="1">Automated backup, restore tested within the last year</option>
+<option value="0">Automated off-site backup, restore tested recently</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<a class="cta" href="https://www.fiverr.com/cleanstartops/diagnose-your-legacy-access-vba-or-foxpro-system-migration" rel="noopener">Get a Fixed-Price Diagnostic (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">The diagnostic needs only your de-identified structure and code — never your customer data or passwords. AI-assisted analysis, findings verified against your code.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Why old Access systems break</h2>
+<ul>
+<li><strong>End of support:</strong> no security patches, and the next Office upgrade can break 32-bit VBA declarations overnight.</li>
+<li><strong>Single-person knowledge:</strong> pricing rules and exceptions live in one head — and in uncommented code.</li>
+<li><strong>Shared-file corruption:</strong> several users in one .accdb over a network share is the classic corruption setup, especially past a few hundred MB.</li>
+<li><strong>Untested backups:</strong> a backup you have never restored is a hope, not a backup.</li>
+</ul>
+<p class="small">This check is a screening estimate, not a full diagnostic. A paid diagnostic inventories your actual tables, forms, reports, and VBA, documents the hidden business rules, and gives you migration routes with fixed prices.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+
+<script>
+(function(){
+  var fields=["systype","version","size","vba","maintainer","sharing","backup"];
+  var weights={version:20,size:12,vba:16,maintainer:22,sharing:16,backup:14};
+  var maxRaw={version:3,size:3,vba:3,maintainer:3,sharing:3,backup:3};
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=70){
+      band="HIGH RISK — plan migration now";
+      advice="<p>Your system has several critical exposures at once. Do these this week: automated daily copy to cloud storage, test-restore a backup, record a walkthrough with whoever understands the code, and freeze Office upgrades on the PCs that use it.</p><p>Then get a diagnostic before committing to any rebuild quote — you need an inventory, the hidden business rules documented, and fixed prices per route.</p>";
+    }else if(score>=45){
+      band="ELEVATED RISK — diagnose within the quarter";
+      advice="<p>Nothing is on fire yet, but the trend is against you: support deadlines, one-person knowledge, or sharing exposure will compound. A diagnostic now is cheap insurance and turns any future migration into a fixed quote instead of a guess.</p>";
+    }else if(score>=25){
+      band="MODERATE RISK — stabilize and document";
+      advice="<p>Your setup is workable. Priorities: tested backups, written business rules, and a second person who understands the code. Re-check after any Office upgrade or staff change.</p>";
+    }else{
+      band="LOW RISK — keep doing what you're doing";
+      advice="<p>Current version, understood by more than one person, backups tested. You probably don't need a diagnostic. Re-run this check if the maintainer leaves or you plan an Office upgrade.</p>";
+    }
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>
