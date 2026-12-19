@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EU ETS Industrial MRV Check | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute EU ETS check: will your emissions and activity level reports survive verification before the 31 March deadline? No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/eu-ets-industrial-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="EU ETS Industrial MRV Check">
+<meta property="og:description" content="Verified report by 31 March, surrender by 30 September, free allocation adjusted beyond 15% activity change. Check your installation in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/eu-ets-industrial-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this EU ETS industrial check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser."}}, {"@type": "Question", "name": "When are EU ETS industrial reports due?", "acceptedAnswer": {"@type": "Answer", "text": "Stationary installations submit a verified annual emissions report by 31 March of the following year (competent authorities may set an earlier date, not before 28 February), a verified activity level report where free allocation applies, and surrender allowances by 30 September. Free allocation adjusts when a sub-installation's two-year rolling average activity deviates more than 15% from its historical activity level, and unimplemented qualifying energy-audit recommendations can reduce free allocation by 20%. This check is screening only, not regulatory advice."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px}
+h1{font-size:1.9rem;line-height:1.25;margin:.4em 0}h1 .gold{color:#c9a227}
+.lede{color:#d8cfb4;max-width:44em}
+.q{background:#141414;border:1px solid #333;border-radius:12px;padding:16px 18px;margin:14px 0}
+.q p{margin:0 0 10px;font-weight:600}
+.q label{display:block;padding:6px 10px;border-radius:8px;cursor:pointer;color:#e8e2d0}
+.q label:hover{background:#1d1d1d}
+input[type=radio]{accent-color:#c9a227;margin-right:8px}
+button{background:#c9a227;color:#0a0a0a;border:0;border-radius:999px;padding:12px 28px;font-size:1rem;font-weight:700;cursor:pointer;margin:10px 0}
+button:hover{background:#dbb63a}
+#result{display:none;background:#141414;border:1px solid #c9a227;border-radius:12px;padding:20px;margin:18px 0}
+#score{font-size:2.4rem;font-weight:800;color:#c9a227}
+.cta{display:inline-block;background:#c9a227;color:#0a0a0a;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 26px;margin-top:10px}
+.note{color:#a99f83;font-size:.9rem}
+footer{border-top:1px solid #333;color:#a99f83;padding:18px 20px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./">CleanStart <span>Tools</span></a>
+<nav><a href="./">All tools</a></nav></header>
+<main>
+<h1>EU ETS industrial check: <span class="gold">will your reports survive verification before 31 March?</span></h1>
+<p class="lede">Stationary installations monitor under an approved monitoring plan, submit a verified annual emissions report by 31 March (your competent authority may set an earlier date), a verified activity level report where free allocation applies, and surrender allowances by 30 September — EUR 100 per tonne penalty for any shortfall, plus the allowances still owed. Free allocation adjusts when a sub-installation's two-year rolling average activity moves more than 15% from its historical level, and unimplemented qualifying energy-audit recommendations can cut it by 20%. Answer 8 questions about your installation. Screening only: this page never verifies anything.</p>
+<form id="check"></form>
+<button id="go" type="button">See my score</button>
+<div id="result" aria-live="polite">
+<div id="score"></div>
+<p id="verdict"></p>
+<ul id="gaps"></ul>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 EU ETS 工業 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the pre-verification reconciliation — from $300</a>
+<p class="note">One-time reconciliation from your coded index: monitoring-plan source streams against activity-data evidence, draft emissions report lines, sub-installation activity levels against the 15% adjustment threshold, conditionality evidence, open verifier findings and surrender position. Not a verifier, no report drafting, no submission, no compliance conclusion. Coded lines and quantities only — no installation name, no registry credentials.</p>
+</div>
+<p class="note">Free, no sign-up, answers never leave your browser. AI-assisted screening, not regulatory or legal advice.</p>
+</main>
+<footer>CleanStart Tools — evidence checks for operators who would rather find the gap before the verifier does.</footer>
+<script>
+var Q=[{"w": 18, "q": "Source streams: does every source stream and emission source in your approved monitoring plan have a named data owner, a tier, and activity data collected for the full calendar year?", "g": "The monitoring plan is the contract: streams monitored differently from the approved plan are a classic verification finding.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 16, "q": "Activity data evidence: can fuel quantities, material inputs and meter readings be traced to invoices, delivery notes and calibration records without gaps?", "g": "Verifiers sample back to primary evidence; missing calibration or invoice trails turn clean totals into findings.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 16, "q": "Annual emissions report draft: do the draft report lines reconcile stream by stream to the underlying activity data, with no unexplained rounding or factor changes?", "g": "Factor or tier changes mid-year without a plan amendment are where draft reports stop agreeing with the data.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 14, "q": "Activity level report: for each sub-installation, have you compared the two-year rolling average activity level against the historical activity level behind your free allocation?", "g": "A deviation beyond 15% triggers a proportional free allocation adjustment \u2014 surprise clawbacks start here.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 12, "q": "Free allocation conditions: if energy-audit or climate-neutrality conditions apply to you, is implementation evidence ready, so the 20% reduction does not bite or can be recovered?", "g": "Unimplemented qualifying audit recommendations can cut free allocation by 20%; recovery runs through the verified activity level report.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 10, "q": "Improvement report: are last year's verifier findings and improvement-report actions closed, evidenced, or on a dated plan before this year's verification?", "g": "Open findings repeat. Verifiers check whether last year's improvement report changed anything.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 8, "q": "Surrender position: do you know today how many allowances you hold, how many the draft verified figure will require by 30 September, and who buys the shortfall?", "g": "The excess emissions penalty is EUR 100 per tonne not surrendered, on top of still owing the allowances.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 6, "q": "Ownership and calendar: does the 31 March verified-report deadline (or your authority's earlier date) have a named owner, a verifier booked, and a retrieval index?", "g": "Authorities may set deadlines earlier than 31 March, but not before 28 February; unbooked verifiers are the usual January panic.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}];
+var form=document.getElementById('check');
+Q.forEach(function(item,i){
+ var d=document.createElement('div');d.className='q';
+ var p=document.createElement('p');p.textContent=(i+1)+'. '+item.q;d.appendChild(p);
+ item.o.forEach(function(opt,j){
+  var l=document.createElement('label');
+  var r=document.createElement('input');r.type='radio';r.name='q'+i;r.value=opt[1];
+  l.appendChild(r);l.appendChild(document.createTextNode(opt[0]));d.appendChild(l);
+ });
+ form.appendChild(d);
+});
+document.getElementById('go').addEventListener('click',function(){
+ var score=0,gaps=[],answered=0;
+ Q.forEach(function(item,i){
+  var sel=document.querySelector('input[name=q'+i+']:checked');
+  if(sel){answered++;var v=parseFloat(sel.value);score+=item.w*v;if(v<1)gaps.push(item.g);}
+ });
+ if(answered<Q.length){alert('Please answer all 8 questions.');return;}
+ score=Math.round(score);
+ document.getElementById('score').textContent=score+' / 100';
+ document.getElementById('verdict').textContent=score>=85?'Strong evidence trail. Keep the monitoring plan, the data and the reports telling the same story.':score>=60?'Workable, with gaps to close before the verifier arrives.':'High verification risk. Source streams, activity levels and free allocation are not yet reconciling.';
+ var ul=document.getElementById('gaps');ul.innerHTML='';
+ gaps.forEach(function(g){var li=document.createElement('li');li.textContent=g;ul.appendChild(li);});
+ document.getElementById('result').style.display='block';
+ document.getElementById('result').scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>

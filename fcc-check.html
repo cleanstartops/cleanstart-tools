@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FCC Grant, Label &amp; Manual Consistency Check — Free | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute FCC check for electronics sellers: FCC ID vs grant, label and manual statements, SDoC and listing consistency. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/fcc-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="FCC Grant, Label &amp; Manual Consistency Check">
+<meta property="og:description" content="Free 2-minute FCC check for electronics sellers: FCC ID vs grant, label and manual statements, SDoC and listing consistency. No sign-up.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/fcc-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this FCC consistency check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser. Never enter supplier prices, test-report originals, account logins or any credentials into any web form."}}, {"@type": "Question", "name": "Does a good score mean our products are FCC compliant?", "acceptedAnswer": {"@type": "Answer", "text": "No. This is a screening checklist about document consistency only. It is not equipment authorization, not a test report review, not a TCB decision and not legal advice."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.small{color:#b8ae93;font-size:.92rem}footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="florida-sirs-check.html">Florida SIRS Check</a><a href="cpc-check.html">CPC Check</a></nav></header>
+<main>
+<h1>Do Your <span class="gold">FCC IDs, Labels and Listings</span> All Tell the Same Story?</h1>
+<p>Every radio product sold in the US needs the right authorization before it is marketed: <strong>certification with an FCC ID</strong> for transmitters (Wi-Fi, Bluetooth, cellular), or a <strong>Supplier's Declaration of Conformity (SDoC)</strong> with a US responsible party for digital-only devices. Amazon has required the FCC compliance attribute since 2022 — and under the FCC's 2026 marketplace rule, marketplaces that hold or ship your stock must display a <strong>valid FCC ID at the online point of sale from March 1, 2027</strong> (June 1, 2027 for listing-only marketplaces). A consultant review runs <strong>US$500–2,000</strong> per product and certification itself <strong>US$1,200–5,000+</strong> — but across a catalog, the failures are usually consistency failures: a label FCC ID that does not match the grant, a manual missing the Part 15 statements, a module used outside its grant conditions, a listing claiming a radio the grant never covered. Answer 8 questions for an instant readiness score and gap list. Free, no sign-up — answers never leave your browser. <strong>Never enter logins, prices or test-report originals here.</strong></p>
+<div class="card"><form id="check" autocomplete="off">
+<label for="route">1. Route register — for every SKU, do you have a register of which authorization route applies (certification/FCC ID vs SDoC vs exempt), the grantee or US responsible party, and the exact model numbers covered?</label>
+<select id="route"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="grant">2. Grant match — for every certified SKU, does the FCC ID on the product, packaging and listing match a live grant in the FCC database, with the grantee, model and frequency bands covering what you actually sell?</label>
+<select id="grant"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="label">3. Label — does every certified device bear a permanent, legible "FCC ID:" label (or a compliant e-label), and does no SDoC-only product carry an identifier that looks like an FCC ID?</label>
+<select id="label"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="manual">4. Manual statements — does every manual carry the Part 15 compliance statement, the interference/modification warnings and RF-exposure information where required, naming the same model as the grant?</label>
+<select id="manual"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="module">5. Module integration — where you rely on a pre-certified module, is it used inside its grant conditions (approved antenna, host labeling "Contains FCC ID", integration instructions followed) with the host's own authorization handled?</label>
+<select id="module"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="sdoc">6. SDoC file — for every SDoC product, is there a test record on file and a compliance information statement naming a US responsible party with contact details, kept for the required retention period?</label>
+<select id="sdoc"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="listing">7. Listing consistency — do titles, bullets, images and the marketplace FCC attribute stay inside the grant (no extra radios, bands or range claims), with the FCC ID ready to display at the point of sale?</label>
+<select id="listing"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="change">8. Change control — are firmware, antenna, enclosure or supplier changes screened against permissive-change rules before they ship, so a silent change never voids the grant you rely on?</label>
+<select id="change"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">0 / 100</div>
+<div class="band" id="band">Answer the 8 questions to see your readiness band.</div>
+<div class="bar"><div id="barfill"></div></div>
+<ul id="gaps"></ul>
+<p class="small">Screening only — document consistency, not equipment authorization, not a test-report review, not a TCB decision and not legal advice. Confirm borderline routes with your lab, TCB or counsel.</p>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 FCC 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the multi-SKU FCC consistency check — from $300</a>
+</div></div>
+<p class="small">How the paid pack works: you send a de-identified catalog summary — per SKU, a code name, radio types, route claimed, FCC ID as printed (it is public), grantee name, label/manual statement status, module reliance and antenna status, SDoC responsible-party status, and listing-claim status. Never supplier prices, test-report originals, schematics or logins. We return a catalog register: per-SKU gaps flagged across grant, label, manual, module, SDoC and listing, a chase list for factories and labs, and a March/June 2027 display-readiness calendar ranked by listing exposure. We are not a TCB or test lab — we never apply for authorization, judge test data or guarantee approval or listing reinstatement. One single product? Your lab or a consultant review will serve you better; this pack earns its price across a catalog.</p>
+</main>
+<footer>CleanStart Tools — free screening checklists for operators. Not legal, tax, or accounting advice.</footer>
+<script>
+var items=[["route","Route gap: without a per-SKU register of certification vs SDoC vs exempt, transmitters get self-declared and digital devices get fake FCC IDs — both are marketing violations before a unit ships."],["grant","Grant gap: an FCC ID that does not resolve to a live grant covering your model and bands fails Amazon's attribute check today and the 2027 point-of-sale display rule tomorrow."],["label","Label gap: certified equipment must bear a permanent legible FCC ID label; SDoC equipment must not carry an identifier that could be confused with one."],["manual","Manual gap: the Part 15 statement belongs on the device, the interference and modification warnings and RF-exposure information in the manual — swapped or missing statements are the classic document rejection."],["module","Module gap: a pre-certified module only carries its grant inside its conditions — unapproved antennas, missing Contains FCC ID host labels or ignored integration instructions void the shortcut."],["sdoc","SDoC gap: no FCC filing is made, so the test record and the US responsible-party statement are the whole file — if the FCC or Amazon asks and neither exists, the listing comes down."],["listing","Listing gap: titles and bullets claiming radios, bands or range outside the grant are marketing an unauthorized configuration, and invalid attribute data risks removal and account suspension."],["change","Change gap: firmware power changes, antenna swaps and supplier substitutions can need a permissive change or a new grant — shipping first and asking later strands inventory."]];
+function render(){
+ var total=0,gaps=[];
+ items.forEach(function(it){
+  var el=document.getElementById(it[0]);var v=parseInt(el.value,10)||0;total+=v;
+  var max=parseInt(el.options[el.options.length-1].value,10);
+  if(v<max)gaps.push(it[1]);
+ });
+ document.getElementById("score").textContent=total+" / 100";
+ document.getElementById("barfill").style.width=total+"%";
+ var band=total>=85?"Catalog consistent — keep the register current for 2027 display.":total>=60?"Mostly ready — specific SKUs or statements need work.":total>=35?"High exposure — gaps Amazon and the 2027 rule will find.":"Severe gaps — rebuild the catalog register before the next listing or shipment.";
+ document.getElementById("band").textContent=band;
+ document.getElementById("gaps").innerHTML=gaps.map(function(g){return "<li>"+g+"</li>"}).join("");
+}
+document.getElementById("check").addEventListener("change",render);render();
+</script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PFAS Multi-State Reporting Check — Free | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute PFAS check: is your product inventory ready for New Mexico, Washington and Minnesota reporting? SKU scope, CAS numbers. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/pfas-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="PFAS Multi-State Reporting Check">
+<meta property="og:description" content="Three state deadlines land within five weeks: New Mexico Jan 1, Washington Jan 31, Minnesota Feb 1. Check your SKU inventory first. 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/pfas-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this PFAS reporting check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser. Never enter PRISM, NMPRS or any state portal logins into any web form."}}, {"@type": "Question", "name": "Does a good score mean our products are compliant?", "acceptedAnswer": {"@type": "Answer", "text": "No. This is a screening checklist about inventory and data completeness against Minnesota, New Mexico and Washington reporting rules, not legal advice and not a determination that any product does or does not contain intentionally added PFAS. The manufacturer remains legally responsible."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.small{color:#b8ae93;font-size:.92rem}footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="gpsr-check.html">GPSR Check</a><a href="epcra-check.html">EPCRA Check</a></nav></header>
+<main>
+<h1>Is Your <span class="gold">PFAS Inventory</span> Ready for Three State Deadlines in Five Weeks?</h1>
+<p>Minnesota's Amara's Law initial reports were due <strong>September 15, 2026</strong> (extended filers <strong>December 14, 2026</strong>), with updates every <strong>February 1</strong> and a one-time <strong>US$800</strong> fee. New Mexico reports are due <strong>January 1, 2027</strong> with a <strong>US$2,500</strong> initial fee and penalties up to US$15,000 per violation. Washington's first notices are due <strong>January 31, 2027</strong>. Each state wants the same core data per product — description and code, each PFAS by name and CAS number, concentration range, and function — but scope, categories and clocks differ. Done-for-you filing runs about <strong>US$1,250</strong> for one state; most brands discover the gaps in their supplier answers, not in the portal. Answer 8 questions for an instant readiness score and gap list. Free, no sign-up — answers never leave your browser. <strong>Never enter portal logins here.</strong></p>
+<div class="card"><form id="check" autocomplete="off">
+<label for="scope">1. Scope inventory — is every SKU mapped against where it is sold (MN / NM / WA / CT), with manufacture date flagged (Minnesota excludes products made before July 1, 2023)?</label>
+<select id="scope"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="evidence">2. Intentionally-added evidence — do you hold a supplier declaration per component, rather than a marketing "PFAS-free" claim with nothing behind it?</label>
+<select id="evidence"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="cas">3. Chemical identity — for each reportable product, is each PFAS identified by chemical name and CAS number, with its function in the product?</label>
+<select id="cas"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="concentration">4. Concentration — is a concentration range recorded per PFAS (or a total organic fluorine method noted where the range is unknown)?</label>
+<select id="concentration"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="banned">5. Banned categories — have you checked the 11 Minnesota categories banned since January 1, 2025 and New Mexico's January 1, 2027 phase-1 bans (cookware, food packaging, dental floss, juvenile products, firefighting foam), with a stop-ship list?</label>
+<select id="banned"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="calendar">6. Deadline calendar — are NM Jan 1, WA Jan 31 and MN Feb 1 on one calendar with an owner, and state fees budgeted (MN US$800 once, NM US$2,500 initial)?</label>
+<select id="calendar"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="records">7. Filing status & records — do you know exactly what was filed in PRISM (or that nothing was), with supporting records kept five years and trade-secret claims decided before data goes public?</label>
+<select id="records"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="changes">8. Change tracking — does a new SKU, reformulation or new supplier answer trigger the next February 1 update, with someone assigned to catch it?</label>
+<select id="changes"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">0 / 100</div>
+<div class="band" id="band">Answer the 8 questions to see your readiness band.</div>
+<div class="bar"><div id="barfill"></div></div>
+<ul id="gaps"></ul>
+<p class="small">Screening only — inventory and data completeness, not legal advice and not a determination that any product contains or does not contain intentionally added PFAS. State rules differ and change; the manufacturer remains legally responsible.</p>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 PFAS 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the multi-SKU PFAS inventory check — from $300</a>
+</div></div>
+<p class="small">How the paid pack works: you send a de-identified SKU summary — product categories, states sold into, manufacture-date flags, and per SKU which data elements you hold (supplier declaration, CAS number, concentration range, function), never portal logins, supplier prices or formulas. We return a SKU-by-state register: scope flags, missing data elements, banned-category hits, supplier answers still outstanding, and a fix order ranked by deadline. We never file for you and never decide whether your product contains PFAS — we show where the inventory disagrees with itself before January does.</p>
+</main>
+<footer>CleanStart Tools — free screening checklists for operators. Not legal, tax, or accounting advice.</footer>
+<script>
+var items=[["scope", "Scope unmapped: without a SKU-by-state map and manufacture-date flags, you cannot know which reports you owe \u2014 online sales into a state count."], ["evidence", "Evidence gap: a supplier's marketing claim is not a declaration \u2014 every reportable component needs an answer you can show an agency."], ["cas", "Chemical identity missing: name, CAS number and function are required data elements in Minnesota and New Mexico \u2014 'fluoropolymer coating' is not enough."], ["concentration", "Concentration missing: reports require a range per PFAS, or a stated measurement method \u2014 blank fields stall filings."], ["banned", "Banned-category risk: 11 categories are already banned in Minnesota and five more land in New Mexico on January 1, 2027 \u2014 reporting a banned product does not make it sellable."], ["calendar", "Calendar risk: NM Jan 1, WA Jan 31 and MN Feb 1 land within five weeks, with US$800 and US$2,500 state fees \u2014 unbudgeted fees delay filings."], ["records", "Records risk: Minnesota data becomes public after review unless trade secrets are claimed, and records must be kept five years \u2014 decide before you file, not after."], ["changes", "Change-tracking gap: new SKUs and reformulations feed the next February 1 update \u2014 without a trigger and an owner, next year's report starts stale."]];
+function render(){
+ var total=0,gaps=[];
+ items.forEach(function(it){
+  var el=document.getElementById(it[0]);var v=parseInt(el.value,10)||0;total+=v;
+  var max=parseInt(el.options[el.options.length-1].value,10);
+  if(v<max)gaps.push(it[1]);
+ });
+ document.getElementById("score").textContent=total+" / 100";
+ document.getElementById("barfill").style.width=total+"%";
+ var band=total>=85?"Filing-ready inventory — keep the February 1 clock current.":total>=60?"Mostly ready — specific SKUs, CAS numbers or declarations need work.":total>=35?"High exposure — gaps that stall January filings.":"Severe gaps — rebuild the SKU inventory before the deadlines.";
+ document.getElementById("band").textContent=band;
+ document.getElementById("gaps").innerHTML=gaps.map(function(g){return "<li>"+g+"</li>"}).join("");
+}
+document.getElementById("check").addEventListener("change",render);render();
+</script>
+</body>
+</html>

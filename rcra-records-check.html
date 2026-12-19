@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RCRA Records Check — Free | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute RCRA check: generator category, manifests, accumulation clocks, weekly inspections, training and biennial report. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/rcra-records-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="RCRA Records Check">
+<meta property="og:description" content="Would your hazardous waste records survive an EPA or state inspection? Check manifests, accumulation clocks and training records in 2 minutes.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/rcra-records-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this RCRA records check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"What is the penalty for an RCRA generator violation?","acceptedAnswer":{"@type":"Answer","text":"Federal law sets inflation-adjusted maximum civil penalties of $93,058 per day per violation under RCRA section 3008(g), and $124,426 per day for violating a compliance order under section 3008(a)(3), at amounts assessed on or after January 8, 2025 under 40 CFR 19.4. These are statutory maximums; actual settlements are usually lower."}},{"@type":"Question","name":"Does a good score mean my facility is compliant?","acceptedAnswer":{"@type":"Answer","text":"No. This is a screening checklist against the federal generator rules in 40 CFR Part 262, not legal advice and not a guarantee. Waste determinations stay with your facility, most states run authorized programs with their own additions, and only EPA or your state agency can judge compliance."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="hazmat-shipper-check.html">Hazmat Shipper Check</a>
+<a href="sds-check.html">SDS Check</a>
+<a href="gpsr-check.html">GPSR Check</a>
+</nav>
+</header>
+<main>
+<h1>Would Your <span class="gold">RCRA Records</span> Survive an Inspection?</h1>
+<p>Your hauler may prepare the manifest — but the generator keeps the liability, cradle to grave. Inspectors sample three years of signed manifests, run the 90-day (LQG) or 180-day (SQG) accumulation clock container by container, ask for weekly inspection logs and training records, and check that land disposal restriction notifications still match what you ship. A drum dated when it filled instead of when accumulation started, a signed return copy nobody chased at day 45 or 60, an expired annual refresher — these routine record failures are what inspections cite first, at statutory maximums of <strong>$93,058 per day per violation</strong>. Answer 8 questions and get an instant readiness score with your exact gap list. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="category">1. Generator category — do you re-determine VSQG / SQG / LQG status every calendar month from actual quantities (100 kg and 1,000 kg lines, 1 kg acute), with a current EPA ID number?</label>
+<select id="category">
+<option value="0">Category assumed years ago; monthly quantities never totaled</option>
+<option value="1">Category known; episodic spikes or re-notification dates not tracked</option>
+<option value="2">Yes — monthly totals documented, EPA ID current, SQG re-notification calendared</option>
+</select>
+
+<label for="manifests">2. Manifest chain — signed return copy on file for every shipment, kept 3 years, with 45-day contact (LQG) and 60-day exception-report clocks tracked?</label>
+<select id="manifests">
+<option value="0">Return copies missing; nobody knows which shipments are unconfirmed</option>
+<option value="1">Most returns filed; overdue copies chased only when someone notices</option>
+<option value="2">Yes — every manifest matched to its signed return, exception clocks calendared</option>
+</select>
+
+<label for="accumulation">3. Accumulation clocks — every central-accumulation container dated at start, shipped inside 90 days (LQG) or 180/270 days (SQG), satellite areas inside the 55-gallon and 3-day rules?</label>
+<select id="accumulation">
+<option value="0">Dates written when drums fill; oldest container age unknown</option>
+<option value="1">Dates on containers; no aging report, near-limit drums found late</option>
+<option value="2">Yes — aging report by container, shipments scheduled before the limit</option>
+</select>
+
+<label for="inspections">4. Weekly inspections — central accumulation area inspected at least weekly with a written log (date, inspector, findings, corrections) you can produce for three years?</label>
+<select id="inspections">
+<option value="0">Inspections done from memory; no log, or log full of gaps</option>
+<option value="1">Log exists; missing weeks, inspector names or correction entries</option>
+<option value="2">Yes — complete weekly log, findings closed out with dates</option>
+</select>
+
+<label for="training">5. Training records — LQG: initial training within 6 months, annual refresher, job titles and descriptions, completion records per person? SQG: personnel thoroughly familiar with proper handling and emergency procedures, documented?</label>
+<select id="training">
+<option value="0">Training dates unknown; people signing manifests without current training</option>
+<option value="1">Certificates filed; job descriptions or refresher dates incomplete</option>
+<option value="2">Yes — per-person matrix with expiry dates, nobody past due</option>
+</select>
+
+<label for="ldr">6. Land disposal restrictions — LDR notification or certification on file for each restricted waste stream, updated when the waste or the receiving facility changed?</label>
+<select id="ldr">
+<option value="0">Land ban forms never seen, or signed years ago for different waste</option>
+<option value="1">Forms on file; currency against current streams and TSDF not verified</option>
+<option value="2">Yes — current notification/certification per stream, copies retained 3 years</option>
+</select>
+
+<label for="determinations">7. Waste determinations — a documented determination (testing or generator knowledge) on file for every waste stream, retained 3 years from last shipment?</label>
+<select id="determinations">
+<option value="0">Codes copied from the hauler profile; no determination record of our own</option>
+<option value="1">Determinations exist for main streams; new or changed streams undocumented</option>
+<option value="2">Yes — determination record per stream, reviewed when processes change</option>
+</select>
+
+<label for="reports">8. Reports and plans — LQG biennial report filed by March 1 of even years and reconcilable to manifests, contingency plan current and shared with local responders (SQG: emergency information posted)?</label>
+<select id="reports">
+<option value="0">Report reconstructed from memory; plan outdated or never shared</option>
+<option value="1">Filed on time; totals not reconciled, plan review overdue</option>
+<option value="2">Yes — report ties to manifest totals, plan current and distributed</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 RCRA 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get Your RCRA Records File Audit (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">Records-file audit only — we are not environmental engineers or CHMMs, never make waste determinations, sign manifests, or file reports for you, and guarantee no compliance outcome. AI-assisted analysis, findings checked line by line against 40 CFR Part 262.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>What an inspector actually asks for</h2>
+<ul>
+<li><strong>The manifests:</strong> signed copies kept three years under 262.40, return-copy follow-up at 45 days and exception reports at 60 days under 262.42 — sampled against your shipment history.</li>
+<li><strong>The clocks:</strong> 90 days for LQGs under 262.17, 180 days (270 beyond 200 miles) and a 6,000 kg cap for SQGs under 262.16, satellite containers moved within 3 days of exceeding 55 gallons under 262.15. Exceeding the clock is operating as unpermitted storage.</li>
+<li><strong>The people:</strong> LQG training records under 262.17(a)(7) — job titles, job descriptions, training type and amount, completion proof, annual refresher near the anniversary.</li>
+<li><strong>The paper behind the codes:</strong> documented waste determinations under 262.11(f), LDR notifications and certifications under 268.7, biennial reports under 262.41, and a contingency plan responders have actually received.</li>
+</ul>
+<p class="small">Published alternatives: tracking software at $99–$350 per facility per month, a waste audit at $1,500–$5,000, hazardous-waste compliance assessments quoted far higher, and consultants at $125–$400+ per hour. Haulers bundle manifest preparation into service plans — but nobody audits the generator's own file, and the liability stays with the generator. This check is a screening tool, not legal advice; most states run authorized RCRA programs with additional rules.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. General information only; verify requirements against 40 CFR Part 262 and your authorized state program.</footer>
+
+<script>
+(function(){
+  var weights={category:14,manifests:18,accumulation:16,inspections:12,training:12,ldr:10,determinations:8,reports:10};
+  var maxRaw={category:2,manifests:2,accumulation:2,inspections:2,training:2,ldr:2,determinations:2,reports:2};
+  var gaps={
+    category:"Total hazardous waste by calendar month and document the category call against the 100 kg / 1,000 kg / 1 kg acute lines; confirm the EPA ID and calendar SQG four-year re-notification.",
+    manifests:"Match every shipment to its signed return copy, chase unconfirmed manifests at day 45 (LQG), file exception reports by day 60, and keep signed copies three years.",
+    accumulation:"Date containers when accumulation starts, run a container aging report against the 90-day (LQG) or 180/270-day (SQG) limit, and move satellite containers within 3 days of exceeding 55 gallons.",
+    inspections:"Inspect the central accumulation area weekly and log date, inspector, findings and corrections; a performed-but-unprovable inspection counts as missing.",
+    training:"Build a per-person training matrix — job title and description, initial training within 6 months, annual refresher near the anniversary, completion records retained as required.",
+    ldr:"Verify a current LDR notification or certification for each restricted stream under 268.7, reissue when the waste or receiving facility changes, and retain copies three years.",
+    determinations:"Put a documented determination on file for every waste stream — testing results or generator knowledge — and retain it three years from the last shipment of that waste.",
+    reports:"Reconcile the biennial report to manifest totals before the March 1 deadline, and confirm the contingency plan is current and copies reached local responders."
+  };
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0, missing=[];
+    for(var k in weights){
+      score+=weights[k]*(val(k)/maxRaw[k]);
+      if(val(k)<maxRaw[k]) missing.push(gaps[k]);
+    }
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=85){
+      band="INSPECTION-READY — keep the clocks warm";
+      advice="<p>Manifests, clocks, people and plans all hold together. Re-run this check at every process, staff or hauler change, and before the biennial report year.</p>";
+    }else if(score>=55){
+      band="CLOSE, WITH GAPS — close them below";
+      advice="<p>The program exists; the records lag. Penalties run per day per violation, so a few unconfirmed manifests or expired refreshers are still real exposure.</p>";
+    }else if(score>=30){
+      band="AT RISK — an inspector would find findings";
+      advice="<p>At this level an EPA or state inspection would likely produce findings. Fix accumulation dates and manifest follow-up first — expired clocks read as unpermitted storage.</p>";
+    }else{
+      band="EXPOSED — rebuild the file now";
+      advice="<p>Unknown category, undated containers or unchased return copies are exactly what enforcement cites first. Rebuild the generator file against 40 CFR Part 262 before the next shipment.</p>";
+    }
+    if(missing.length){
+      advice+="<p><strong>Your gap list:</strong></p><ul>"+missing.map(function(g){return "<li>"+g+"</li>";}).join("")+"</ul>";
+    }
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  ["category","manifests","accumulation","inspections","training","ldr","determinations","reports"].forEach(function(id){
+    document.getElementById(id).addEventListener("change",update);
+  });
+  update();
+})();
+</script>
+</body>
+</html>
