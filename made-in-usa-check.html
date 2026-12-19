@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Made in USA Claim Evidence Check | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute Made in USA check: claim inventory, final assembly, component origin, supplier declarations and listing consistency. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/made-in-usa-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Made in USA Claim Evidence Check">
+<meta property="og:description" content="Check whether your BOM, supplier declarations and listings can support an unqualified Made in USA claim — in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/made-in-usa-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this Made in USA evidence check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser. Never enter supplier unit prices, customer data or credentials into any web form."}}, {"@type": "Question", "name": "Does a good score mean our claim is compliant?", "acceptedAnswer": {"@type": "Answer", "text": "No. This is a screening checklist about evidence readiness only. It is not a compliance determination, not a certification and not legal advice. The FTC decides case by case."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.small{color:#b8ae93;font-size:.92rem}footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="checks.html">CPC Check</a><a href="checks.html">FCC Check</a></nav></header>
+<main>
+<h1>Can Your File Support a <span class="gold">Made in USA Claim</span>?</h1>
+<p>An unqualified "Made in USA" claim promises the product is <strong>all or virtually all</strong> made in the United States: final assembly or processing here, all significant processing here, and all or virtually all ingredients or components made and sourced here (Made in USA Labeling Rule, 16 CFR Part 323). Violations can draw civil penalties up to <strong>US$53,088 per violation</strong>, and the FTC brought four Made in USA enforcement actions in 2026, including a US$625,000 redress settlement and a US$4.4 million judgment (largely suspended). A US$29/month scanner can flag risky wording against your declared origin — by its own admission it cannot verify your supply chain. Published claim audits start around US$1,500, with extra SKU reviews at US$1,000 each. Answer 8 questions for an instant evidence-readiness score and gap list. Free, no sign-up — answers never leave your browser. <strong>Never enter supplier unit prices, customer data or credentials here.</strong></p>
+<div class="card"><form id="check" autocomplete="off">
+<label for="claims">1. Claim inventory — do you have one list of every U.S.-origin claim (express and implied: labels, seals, listings, ads, social) mapped to the exact SKU it covers?</label>
+<select id="claims"><option value="0">No / not really</option><option value="8">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="assembly">2. Final assembly — can you evidence where final assembly or processing happens for every claimed SKU, by plant and model?</label>
+<select id="assembly"><option value="0">No / not really</option><option value="8">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="processing">3. Significant processing — is every significant processing step for claimed SKUs done in the U.S., with any offshore step named and assessed?</label>
+<select id="processing"><option value="0">No / not really</option><option value="8">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="bom">4. Component BOM &amp; origin — does each claimed SKU have a component-level BOM with origin flagged per component, including how far back foreign content sits?</label>
+<select id="bom"><option value="0">No / not really</option><option value="8">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="cost">5. U.S. cost share — do you know the U.S. share of manufacturing cost per SKU, and whether any foreign component is essential to the product's form or function?</label>
+<select id="cost"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="supplier">6. Supplier declarations — do purchased components have current origin declarations tied to exact part numbers, with a chase list for missing or stale ones?</label>
+<select id="supplier"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="consistency">7. Listing &amp; label consistency — do labels, packaging, listings and declared country of origin say the same thing, with qualified wording where evidence is thinner?</label>
+<select id="consistency"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="control">8. Change control — does any supplier, component or plant change trigger a claim re-check before the next production run or listing update?</label>
+<select id="control"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">0 / 100</div>
+<div class="band" id="band">Answer the 8 questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<p id="advice" class="small">Your gap list appears here as you answer.</p>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 Made in USA 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the fixed-fee Made in USA evidence inventory — from US$300</a>
+<p class="small">Evidence inventory only, on de-identified BOM summaries and cost shares. Not attorneys, no certification badge, no compliance conclusion. One SKU, one claim? Qualify the wording or ask counsel instead.</p>
+</div></div>
+<p class="small">How scoring works: 8 domains weighted to 100 (claim inventory 15, final assembly 15, significant processing 15, component BOM &amp; origin 15, U.S. cost share 10, supplier declarations 10, listing &amp; label consistency 10, change control 10). "Partially" earns half. This page screens evidence readiness; it does not decide whether any claim meets the FTC standard.</p>
+</main>
+<footer>CleanStart Tools — free readiness checks. General information only, not legal advice.</footer>
+<script>
+var weights={"claims":15,"assembly":15,"processing":15,"bom":15,"cost":10,"supplier":10,"consistency":10,"control":10};
+var labels={"claims":"Claim inventory","assembly":"Final assembly","processing":"Significant processing","bom":"Component BOM & origin","cost":"U.S. cost share","supplier":"Supplier declarations","consistency":"Listing & label consistency","control":"Change control"};
+function update(){
+ var total=0,gaps=[];
+ for(var id in weights){var v=parseInt(document.getElementById(id).value,10)||0;total+=v;if(v<weights[id])gaps.push(labels[id]+(v===0?" (missing)":" (thin)"));}
+ document.getElementById('score').textContent=total+' / 100';
+ document.getElementById('barfill').style.width=total+'%';
+ var band,advice;
+ if(total>=85){band='Evidence-ready on paper';advice='Claims, BOM, declarations and listings look aligned. Keep change control live so the next supplier swap does not quietly break the file.';}
+ else if(total>=60){band='Close, with named gaps';advice='Gaps to close before the next print run: '+gaps.join('; ')+'.';}
+ else if(total>=35){band='Material gaps';advice='Several evidence domains are thin or missing: '+gaps.join('; ')+'. Consider qualifying claims until the file catches up.';}
+ else{band='Not evidence-ready';advice='Start with the claim inventory and component BOM: '+gaps.join('; ')+'.';}
+ document.getElementById('band').textContent=band;
+ document.getElementById('advice').textContent=advice;
+}
+document.getElementById('check').addEventListener('change',update);update();
+</script>
+</body>
+</html>

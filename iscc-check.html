@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISCC EU Mass-Balance Check | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute ISCC EU check: will your mass balance survive the audit? Quarterly close, credit balance, PoS and Union Database consistency. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/iscc-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="ISCC EU Mass-Balance Check">
+<meta property="og:description" content="Audits fail on bookkeeping, not sustainability. Check your mass-balance evidence in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/iscc-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this ISCC mass-balance check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser."}}, {"@type": "Question", "name": "What does ISCC EU mass balance require?", "acceptedAnswer": {"@type": "Answer", "text": "Under Implementing Regulation (EU) 2022/996 and ISCC EU 203, most operators close a site-specific mass balance at least every 3 months (12 months for farms and first gathering points handling only agricultural or forest biomass). The balance must never be negative at period end, credit carried forward cannot exceed equivalent physical stock, each delivery carries a Sustainability Declaration or Proof of Sustainability, and records are kept at least five years. This check is screening only, not certification advice."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px}
+h1{font-size:1.9rem;line-height:1.25;margin:.4em 0}h1 .gold{color:#c9a227}
+.lede{color:#d8cfb4;max-width:44em}
+.q{background:#141414;border:1px solid #333;border-radius:12px;padding:16px 18px;margin:14px 0}
+.q p{margin:0 0 10px;font-weight:600}
+.q label{display:block;padding:6px 10px;border-radius:8px;cursor:pointer;color:#e8e2d0}
+.q label:hover{background:#1d1d1d}
+input[type=radio]{accent-color:#c9a227;margin-right:8px}
+button{background:#c9a227;color:#0a0a0a;border:0;border-radius:999px;padding:12px 28px;font-size:1rem;font-weight:700;cursor:pointer;margin:10px 0}
+button:hover{background:#dbb63a}
+#result{display:none;background:#141414;border:1px solid #c9a227;border-radius:12px;padding:20px;margin:18px 0}
+#score{font-size:2.4rem;font-weight:800;color:#c9a227}
+.cta{display:inline-block;background:#c9a227;color:#0a0a0a;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 26px;margin-top:10px}
+.note{color:#a99f83;font-size:.9rem}
+footer{border-top:1px solid #333;color:#a99f83;padding:18px 20px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./">CleanStart <span>Tools</span></a>
+<nav><a href="./">All tools</a></nav></header>
+<main>
+<h1>ISCC EU mass-balance check: <span class="gold">will your bookkeeping survive the audit?</span></h1>
+<p class="lede">Fuel only counts toward a member state's RED obligation with recognised certification such as ISCC EU. Most operators close a site-specific mass balance at least every 3 months: the balance must never end negative, carried credit cannot exceed physical stock, and every delivery carries a Sustainability Declaration or Proof of Sustainability. ISCC's own reporting puts mass-balance and bookkeeping gaps among the common audit findings — audits fail on administration, not sustainability. Answer 8 questions about your evidence. Screening only: this page never certifies anything.</p>
+<form id="check"></form>
+<button id="go" type="button">See my score</button>
+<div id="result" aria-live="polite">
+<div id="score"></div>
+<p id="verdict"></p>
+<ul id="gaps"></ul>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 ISCC 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the mass-balance reconciliation — from $300</a>
+<p class="note">One-time reconciliation of your coded index: batches × quantities × conversion factors × PoS × GHG values × UDB records. Not a certification body, no audit, no compliance conclusion. Coded lines only — no supplier names, no prices.</p>
+</div>
+<p class="note">Free, no sign-up, answers never leave your browser. AI-assisted screening, not certification or legal advice.</p>
+</main>
+<footer>CleanStart Tools — evidence checks for operators who would rather find the bookkeeping gap before the auditor does.</footer>
+<script>
+var Q=[{"w": 18, "q": "Mass-balance period: is your ledger closed at least every 3 months per site, with periods following without gaps?", "g": "Periods drift or span sites; a negative or gapped period is a nonconformity on its own.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 16, "q": "Credit balance: can you show, per material and sustainability profile, that outgoing certified volume never exceeded opening credit plus certified input, adjusted for losses and conversion?", "g": "Certified sales may exceed available credit \u2014 the classic mass-balance failure.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 14, "q": "Carry-over cap: is credit carried into the next period capped at equivalent physical stock on site at period end?", "g": "Carried credit above physical stock inflates the next period's available volume.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 14, "q": "Batch traceability: does every incoming and outgoing batch carry a unique reference linking delivery, Sustainability Declaration or PoS, and ledger entry?", "g": "An auditor picks one delivery and walks it backwards; one broken link fails the chain.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 12, "q": "Supplier evidence: are self-declarations and supplier certificates current, for the right material and scope, for every certified input?", "g": "Missing, expired or wrong-scope self-declarations are a top audit finding.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 10, "q": "Conversion factors: are factors derived from actual process data and adjusted when real yield drops, not fixed textbook values?", "g": "Static theoretical factors overstate certified output when yield falls.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 8, "q": "GHG consistency: does the GHG value on each PoS match the ledger profile, with no averaging across batches and the right saving threshold for your installation?", "g": "Averaged or mismatched GHG values contradict the claim on the PoS.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}, {"w": 8, "q": "Union Database readiness: do your PoS quantities, feedstock categories and GHG figures match what is or will be recorded in the UDB, batch by batch?", "g": "UDB records get matched against counterparties' entries; mismatches surface as double-counting flags.", "o": [["Yes, documented and current", 1], ["Partially, with known gaps", 0.5], ["No, or not sure", 0]]}];
+var form=document.getElementById('check');
+Q.forEach(function(item,i){
+ var d=document.createElement('div');d.className='q';
+ var p=document.createElement('p');p.textContent=(i+1)+'. '+item.q;d.appendChild(p);
+ item.o.forEach(function(opt,j){
+  var l=document.createElement('label');
+  var r=document.createElement('input');r.type='radio';r.name='q'+i;r.value=opt[1];
+  l.appendChild(r);l.appendChild(document.createTextNode(opt[0]));d.appendChild(l);
+ });
+ form.appendChild(d);
+});
+document.getElementById('go').addEventListener('click',function(){
+ var score=0,gaps=[],answered=0;
+ Q.forEach(function(item,i){
+  var sel=document.querySelector('input[name=q'+i+']:checked');
+  if(sel){answered++;var v=parseFloat(sel.value);score+=item.w*v;if(v<1)gaps.push(item.g);}
+ });
+ if(answered<Q.length){alert('Please answer all 8 questions.');return;}
+ score=Math.round(score);
+ document.getElementById('score').textContent=score+' / 100';
+ document.getElementById('verdict').textContent=score>=85?'Strong bookkeeping. Keep the quarterly close and evidence freshness on a calendar.':score>=60?'Workable, with gaps an auditor will find. Close them before the next period ends.':'High audit risk. The ledger, declarations and physical stock are not yet telling the same story.';
+ var ul=document.getElementById('gaps');ul.innerHTML='';
+ gaps.forEach(function(g){var li=document.createElement('li');li.textContent=g;ul.appendChild(li);});
+ document.getElementById('result').style.display='block';
+ document.getElementById('result').scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>

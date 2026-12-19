@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SBIR/STTR Proposal Compliance Check — Free Self-Assessment | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute SBIR/STTR check: will your proposal survive administrative review? Format, budget math, registrations and work-share. No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/sbir-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="SBIR/STTR Proposal Compliance Check">
+<meta property="og:description" content="Administrative rejection happens before reviewers ever see your science. Check your proposal's compliance gaps in 2 minutes — free, instant score.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/sbir-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this SBIR check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"Can a proposal be rejected before review?","acceptedAnswer":{"@type":"Answer","text":"Yes. Agencies return proposals without review for page-limit, font, margin, missing-section, wrong-portal, and registration problems. The science is never read."}},{"@type":"Question","name":"Can I pay a consultant a success fee from the award?","acceptedAnswer":{"@type":"Answer","text":"Contingent fees tied to winning are unallowable costs under federal rules (2 CFR 200.459 for grants, FAR 31.205-33 for contracts), and proposal preparation cannot be charged to the award. Pay a flat fee from company funds."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+<a href="pressure-washing-quote-calculator.html">Pressure Washing</a>
+</nav>
+</header>
+<main>
+<h1>Will Your SBIR Proposal Survive <span class="gold">Administrative Review?</span></h1>
+<p>SBIR and STTR are reauthorized through September 30, 2031, and agencies are issuing solicitations again. But a proposal can be returned without review — science unread — for format, budget, registration, or work-share errors. Answer 8 questions and get an instant compliance-gap score. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="topic">1. Have you matched your project to a specific agency topic/solicitation and read its current instructions (not last year's)?</label>
+<select id="topic">
+<option value="3">No topic yet / applying generically</option>
+<option value="2">Topic picked, instructions skimmed</option>
+<option value="1">Instructions read, requirements listed</option>
+<option value="0">Compliance matrix built from the current solicitation</option>
+</select>
+
+<label for="registration">2. Are SAM.gov registration, UEI, and agency portal accounts (Research.gov / eRA / DSIP) active and tested?</label>
+<select id="registration">
+<option value="3">Not started</option>
+<option value="2">Started, not confirmed active</option>
+<option value="1">Active, but portal roles untested</option>
+<option value="0">Active and a test login/submission path verified</option>
+</select>
+
+<label for="format">3. Does every section meet this solicitation's page limits, font, margins, and file-format rules?</label>
+<select id="format">
+<option value="3">Not checked</option>
+<option value="2">Roughly formatted, limits not verified section by section</option>
+<option value="1">Checked once, draft still changing</option>
+<option value="0">Verified against the solicitation, with room to spare</option>
+</select>
+
+<label for="budget">4. Does the budget add up — personnel, fringe, indirect rate, fee, subawards — and match the justification line by line?</label>
+<select id="budget">
+<option value="3">Rough total only</option>
+<option value="2">Spreadsheet exists, totals not reconciled</option>
+<option value="1">Reconciled, justification still thin</option>
+<option value="0">Every line justified and totals match across all forms</option>
+</select>
+
+<label for="docs">5. Are all required attachments ready (biosketches, letters, facilities, data plan, commercialization plan)?</label>
+<select id="docs">
+<option value="3">Mostly missing</option>
+<option value="2">Some drafted, letters not requested</option>
+<option value="1">Drafted, not in required format</option>
+<option value="0">Complete, in format, uploaded to the right modules</option>
+</select>
+
+<label for="workshare">6. Does the work-share meet the rule (SBIR: small business performs at least 2/3 of Phase I, 1/2 of Phase II; STTR: at least 40% business / 30% research institution)?</label>
+<select id="workshare">
+<option value="3">Don't know / probably not</option>
+<option value="2">Close to the line, not calculated</option>
+<option value="1">Calculated, thin margin</option>
+<option value="0">Calculated with comfortable margin</option>
+</select>
+
+<label for="ai">7. If AI tools helped draft or edit, have you handled the agency's disclosure/originality rules (NSF disclosure; NIH: not "substantially developed by AI")?</label>
+<select id="ai">
+<option value="3">AI wrote large sections, no disclosure plan</option>
+<option value="2">AI used, rules not checked</option>
+<option value="1">Light editing help, disclosure drafted</option>
+<option value="0">PI-authored science; any AI help disclosed per agency rule</option>
+</select>
+
+<label for="deadline">8. How much buffer before the deadline, with a named person owning final submission and certification?</label>
+<select id="deadline">
+<option value="3">Under 1 week / no owner</option>
+<option value="2">1–2 weeks</option>
+<option value="1">2–4 weeks, owner named</option>
+<option value="0">Over 4 weeks, dry-run submission planned</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 SBIR 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Proposal Compliance Check (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">The paid check audits your draft against the actual solicitation — compliance matrix, budget reconciliation, attachment inventory — and returns a sequenced fix list. Document engineering only: your science stays yours, no award is guaranteed, and this is not legal advice.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>SBIR traps that kill good science</h2>
+<ul>
+<li><strong>Returned without review is real:</strong> page limits, fonts, margins, missing sections, wrong portal modules, and inactive SAM.gov registration end proposals before any reviewer reads them.</li>
+<li><strong>Success fees are a red line:</strong> contingent fees tied to winning are unallowable under federal cost rules, and proposal preparation cannot be charged to the award. Flat fee, company funds.</li>
+<li><strong>AI rules differ by agency:</strong> NSF expects disclosure of generative-AI use; NIH will not treat an application "substantially developed by AI" as the applicant's original idea. Generic AI phrasing also reads as generic to reviewers.</li>
+<li><strong>Work-share is arithmetic, not intent:</strong> SBIR Phase I requires the small business to perform at least two-thirds of the work; subcontracting past the line is an eligibility problem, not a style choice.</li>
+<li><strong>The program is back:</strong> authority lapsed Oct 2025–Apr 2026; the April 2026 reauthorization runs through Sep 30, 2031, with Phase I ceilings around $336K and Phase II around $2.24M (agency solicitations set the real caps).</li>
+</ul>
+<p class="small">This check is a screening estimate, not legal advice. A paid compliance check maps every solicitation requirement to your draft and sequences the fixes by deadline risk.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+
+<script>
+(function(){
+  var fields=["topic","registration","format","budget","docs","workshare","ai","deadline"];
+  var weights={topic:12,registration:14,format:16,budget:16,docs:12,workshare:10,ai:10,deadline:10};
+  var maxRaw={topic:3,registration:3,format:3,budget:3,docs:3,workshare:3,ai:3,deadline:3};
+  var gaps={
+    topic:"No compliance matrix from the current solicitation — last year's instructions are how sections go missing.",
+    registration:"SAM.gov / UEI / portal access unconfirmed — registration problems are the classic deadline-week killer.",
+    format:"Format and page limits unverified — one line over can truncate or return the proposal unread.",
+    budget:"Budget not reconciled — totals must match across forms, with fringe, indirect, and fee calculated correctly.",
+    docs:"Required attachments incomplete — biosketches, letters, and plans take longer than the narrative.",
+    workshare:"Work-share not calculated — SBIR Phase I needs at least 2/3 performed by the small business.",
+    ai:"AI use undisclosed or science substantially AI-developed — check NSF disclosure / NIH originality rules before submitting.",
+    deadline:"Thin deadline buffer — portals fail, certifiers travel; plan a dry-run submission."
+  };
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=65){
+      band="HIGH RETURN-WITHOUT-REVIEW RISK — fix compliance first";
+      advice="<p>Several administrative requirements look unmet at once. Reviewers cannot fund a proposal that never reaches them.</p>";
+    }else if(score>=40){
+      band="REAL GAPS — sequence the fixes now";
+      advice="<p>The science may be strong, but open compliance items are exactly what administrative review screens for. A solicitation-mapped check turns this into a fix list.</p>";
+    }else if(score>=20){
+      band="MOSTLY READY — close the remaining items";
+      advice="<p>Core requirements look handled. Remaining risk is usually budget reconciliation, attachment formats, or deadline buffer.</p>";
+    }else{
+      band="LOW GAP — protect the buffer";
+      advice="<p>Topic, registrations, format, budget, attachments, work-share, and AI disclosure all look in place. Keep the dry-run submission on the calendar.</p>";
+    }
+    var items=[];
+    for(var g in gaps){if(val(g)>=2){items.push("<li>"+gaps[g]+"</li>");}}
+    if(items.length){advice+="<p><strong>Your open gaps:</strong></p><ul>"+items.join("")+"</ul>";}
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

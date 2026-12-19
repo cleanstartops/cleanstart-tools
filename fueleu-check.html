@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FuelEU Maritime + EU ETS Evidence Check | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute FuelEU Maritime and EU ETS check: bunker notes, voyage scope, pooling readiness and allowance surrender. Instant score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/fueleu-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="FuelEU Maritime + EU ETS Evidence Check">
+<meta property="og:description" content="One fuel dataset, three regimes, three deadlines. Check whether your BDNs, noon reports and surrender figures reconcile before your verifier asks, in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/fueleu-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this FuelEU and EU ETS readiness check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser."}}, {"@type": "Question", "name": "What are the FuelEU Maritime and EU ETS deadlines?", "acceptedAnswer": {"@type": "Answer", "text": "FuelEU report to your verifier by 31 January, verified MRV and company emissions reports by 31 March, pooling and banking recorded by 30 April, penalty paid and document of compliance held by 30 June, and EU ETS allowances surrendered by 30 September. This check is screening only, not verification and not a compliance conclusion."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.small{color:#b8ae93;font-size:.92rem}footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="fatca-crs-check.html">FATCA / CRS Check</a><a href="ul-fus-check.html">UL FUS Check</a></nav></header>
+<main>
+<h1>FuelEU + EU ETS: Do Your <span class="gold">Three Regimes</span> Reconcile?</h1>
+<p>The same tonne of fuel is counted three ways: <strong>EU MRV</strong> verified reports by 31 March, <strong>FuelEU Maritime</strong> report to your verifier by 31 January with pooling recorded by 30 April, and <strong>EU ETS</strong> allowances surrendered by 30 September — 100% of in-scope emissions from the 2026 year, methane and nitrous oxide included. A FuelEU deficit left after pooling costs €2,400 per tonne of VLSFO equivalent (about €640 per tonne CO<sub>2</sub>e, rising 10% per consecutive year); uncovered ETS emissions cost €100 per tonne on top of surrendering anyway. Answer 8 questions for an instant readiness score. Free, no sign-up — answers never leave your browser, and no vessel names, IMO numbers or commercial terms are ever needed.</p>
+<div class="card"><form id="check" autocomplete="off">
+<label for="bdn">1. Bunker delivery notes — do you hold a complete BDN set for every bunkering in scope, with fuel type, quantity, density and sulphur content matching what was actually burned?</label>
+<select id="bdn"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="noon">2. Noon-report reconciliation — are noon reports, flow-meter or sounding figures and BDN quantities reconciled voyage by voyage, with variances explained rather than averaged away?</label>
+<select id="noon"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="scope">3. Voyage scope — is every voyage and port stay classified consistently across MRV, ETS and FuelEU (100% intra-EEA and at berth, 50% to or from non-EEA ports), including offshore and transhipment edge cases?</label>
+<select id="scope"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="plan">4. Monitoring plans — are the MRV and FuelEU monitoring plans current for the actual fuels, methods and company structure, assessed by your verifier after every material change?</label>
+<select id="plan"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="balance">5. FuelEU balance — do you know each ship's compliance balance before 31 January, with banking, borrowing or pooling decided and priced well ahead of the 30 April recording deadline?</label>
+<select id="balance"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="surrender">6. ETS surrender — does the allowance quantity you plan to surrender by 30 September reconcile to the verified company emissions report, at 100% for 2026 including CH<sub>4</sub> and N<sub>2</sub>O?</label>
+<select id="surrender"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="findings">7. Verifier findings — are last cycle's verifier questions, corrections and non-conformities closed with evidence, so the same findings do not repeat this cycle?</label>
+<select id="findings"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="retrieval">8. Retrieval readiness — could you produce the full evidence trail for any single voyage (BDN, noon reports, scope call, report line) within one working day of a verifier or authority request?</label>
+<select id="retrieval"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">0 / 100</div>
+<div class="bar"><div id="bar"></div></div>
+<div class="band" id="band">Answer the 8 questions to see your readiness band.</div>
+<p class="small" id="advice"></p>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 FuelEU 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the FuelEU / EU ETS evidence check — from US$300</a>
+<p class="small">Screening only: evidence-gap inventory, not verification, no report prepared or submitted, no compliance conclusion. Your accredited verifier verifies; your company submits and decides pooling and surrender.</p>
+</div></div>
+</main>
+<footer>CleanStart Tools — free evidence-readiness checks for regulated teams. AI-assisted content, human-reviewed. Independent tool, not affiliated with the European Commission, EMSA or any verifier.</footer>
+<script>
+const ids=['bdn','noon','scope','plan','balance','surrender','findings','retrieval'];
+function upd(){let s=0;ids.forEach(id=>s+=+document.getElementById(id).value);
+document.getElementById('score').textContent=s+' / 100';
+document.getElementById('bar').style.width=s+'%';
+let b,a;
+if(s>=85){b='Verifier-ready evidence discipline';a='Keep BDN capture, scope calls and balance tracking current each cycle; price pooling early.';}
+else if(s>=60){b='Mostly ready, named gaps exposed';a='Close the reconciliation and scope gaps before the 31 January and 31 March deadlines lock them in.';}
+else if(s>=35){b='Penalty and surrender exposure';a='Unreconciled fuel data becomes a FuelEU deficit or an ETS shortfall. Inventory the gaps ship by ship.';}
+else{b='Evidence debt across three regimes';a='Start with a coded evidence inventory — BDNs, noon reports, scope, balances — before the next deadline.';}
+document.getElementById('band').textContent=b;
+document.getElementById('advice').textContent=a;}
+ids.forEach(id=>document.getElementById(id).addEventListener('change',upd));upd();
+</script>
+</body>
+</html>

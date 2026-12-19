@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FATCA / CRS Self-Certification Evidence Check | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute FATCA/CRS check: self-certification coverage, TIN completeness, indicia conflicts and CRS 2.0 readiness. Instant score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/fatca-crs-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="FATCA / CRS Self-Certification Evidence Check">
+<meta property="og:description" content="CRS 2.0 reports whether a valid self-certification was obtained. Check whether your investor documentation would survive that flag, in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/fatca-crs-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this FATCA and CRS readiness check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser."}}, {"@type": "Question", "name": "What changes under CRS 2.0 for self-certifications?", "acceptedAnswer": {"@type": "Answer", "text": "From the 2026 collection year, reports state whether a valid self-certification was obtained for each reportable person, plus controlling-person roles and new-versus-preexisting account flags. Missing documentation becomes visible in the exchanged data itself. This check is screening only, not tax advice and not a compliance conclusion."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.small{color:#b8ae93;font-size:.92rem}footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="ul-fus-check.html">UL FUS Check</a><a href="nadcap-check.html">Nadcap Evidence Check</a></nav></header>
+<main>
+<h1>FATCA / CRS: Would Your <span class="gold">Self-Certifications</span> Survive the CRS 2.0 Flag?</h1>
+<p>From the 2026 collection year, CRS 2.0 reports state <strong>whether a valid self-certification was obtained</strong> for every reportable person — missing paper is no longer invisible, it travels inside the exchanged data. Penalties run per person (up to £300 per account holder or controlling person in the UK; AED 1,000 per invalid form in ADGM decisions), and FATCA adds 30% withholding for undocumented entities. Answer 8 questions for an instant readiness score. Free, no sign-up — answers never leave your browser, and no investor names, TINs or account data are ever needed.</p>
+<div class="card"><form id="check" autocomplete="off">
+<label for="coverage">1. Self-certification coverage — do you hold a signed, dated, valid self-certification for every investor and account holder, captured at onboarding rather than chased at year-end?</label>
+<select id="coverage"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="tin">2. TIN completeness — does every self-certification carry a TIN for each claimed tax residence, or a documented valid reason where none exists?</label>
+<select id="tin"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="indicia">3. Indicia conflicts — has every self-certification passed a reasonableness check against KYC/AML records, with US indicia and residence conflicts cured or documented?</label>
+<select id="indicia"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="controlling">4. Controlling persons — for passive entities, are all controlling persons identified with their role and their own valid self-certifications on file?</label>
+<select id="controlling"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="change">5. Change in circumstances — do address, residence or status changes trigger a fresh self-certification within the required window, with stale forms invalidated?</label>
+<select id="change"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="dual">6. FATCA × CRS dual track — are FATCA classification (W-8/W-9, GIIN) and CRS classification reconciled per investor, so the two regimes never contradict each other?</label>
+<select id="dual"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="crs2">7. CRS 2.0 readiness — can your records already produce the new fields: valid-self-certification flag, controlling-person roles, new vs preexisting and joint-account indicators, in XML schema v3.0?</label>
+<select id="crs2"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="retrieval">8. Retrieval readiness — could you produce the documentation status of every investor, with chase history, within one working day of a regulator or auditor request?</label>
+<select id="retrieval"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">0 / 100</div>
+<div class="bar"><div id="bar"></div></div>
+<div class="band" id="band">Answer the 8 questions to see your readiness band.</div>
+<p class="small" id="advice"></p>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 FATCA/CRS 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the FATCA / CRS evidence check — from US$300</a>
+<p class="small">Screening only: documentation-status inventory, not tax advice, no filing prepared or submitted, no compliance conclusion. Your tax adviser and administrator judge classifications; you decide remediation.</p>
+</div></div>
+</main>
+<footer>CleanStart Tools — free evidence-readiness checks for regulated teams. AI-assisted content, human-reviewed. Independent tool, not affiliated with the IRS, OECD or any tax authority.</footer>
+<script>
+const ids=['coverage','tin','indicia','controlling','change','dual','crs2','retrieval'];
+function upd(){let s=0;ids.forEach(id=>s+=+document.getElementById(id).value);
+document.getElementById('score').textContent=s+' / 100';
+document.getElementById('bar').style.width=s+'%';
+let b,a;
+if(s>=85){b='Filing-ready documentation discipline';a='Keep onboarding capture, change monitoring and CRS 2.0 fields current each cycle.';}
+else if(s>=60){b='Mostly ready, named gaps exposed';a='Close the TIN, indicia and controlling-person gaps before the CRS 2.0 flag reports them for you.';}
+else if(s>=35){b='Per-person penalty exposure';a='Missing or invalid forms are counted per person. Build the status matrix and chase in priority order.';}
+else{b='Documentation debt';a='Start with a coded status inventory — valid, missing, expired, conflicted — before the next filing deadline.';}
+document.getElementById('band').textContent=b;
+document.getElementById('advice').textContent=a;}
+ids.forEach(id=>document.getElementById(id).addEventListener('change',upd));upd();
+</script>
+</body>
+</html>

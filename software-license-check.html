@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Software Licence Audit Readiness Check | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute software licence check: if an audit notice arrived tomorrow, would entitlement and deployment data agree? No sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/software-license-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="Software Licence Audit Readiness Check">
+<meta property="og:description" content="Entitlement documents against deployment data, metric by metric, before the auditor counts. Check your estate in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/software-license-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this software licence audit readiness check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser."}}, {"@type": "Question", "name": "What does a software licence audit usually cost if unlicensed use is found?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your agreement. Microsoft agreements commonly provide that if unlicensed use is 5 percent or more, the customer reimburses verification costs and acquires the missing licences at 125 percent of current price. Oracle and SAP audits run on contractual notice and cure periods, and settlements are negotiated from the auditor's effective licence position. Independent audit defence engagements are commonly reported at US$40,000 to US$200,000, with effective licence position assessments at US$25,000 to US$80,000. This check is screening only, not legal advice."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px}
+h1{font-size:1.9rem;line-height:1.25;margin:.4em 0}h1 .gold{color:#c9a227}
+.lede{color:#d8cfb4;max-width:44em}
+.q{background:#141414;border:1px solid #333;border-radius:12px;padding:16px 18px;margin:14px 0}
+.q p{margin:0 0 10px;font-weight:600}
+.q label{display:block;padding:6px 10px;border-radius:8px;cursor:pointer;color:#e8e2d0}
+.q label:hover{background:#1d1d1d}
+input[type=radio]{accent-color:#c9a227;margin-right:8px}
+button{background:#c9a227;color:#0a0a0a;border:0;border-radius:999px;padding:12px 28px;font-size:1rem;font-weight:700;cursor:pointer;margin:10px 0}
+button:hover{background:#dbb63a}
+#result{display:none;background:#141414;border:1px solid #c9a227;border-radius:12px;padding:20px;margin:18px 0}
+#score{font-size:2.4rem;font-weight:800;color:#c9a227}
+.cta{display:inline-block;background:#c9a227;color:#0a0a0a;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 26px;margin-top:10px}
+.note{color:#a99f83;font-size:.9rem}
+footer{border-top:1px solid #333;color:#a99f83;padding:18px 20px;font-size:.9rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./">CleanStart <span>Tools</span></a>
+<nav><a href="./">All tools</a></nav></header>
+<main>
+<h1>Software licence audit check: <span class="gold">would your entitlement file survive the auditor's count?</span></h1>
+<p class="lede">Publisher audits run on contract clauses, not regulators: notice periods, a discovery export, and an effective licence position built from your deployment data against your entitlement documents. Under common Microsoft terms, unlicensed use of 5 percent or more means reimbursing verification costs and buying the missing licences at 125 percent of current price. Independent audit defence is commonly reported at US$40,000–200,000 per audit. The cheapest moment to reconcile is before any data leaves your building. Answer 8 questions about one publisher estate. Screening only: this page never certifies compliance.</p>
+<form id="check"></form>
+<button id="go" type="button">See my score</button>
+<div id="result" aria-live="polite">
+<div id="score"></div>
+<p id="verdict"></p>
+<ul id="gaps"></ul>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 軟體授權稽核 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the entitlement-vs-deployment gap index — from $300</a>
+<p class="note">One-time reconciliation of your coded index: entitlement lines against deployment counts, metric mapping, virtualisation and non-production flags, entity scope and evidence dates. Not a law firm, no contract interpretation, no negotiation, no compliance conclusion. Coded lines only — no contract text, no hostnames, no credentials.</p>
+</div>
+<p class="note">Free, no sign-up, answers never leave your browser. AI-assisted screening, not legal advice.</p>
+</main>
+<footer>CleanStart Tools — evidence checks for teams who would rather find the gap before the auditor does.</footer>
+<script>
+var Q=[{"w": 20, "q": "Entitlement file: for the audited publisher, do you hold one current list of every agreement, order and grant, with quantities and dates, reconciled to procurement records?", "g": "Auditors count deployment against entitlement documents; missing orders and amendments are where positions break.", "o": [["Yes, documented and current", 1], ["Partially / out of date", 0.5], ["No / not sure", 0]]}, {"w": 15, "q": "Deployment data: do you have a dated discovery export for the in-scope estate, and do you know which systems it does not cover?", "g": "Undated or partial discovery lets the auditor's tooling set the baseline.", "o": [["Yes, documented and current", 1], ["Partially / out of date", 0.5], ["No / not sure", 0]]}, {"w": 15, "q": "Metric mapping: for each product in scope, is the licence metric (user, core, processor, capacity) recorded next to the deployment count it must be compared with?", "g": "Counts compared against the wrong metric create findings that are pure arithmetic.", "o": [["Yes, documented and current", 1], ["Partially / out of date", 0.5], ["No / not sure", 0]]}, {"w": 10, "q": "Virtualisation and cloud: are clustered, virtualised and cloud deployments flagged separately from physical installs in your index?", "g": "Virtualisation rules are the most disputed line in Oracle, Microsoft and IBM audits.", "o": [["Yes, documented and current", 1], ["Partially / out of date", 0.5], ["No / not sure", 0]]}, {"w": 10, "q": "Non-production: are development, test, standby and failover environments identified as such, with their licence treatment noted as unknown where it is unknown?", "g": "Unlabelled non-production systems get counted as production by default.", "o": [["Yes, documented and current", 1], ["Partially / out of date", 0.5], ["No / not sure", 0]]}, {"w": 10, "q": "History: do you hold install, uninstall and upgrade history for the audit period, or only a current snapshot?", "g": "A snapshot cannot answer questions about the period the audit clause covers.", "o": [["Yes, documented and current", 1], ["Partially / out of date", 0.5], ["No / not sure", 0]]}, {"w": 10, "q": "Affiliates and scope: is the list of entities, sites and outsourcers using the software reconciled to the agreement's licensed entity scope?", "g": "Use outside the licensed entity scope is a finding even when quantities balance.", "o": [["Yes, documented and current", 1], ["Partially / out of date", 0.5], ["No / not sure", 0]]}, {"w": 10, "q": "Response readiness: is there one owner, one deadline calendar from the audit notice, and a rule that no data leaves before internal review?", "g": "The first data submission usually sets the number that gets negotiated.", "o": [["Yes, documented and current", 1], ["Partially / out of date", 0.5], ["No / not sure", 0]]}];
+var form=document.getElementById('check');
+Q.forEach(function(item,i){
+  var div=document.createElement('div');div.className='q';
+  var p=document.createElement('p');p.textContent=(i+1)+'. '+item.q;div.appendChild(p);
+  item.o.forEach(function(opt,j){
+    var lab=document.createElement('label');
+    var inp=document.createElement('input');inp.type='radio';inp.name='q'+i;inp.value=opt[1];
+    lab.appendChild(inp);lab.appendChild(document.createTextNode(opt[0]));
+    div.appendChild(lab);
+  });
+  form.appendChild(div);
+});
+document.getElementById('go').addEventListener('click',function(){
+  var score=0,gaps=[],answered=0;
+  Q.forEach(function(item,i){
+    var sel=form.querySelector('input[name=q'+i+']:checked');
+    if(sel){answered++;score+=item.w*parseFloat(sel.value);if(parseFloat(sel.value)<1)gaps.push(item.g);}
+    else gaps.push(item.g);
+  });
+  var r=document.getElementById('result');r.style.display='block';
+  document.getElementById('score').textContent=Math.round(score)+' / 100';
+  document.getElementById('verdict').textContent=answered<8?'You skipped '+(8-answered)+' question(s); unanswered counts as a gap. '+(score>=80?'Strong file. Keep the evidence dated.':score>=50?'Workable, but the gaps below are exactly what an auditor prices.':'High exposure: reconcile before any data leaves the building.'):(score>=80?'Strong file. Keep the evidence dated and the owner named.':score>=50?'Workable, but the gaps below are exactly what an auditor prices.':'High exposure: reconcile before any data leaves the building.');
+  var ul=document.getElementById('gaps');ul.innerHTML='';
+  gaps.forEach(function(g){var li=document.createElement('li');li.textContent=g;ul.appendChild(li);});
+  r.scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>eTMF Completeness Check — Free Self-Assessment | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute eTMF check: could your trial master file reconstruct the trial for an inspector? Instant gap-risk score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/etmf-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="eTMF Completeness Check">
+<meta property="og:description" content="Essential documents are the largest single sub-category of critical and major GCP findings. Check your TMF completeness habits in 2 minutes — free, instant score.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/etmf-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this eTMF completeness check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser, and the check asks about your process, never about study data."}},{"@type":"Question","name":"What do inspectors cite most in trial master files?","acceptedAnswer":{"@type":"Answer","text":"Missing or incomplete essential documents. In EMA's 2024 GCP inspection report, essential documents were the largest single sub-category of critical and major findings (41 of 335). MHRA reports describe incomplete TMFs that left inspectors unable to reconstruct the trial, documents filed outside the indexed TMF, and bulk uploads just before an inspection."}},{"@type":"Question","name":"How is TMF completeness measured?","acceptedAnswer":{"@type":"Answer","text":"Against your expected document list (EDL) — the tailored subset of the TMF Reference Model (11 zones, 48 sections, about 249 artifacts) your trial actually generates, at trial, country, and site level. Completeness is filed divided by expected; sampling filed documents can never find a document that never arrived."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+<a href="pressure-washing-quote-calculator.html">Pressure Washing</a>
+</nav>
+</header>
+<main>
+<h1>Could Your TMF <span class="gold">Reconstruct the Trial?</span></h1>
+<p>Inspectors open the trial master file first, and essential documents are the largest single sub-category of critical and major GCP findings. The classic failure is not a bad document — it is a missing one: unsigned delegation logs, absent CVs, approvals filed outside the indexed TMF, and a bulk upload just before the inspection that the audit trail makes obvious. Answer 8 questions about your process and get an instant completeness gap-risk score. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="edl">1. Do you have an expected document list (EDL) tailored to this protocol?</label>
+<select id="edl">
+<option value="3">No EDL — we file what arrives and hope it is complete</option>
+<option value="2">A generic Reference Model list, never tailored to the protocol</option>
+<option value="1">Tailored EDL exists, but levels (trial/country/site) are fuzzy</option>
+<option value="0">Tailored EDL with artifact, level, owner, and expected-by milestone</option>
+</select>
+
+<label for="completeness">2. Can you state your completeness percentage today, by zone?</label>
+<select id="completeness">
+<option value="3">No — nobody has measured filed vs expected</option>
+<option value="2">A single overall number, no zone or site breakdown</option>
+<option value="1">Measured at milestones, but the last run is months old</option>
+<option value="0">Current completeness by zone, country, and site, reviewed on a cadence</option>
+</select>
+
+<label for="timeliness">3. How long between a document's date and its filing in the eTMF?</label>
+<select id="timeliness">
+<option value="3">Unknown — or months, with bulk uploads before audits</option>
+<option value="2">Weeks to months; no timeliness metric exists</option>
+<option value="1">A filing timeline is defined but often missed</option>
+<option value="0">Defined timeline, median lag tracked, late filing escalated</option>
+</select>
+
+<label for="outside">4. Do essential records live outside the indexed TMF?</label>
+<select id="outside">
+<option value="3">Yes — shared drives, email, vendor systems, no map of where</option>
+<option value="2">Some systems are mapped in the TMF plan, others are not</option>
+<option value="1">All repositories mapped, but locations are not indexed per document</option>
+<option value="0">Every repository in the TMF plan with exact locations indexed</option>
+</select>
+
+<label for="qc">5. How is document QC done?</label>
+<select id="qc">
+<option value="3">No QC — whoever files, files; nobody checks</option>
+<option value="2">Occasional spot checks of filed documents only</option>
+<option value="1">Risk-based QC sampling, but missing-document checks are rare</option>
+<option value="0">Risk-based QC plus scheduled completeness checks against the EDL</option>
+</select>
+
+<label for="metadata">6. Could an inspector find a document by its name and metadata alone?</label>
+<select id="metadata">
+<option value="3">File names are inconsistent; metadata often wrong or blank</option>
+<option value="2">Naming convention exists but is loosely followed</option>
+<option value="1">Mostly consistent; level or version errors still turn up</option>
+<option value="0">Naming, artifact, level, and version metadata QC'd and clean</option>
+</select>
+
+<label for="oversight">7. If a CRO or vendor holds part of the TMF, how do you oversee it?</label>
+<select id="oversight">
+<option value="3">We trust their reports; no independent check</option>
+<option value="2">We see their metrics but never verify against our own list</option>
+<option value="1">Periodic oversight reviews, findings tracked loosely</option>
+<option value="0">Documented oversight with our own completeness checks and CAPA tracking</option>
+</select>
+
+<label for="pressure">8. Is anyone about to read this file closely?</label>
+<select id="pressure">
+<option value="3">Inspection, audit, database lock, or closeout expected soon</option>
+<option value="2">A partner, investor, or acquirer is doing diligence now</option>
+<option value="1">Milestone approaching — first patient in, interim, or transfer</option>
+<option value="0">No external pressure — routine housekeeping</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 eTMF 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="noopener">Get a Fixed-Fee TMF Completeness Check (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">The paid check works from a de-identified document index export only — never subject data, never system logins — and returns a zone-by-zone gap list your TMF lead can act on. Document-list audit only — not a GCP audit, no inspection-outcome guarantee.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>Where inspections actually find TMF gaps</h2>
+<ul>
+<li><strong>Missing essential documents:</strong> unsigned delegation logs, absent investigator CVs, missing financial disclosures and ethics approvals — essential documents were the largest single sub-category of critical and major findings in EMA's 2024 GCP inspection report (41 of 335).</li>
+<li><strong>Filed elsewhere, with no address:</strong> records held outside the indexed TMF, on master lists that do not say exactly where they live — a named MHRA critical-finding pattern.</li>
+<li><strong>The late rush:</strong> documents uploaded in bulk just before an inspection; the audit trail shows document date vs filing date, and inspectors look for exactly that.</li>
+<li><strong>Wrong level, wrong artifact:</strong> a country approval filed at trial level (or a site document at country level) quietly corrupts completeness metrics — hiding real gaps behind false ones.</li>
+<li><strong>Sampling what arrived:</strong> QC that only samples filed documents can never find the one that never arrived. Completeness needs its own check, against the expected list.</li>
+</ul>
+<p class="small">This check is a screening estimate, not GCP or regulatory advice. A paid check works from your actual document index and cites the artifact and level behind every flag.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. Estimates only; verify before you spend.</footer>
+
+<script>
+(function(){
+  var fields=["edl","completeness","timeliness","outside","qc","metadata","oversight","pressure"];
+  var weights={edl:18,completeness:16,timeliness:14,outside:14,qc:12,metadata:10,oversight:10,pressure:6};
+  var maxRaw={edl:3,completeness:3,timeliness:3,outside:3,qc:3,metadata:3,oversight:3,pressure:3};
+  var gaps={
+    edl:"No tailored expected document list — completeness cannot be measured, only assumed. The EDL is the yardstick every metric divides by.",
+    completeness:"Completeness unmeasured or stale — inspectors will compute it for you, zone by zone, including site level where most documents live.",
+    timeliness:"Filing lag unknown or bulk uploads before audits — contemporaneity is a named obligation, and the audit trail proves or disproves it.",
+    outside:"Essential records outside the indexed TMF with no exact-location map — a recurring MHRA critical-finding pattern.",
+    qc:"QC samples only what arrived — a missing delegation log is in no sample. Missing-document checks must run against the EDL.",
+    metadata:"Naming and metadata errors hide documents in plain sight and corrupt completeness metrics at the wrong level.",
+    oversight:"Vendor-held TMF without independent verification — lack of sponsor oversight of an outsourced TMF is itself an inspection finding.",
+    pressure:"The file will be read closely soon — gaps are cheaper to close before an inspector, auditor, or diligence team finds them."
+  };
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var score=0;
+    for(var k in weights){score+=weights[k]*(val(k)/maxRaw[k]);}
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(score>=65){
+      band="HIGH GAP RISK — the file may not reconstruct the trial";
+      advice="<p>Several core controls are missing at once: no yardstick, no measurement, records scattered. This is the profile behind critical TMF findings. Start with an index-level completeness check so remediation has a sequence, not a scramble.</p>";
+    }else if(score>=40){
+      band="REAL RISK — worth a fixed-fee completeness check";
+      advice="<p>The skeleton exists, but the flagged items are exactly what inspection findings are made of. An independent index check usually surfaces the level errors, stale zones, and late-filing clusters internal reviews miss.</p>";
+    }else if(score>=20){
+      band="MODERATE RISK — close the flagged items";
+      advice="<p>Core habits look controlled. The flags below are where otherwise good TMFs collect observations.</p>";
+    }else{
+      band="LOW RISK — keep the cadence running";
+      advice="<p>EDL, measurement, timeliness, and oversight all current. Re-run this at each milestone, vendor change, or system migration.</p>";
+    }
+    var items=[];
+    for(var g in gaps){if(val(g)>=2){items.push("<li>"+gaps[g]+"</li>");}}
+    if(items.length){advice+="<p><strong>Your risk flags:</strong></p><ul>"+items.join("")+"</ul>";}
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  fields.forEach(function(id){document.getElementById(id).addEventListener("change",update);});
+  update();
+})();
+</script>
+</body>
+</html>

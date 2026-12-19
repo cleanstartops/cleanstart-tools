@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FDA CSV / CSA Evidence-Readiness Check | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute CSV/CSA check: system inventory, intended use, risk calls, assurance records and Part 11 controls. Instant score, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/csv-csa-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="FDA CSV / CSA Evidence-Readiness Check">
+<meta property="og:description" content="Could your validation evidence survive an FDA inspection? Check one system in 2 minutes, free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/csv-csa-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this CSV/CSA readiness check free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free, no sign-up. Answers never leave your browser. Never upload validation records, credentials or patient data into any web form."}}, {"@type": "Question", "name": "Does a good score mean our system is validated?", "acceptedAnswer": {"@type": "Answer", "text": "No. This is a screening checklist about evidence readiness only. Validation decisions and sign-off stay with your quality unit; this check executes no testing."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}header a{color:#f5f1e6;text-decoration:none;font-weight:700}header .brand span{color:#c9a227}
+nav{margin-top:6px}nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}h1{line-height:1.25;color:#fff}h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.small{color:#b8ae93;font-size:.92rem}footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header><a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav><a href="index.html">All Tools</a><a href="checks.html">FSC Check</a><a href="ecovadis-check.html">EcoVadis Check</a></nav></header>
+<main>
+<h1>Could Your <span class="gold">Validation Evidence</span> Survive an FDA Inspection?</h1>
+<p>Software used in medical device production or the quality system must be validated for its intended use — since <strong>2 February 2026</strong> under the QMSR (21 CFR Part 820 incorporating ISO 13485 §4.1.6, §7.5.6, §7.6), with electronic records under <strong>21 CFR Part 11</strong>. FDA's <strong>Computer Software Assurance</strong> guidance (final September 2025, reissued February 2026) scales testing to process risk — but the evidence still has to exist: intended use per feature, risk calls with reasons, assurance records, vendor evidence assessed, change impact reviewed. Consultant assessments start around <strong>US$15,000</strong> and a single-system validation project runs <strong>US$25,000–150,000</strong> (vendor-published estimates). Answer 8 questions for one system and get an instant readiness score. Free, no sign-up — answers never leave your browser.</p>
+<div class="card"><form id="check" autocomplete="off">
+<label for="inventory">1. System inventory — is every production/QMS software system listed with owner, version, intended use and a documented decision on whether it is in validation scope?</label>
+<select id="inventory"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="intended">2. Intended use per feature — for your key system, is intended use written feature by feature (not just a system description), including audit trail and e-signature needs?</label>
+<select id="intended"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="risk">3. Risk calls — is each feature classed high process risk or not, with a written reason a stranger could follow, per FDA's CSA guidance?</label>
+<select id="risk"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="assurance">4. Assurance records — do high-risk features have scripted tests with expected results, and lower-risk features a real record of what was tested, when, by whom, with outcome?</label>
+<select id="assurance"><option value="0">No / not really</option><option value="7">Partially / sometimes</option><option value="15">Yes, documented</option></select>
+<label for="vendor">5. Vendor evidence — did you assess the vendor's validation package against your intended use (not just file it), and record what it does not cover?</label>
+<select id="vendor"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="part11">6. Part 11 controls — are audit trail review, access control, e-signature manifestation and record retention evidenced for the records this system holds?</label>
+<select id="part11"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="change">7. Change & periodic review — does every vendor update get an impact assessment, and is a periodic review scheduled with overdue items tracked?</label>
+<select id="change"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+<label for="trace">8. Traceability — can you trace each requirement to its risk call and test record, and produce the whole package within one business day?</label>
+<select id="trace"><option value="0">No / not really</option><option value="5">Partially / sometimes</option><option value="10">Yes, documented</option></select>
+</form>
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">0 / 100</div>
+<div class="bar"><div id="bar"></div></div>
+<div class="band" id="band">Answer the 8 questions to see your readiness band.</div>
+<p class="small" id="advice"></p>
+<!-- TODO: Gig 上線後把下方 CTA 連結由賣家頁換成 CSV/CSA 真實 Gig URL -->
+<a class="cta" href="https://www.fiverr.com/cleanstartops" rel="nofollow">Get the CSV/CSA evidence-gap inventory — from US$300</a>
+<p class="small">Screening only: not a validation decision, no testing executed, no compliance conclusion. Your quality unit owns validation and sign-off.</p>
+</div></div>
+</main>
+<footer>CleanStart Tools — free evidence-readiness checks for regulated teams. AI-assisted content, human-reviewed.</footer>
+<script>
+const ids=["inventory", "intended", "risk", "assurance", "vendor", "part11", "change", "trace"];
+function upd(){let s=0;ids.forEach(id=>s+=+document.getElementById(id).value);
+document.getElementById('score').textContent=s+' / 100';
+document.getElementById('bar').style.width=s+'%';
+let b,a;
+if(s>=85){b='Inspection-ready on paper';a='Keep change impact assessments and periodic reviews current as the vendor ships updates.';}
+else if(s>=60){b='Mostly ready, named gaps remain';a='Close the missing risk reasons, vendor-evidence assessment or traceability links before an inspector samples them.';}
+else if(s>=35){b='Fragile validation file';a='Evidence that cannot be traced from requirement to test is a finding waiting to happen. Inventory one system end to end.';}
+else{b='Validation exposure';a='Start with an evidence inventory of your highest-risk system before booking a five-figure consultant assessment.';}
+document.getElementById('band').textContent=b;
+document.getElementById('advice').textContent=a;}
+ids.forEach(id=>document.getElementById(id).addEventListener('change',upd));upd();
+</script>
+</body>
+</html>
