@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPSR Readiness Check for Etsy & Amazon Sellers — Free | CleanStart Tools</title>
+<meta name="description" content="Free 2-minute GPSR readiness check for non-EU sellers: EU Responsible Person, technical documentation, risk assessment, labels and listing fields. Instant gap list, no sign-up.">
+<link rel="canonical" href="https://cleanstartops.github.io/cleanstart-tools/gpsr-check.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CleanStart Tools">
+<meta property="og:title" content="GPSR Readiness Check for Etsy & Amazon Sellers">
+<meta property="og:description" content="Since 13 Dec 2024 the EU GPSR lets marketplaces suppress listings missing safety information. Check your gaps in 2 minutes — free.">
+<meta property="og:url" content="https://cleanstartops.github.io/cleanstart-tools/gpsr-check.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is this GPSR check really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no email wall. Your answers never leave your browser."}},{"@type":"Question","name":"Who does GPSR apply to?","acceptedAnswer":{"@type":"Answer","text":"Anyone selling consumer products to EU buyers, including handmade and second-hand goods. Food, medicines and genuine antiques are excluded; products with their own EU safety law (toys, electricals, cosmetics) follow that law plus GPSR online-listing rules."}},{"@type":"Question","name":"Does a good score mean I am GPSR compliant?","acceptedAnswer":{"@type":"Answer","text":"No. This is a screening checklist, not legal advice and not a compliance guarantee. Only your EU Responsible Person, marketplaces and market-surveillance authorities can judge your actual file."}}]}</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0a0a0a;color:#f5f1e6;line-height:1.6}
+header{background:#000;border-bottom:2px solid #c9a227;padding:14px 20px}
+header a{color:#f5f1e6;text-decoration:none;font-weight:700}
+header .brand span{color:#c9a227}
+nav{margin-top:6px}
+nav a{color:#d8cfb4;margin-right:14px;font-weight:500;font-size:.95rem}
+main{max-width:860px;margin:0 auto;padding:24px 18px 48px}
+h1{line-height:1.25;color:#fff}
+h1 .gold{color:#c9a227}
+.card{background:#141414;border:1px solid #3a3320;border-radius:14px;padding:22px;margin:18px 0;box-shadow:0 2px 14px rgba(0,0,0,.5)}
+label{display:block;font-weight:600;margin:16px 0 4px;color:#fff}
+select,input{width:100%;padding:10px;border:1px solid #554a2a;border-radius:8px;font-size:1rem;background:#1d1d1d;color:#f5f1e6}
+.result{background:#1a1708;border:1px solid #c9a227;border-radius:12px;padding:18px;margin-top:20px}
+.result .score{font-size:2.4rem;font-weight:800;color:#c9a227;line-height:1.1}
+.result .band{font-size:1.15rem;font-weight:700;color:#fff}
+.bar{height:12px;background:#2a2a2a;border-radius:6px;overflow:hidden;margin:12px 0}
+.bar>div{height:100%;background:linear-gradient(90deg,#7a6214,#c9a227);width:0;transition:width .4s ease}
+.cta{display:inline-block;background:#c9a227;color:#000!important;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;margin:10px 8px 0 0}
+.cta.alt{background:#262626;color:#f5f1e6!important;border:1px solid #554a2a}
+.small{color:#b8ae93;font-size:.92rem}
+ul{margin:8px 0;padding-left:20px}
+footer{max-width:860px;margin:0 auto;padding:20px 18px;color:#8f866d;font-size:.9rem;border-top:1px solid #2a2517}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">CleanStart <span>Tools</span></a>
+<nav>
+<a href="index.html">All Tools</a>
+<a href="legacy-system-check.html">Legacy System Check</a>
+<a href="cleaning-price-calculator.html">Cleaning Price</a>
+<a href="pool-route-profit-calculator.html">Pool Route</a>
+</nav>
+</header>
+<main>
+<h1>Is Your Shop <span class="gold">GPSR-Ready</span> for EU Buyers?</h1>
+<p>Since <strong>13 December 2024</strong>, the EU General Product Safety Regulation (GPSR, Regulation (EU) 2023/988) applies to consumer products sold to EU buyers — handmade and second-hand included, no small-seller exemption. Amazon and Etsy suppress or remove EU listings that miss the required safety information. Answer 8 questions and get an instant readiness score with your exact gap list. Free, no sign-up — your answers never leave your browser.</p>
+
+<div class="card">
+<form id="check" autocomplete="off">
+<label for="scope">1. What do you sell to EU buyers?</label>
+<select id="scope">
+<option value="general">General consumer goods (candles, decor, textiles, jewellery, bags, stationery…)</option>
+<option value="sector">Products with their own EU safety law (toys, electricals, cosmetics, PPE…)</option>
+<option value="excluded">Only food, medicines, feed, live plants, or genuine antiques</option>
+<option value="digital">Digital downloads only, nothing physical ships</option>
+</select>
+
+<label for="rp">2. EU Responsible Person — who is named for your products?</label>
+<select id="rp">
+<option value="0">Nobody yet / I put my own non-EU address</option>
+<option value="1">A freight forwarder or friend's EU address, no written mandate</option>
+<option value="3">An EU importer, fulfilment provider, or appointed representative with a written mandate</option>
+<option value="3">I am established in the EU myself</option>
+</select>
+
+<label for="listing">3. Do your EU listings show manufacturer + Responsible Person details, a product identifier/photo, and any warnings?</label>
+<select id="listing">
+<option value="0">No / I have not filled the marketplace safety fields</option>
+<option value="1">Partly — some listings or some fields</option>
+<option value="2">Yes, on every EU-facing listing</option>
+</select>
+
+<label for="techfile">4. Technical documentation — could you hand an authority a file describing each product and its safety-relevant characteristics?</label>
+<select id="techfile">
+<option value="0">No file exists</option>
+<option value="1">Supplier spec sheets only, not organised per product</option>
+<option value="2">Yes — a per-product file I keep updated (10-year retention)</option>
+</select>
+
+<label for="risk">5. Internal risk analysis — have you written down each product's possible risks and how you mitigated them?</label>
+<select id="risk">
+<option value="0">Never done it</option>
+<option value="1">Thought about it, nothing written</option>
+<option value="2">Yes — written risk assessment per product/family</option>
+</select>
+
+<label for="label">6. Product/packaging label — manufacturer name + postal &amp; electronic address, Responsible Person details, type/batch identifier?</label>
+<select id="label">
+<option value="0">None of that is on the product or packaging</option>
+<option value="1">Some of it (e.g. brand name only)</option>
+<option value="2">All of it, legible, on product/packaging/accompanying document</option>
+</select>
+
+<label for="lang">7. Warnings &amp; safety instructions in the language of each EU country you sell to?</label>
+<select id="lang">
+<option value="0">English only, or no warnings at all</option>
+<option value="1">Main markets covered (e.g. German/French), others missing</option>
+<option value="2">Every destination country's language covered</option>
+</select>
+
+<label for="complaints">8. Complaints &amp; incident records — do you log safety complaints and know how to notify authorities (Safety Business Gateway)?</label>
+<select id="complaints">
+<option value="0">No log, no process</option>
+<option value="1">I keep emails but no structured register</option>
+<option value="2">Yes — register plus a recall/notification process</option>
+</select>
+</form>
+
+<div class="result" id="result" aria-live="polite">
+<div class="score" id="score">–</div>
+<div class="band" id="band">Answer the questions above</div>
+<div class="bar"><div id="barfill"></div></div>
+<div id="advice"></div>
+<a class="cta" href="https://www.fiverr.com/cleanstartops/prepare-your-gpsr-technical-files-and-labels-for-eu-listings" rel="noopener">Get Your GPSR Document Pack (from $300)</a>
+<a class="cta alt" href="index.html">More Free Tools</a>
+<p class="small">Document preparation only — we are not your EU Responsible Person and this is not legal advice. AI-assisted drafting, findings checked against your product data.</p>
+</div>
+</div>
+
+<div class="card">
+<h2>What GPSR actually requires</h2>
+<ul>
+<li><strong>An EU-established Responsible Person</strong> (Art. 16) named on the product, packaging, parcel or accompanying document — a non-EU address or a forwarder without a mandate does not count.</li>
+<li><strong>Technical documentation kept 10 years</strong> (Art. 9): product description, safety-relevant characteristics, risk analysis, standards applied, test reports where appropriate.</li>
+<li><strong>Traceability &amp; labelling:</strong> type/batch/serial identifier plus manufacturer and Responsible Person contact details.</li>
+<li><strong>Listing information</strong> (Art. 19): manufacturer, Responsible Person, product identifier/photo and warnings visible before purchase — this is what Amazon/Etsy fields enforce.</li>
+<li><strong>Warnings in local languages</strong> for every member state you sell into, plus a complaints register and incident notification process.</li>
+</ul>
+<p class="small">Excluded: food, medicines, feed, living plants/animals, plant-protection products and genuine antiques. Toys, electricals, cosmetics and other CE-sector products follow their own EU law, with GPSR listing/accident/recall rules on top. This check is a screening tool, not legal advice and not a compliance guarantee.</p>
+</div>
+</main>
+<footer>CleanStart Tools — free calculators and checks for small operators. General information only, not legal advice; verify before you spend.</footer>
+
+<script>
+(function(){
+  var weights={rp:24,listing:18,techfile:16,risk:14,label:12,lang:10,complaints:6};
+  var maxRaw={rp:3,listing:2,techfile:2,risk:2,label:2,lang:2,complaints:2};
+  var gaps={
+    rp:"Appoint an EU Responsible Person with a written mandate (importer, fulfilment provider or authorised representative) — marketplaces reject non-EU addresses.",
+    listing:"Fill the marketplace safety fields on every EU listing: manufacturer, Responsible Person, identifier/photo, warnings.",
+    techfile:"Build a per-product technical file (description, safety characteristics, standards, test reports) and keep it 10 years.",
+    risk:"Write an internal risk analysis per product/family: hazards, severity, mitigations, residual risk.",
+    label:"Put manufacturer + Responsible Person details and a type/batch identifier on product, packaging or accompanying document.",
+    lang:"Translate warnings and safety instructions into every destination country's language.",
+    complaints:"Start a complaints/incident register and learn the Safety Business Gateway notification route."
+  };
+  function val(id){return parseInt(document.getElementById(id).value,10)||0;}
+  function update(){
+    var scope=document.getElementById("scope").value;
+    var score=0, missing=[];
+    for(var k in weights){
+      score+=weights[k]*(val(k)/maxRaw[k]);
+      if(val(k)<maxRaw[k]) missing.push(gaps[k]);
+    }
+    score=Math.round(score);
+    document.getElementById("score").textContent=score+" / 100";
+    document.getElementById("barfill").style.width=score+"%";
+    var band,advice;
+    if(scope==="excluded"){
+      band="LIKELY OUT OF GPSR SCOPE — but not unregulated";
+      advice="<p>Food, medicines, feed, living plants/animals and genuine antiques are excluded from GPSR. Other EU rules still apply to those categories, so check the sector law before assuming you are done.</p>";
+    }else if(scope==="digital"){
+      band="DIGITAL-ONLY — GPSR FIELDS MAY STILL APPEAR";
+      advice="<p>GPSR targets physical consumer products. Marketplaces may still show safety fields for downloads; fill what applies, state clearly that nothing physical ships, and keep a short risk/technical note per product in case a platform asks.</p>";
+    }else if(scope==="sector"){
+      band="SECTOR LAW FIRST — GPSR ON TOP";
+      advice="<p>Toys, electricals, cosmetics and similar products follow their own EU harmonisation law (CE marking, sector Responsible Person). GPSR still adds the online-listing information, accident reporting and recall rules. Your gap list below covers the GPSR layer; the sector file is separate and usually bigger.</p>";
+    }else if(score>=85){
+      band="STRONG — maintain and evidence it";
+      advice="<p>You have the core pieces. Keep the technical file updated for 10 years, re-check listing fields after catalogue changes, and make sure your Responsible Person can actually produce documents on request.</p>";
+    }else if(score>=55){
+      band="PARTLY READY — close the gaps below";
+      advice="<p>Some pieces exist, but marketplaces enforce field-by-field and authorities ask for the file, not the intention. Work through the gap list before your next EU restock.</p>";
+    }else if(score>=30){
+      band="AT RISK — listings can be suppressed";
+      advice="<p>Missing Responsible Person or listing information is exactly what Amazon and Etsy automated checks flag. Fix the Responsible Person and listing fields first, then the documentation behind them.</p>";
+    }else{
+      band="NOT READY — do not ship to the EU yet";
+      advice="<p>Without an EU Responsible Person and the required listing information, EU listings can be hidden or removed and shipments refused. Appoint the Responsible Person, then build the document pack behind the fields.</p>";
+    }
+    if(missing.length && scope==="general"){
+      advice+="<p><strong>Your gap list:</strong></p><ul>"+missing.map(function(g){return "<li>"+g+"</li>";}).join("")+"</ul>";
+    }
+    document.getElementById("band").textContent=band;
+    document.getElementById("advice").innerHTML=advice;
+  }
+  ["scope","rp","listing","techfile","risk","label","lang","complaints"].forEach(function(id){
+    document.getElementById(id).addEventListener("change",update);
+  });
+  update();
+})();
+</script>
+</body>
+</html>
